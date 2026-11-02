@@ -1,0 +1,14 @@
+{
+  "status": "SCOPE_UPDATED_TO_USER_CLARIFICATION",
+  "updated_at_utc": "2026-11-02T07:07:46.247426+00:00",
+  "mandatory_final_model_count": 17,
+  "optional_C36k_count": 3,
+  "full_resume_76_file_plan_required": false,
+  "models_copied": 0,
+  "model_files_deleted": 0,
+  "checkpoint_overwrites": 0,
+  "source_or_training_configuration_changes": 0,
+  "new_training_steps": 0,
+  "new_evaluation_episodes": 0,
+  "prior_full_resume_inspection": "historical read-only audit only, not an active backup requirement"
+}

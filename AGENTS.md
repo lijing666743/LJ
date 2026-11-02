@@ -15,4 +15,24 @@
 - Python 文件、类和函数使用英文命名；README 和论文说明使用中文。
 - 公式使用标准 LaTeX，并为符号提供清晰定义。
 - 不得随意扩大研究范围；若需变更技术路线或任务边界，应先记录并确认。
-- 当前项目已切换至 Environment Implementation 阶段。允许开始实现 configuration、CLI、registry、runner、task lifecycle、queues、mobility、topology、channel、stale CSI/history、interference measurement、deterministic executor、communication service、CPU service、energy accounting、observation、reward、reset、step、metrics、Gate 0 tests、environment sanity、random policy 和 heuristic policy；Gate 0 通过前不得启动正式 RL training，不得声称 MAPPO/QMIX 已完成或生成正式训练结果。
+- 环境、接口或学习逻辑发生变更时，运行与变更有关的验证和回归；不得把已经验收的实现和历史训练误判为尚未完成。
+
+## 当前阶段与已完成范围（2026-11-02）
+
+当前已完成现行系统模型、既有C/D等算法实现及已授权的正式训练批次。已审计的现行完整结果为10种40k学习配置、17个训练实例、680000真实训练步、1360回合，详见 `sections/results/20261102_EXPERIMENT_INVENTORY_VERIFIED.md`。取消实验、工程短步、冻结诊断和旧结果复用不得重复计作完整训练。
+
+当前阶段是实验结果分析、论文方法确定和下一阶段实验准备；下一阶段尚未启动，整个研究项目仍未完成。旧阶段文字和历史README进度不能覆盖最新带日期的验收事实，也不能替代对具体算法身份、数据来源和声明边界的核对。
+
+## 后续训练、评估与结果保护
+
+- 已有源码身份、训练seed、run_id、配置hash、checkpoint、CSV/JSON及原始评估结果必须保留，不得自动重跑、覆盖或为满足审查而重新生成。
+- 新的正式训练必须经过用户明确授权，并由用户在本地手动启动。Codex负责代码检查、问题诊断、配置审查、必要测试及提供准确运行命令；不得自行启动正式训练、自动续训或新的模型参数更新。
+- 新的模型评估同样需要独立授权与已批准协议。仅做文档、档案同步或只读审查时，不启动新评估、模型参数更新、生成测试轨迹或批量模型复制。
+- 不修改核心环境、模型、训练与评估实现，不改变已完成实验配置。本轮只允许已授权的说明修订和只读审计；已知问题与未知状态必须如实标记。
+- 论文主方法、系统规模与最终测试协议尚待用户确认。确认前不修改冻结的 `sections/2_system_model.md`、`sections/3_methods.md` 和 `sections/4_experimental_protocol.md`，不重新命名历史实验或改变method_id。
+- 已用于方法选择的1042—1046及2026103100—2026103119场景属于开发证据，不能重新命名为未见最终测试集。最终holdout只在方法、超参数和模型选择规则冻结后使用。
+- 模型盘点不等于备份；仅检查final.pt存在也不等于证明能够完整续训。复制前必须确认目标路径、可用空间、必要状态和外部依赖，复制后须独立校验；本轮不移动、删除、覆盖或大量复制模型。
+
+## 工作区和Git边界
+
+开始工作先记录分支、HEAD、工作区状态与远端main。保留用户未提交修改，不自动清理、reset、stash或覆盖。原实验工作区的HEAD与索引应保持不变；可从最新main在独立副本建立与当前任务对应的 `codex/` 工作分支，只同步明确授权的文件。推送须处于用户明确授权的同步范围内；合并main需单独批准，不得自行直接合并。

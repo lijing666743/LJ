@@ -1,0 +1,143 @@
+{
+  "schema": "model_backup_document_sync_validation.v1",
+  "status": "PASS_CURRENT_ENTRIES_WITH_PRESERVED_HISTORICAL_REFERENCE_GAPS",
+  "checked_at_utc": "2026-11-02T07:36:39.030739+00:00",
+  "repository": "lijing666743/LJ",
+  "base_main": "aae8b7ac16a4786d962ebb9e446241ee8f4fa5a6",
+  "review_branch": "codex/model-backup-doc-sync-20261102",
+  "scope": "documentation and public audit records only; branch review, no direct main merge",
+  "public_manifest_checks": {
+    "status": "PASS",
+    "absolute_host_paths_found": 0,
+    "local_usernames_found": 0,
+    "credentials_found": 0,
+    "omitted_local_fields": [
+      "physical_disk_observation",
+      "prior_manifest_archived_at"
+    ],
+    "public_manifest_sha256": "3bf072bfde0be3e0cea21807a2958040597edd117cdadab8adcc50f94fad58e5",
+    "original_local_manifest_unchanged": true,
+    "model_rows_and_measurements_unchanged": true,
+    "support_artifacts_unchanged": true,
+    "optional_C36k_rows_unchanged": true
+  },
+  "instructions": {
+    "obsolete_phase_requirements_removed": true,
+    "formal_training_requires_user_authorization_and_manual_local_start": true
+  },
+  "links": {
+    "current_entry_links_checked": 27,
+    "current_missing": 0,
+    "README_historical_section_preserved": true,
+    "historical_unavailable_public_links": [
+      {
+        "source": "README.md",
+        "target": "plots/agent_environment_loop_grayscale_20261029/\u65e0\u4eba\u673a\u667a\u80fd\u4f53\u4e0e\u534f\u540c\u8ba1\u7b97\u73af\u5883\u4ea4\u4e92_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "resolved": "plots/agent_environment_loop_grayscale_20261029/\u65e0\u4eba\u673a\u667a\u80fd\u4f53\u4e0e\u534f\u540c\u8ba1\u7b97\u73af\u5883\u4ea4\u4e92_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/ctde_framework_grayscale_20261029/\u591a\u667a\u80fd\u4f53\u96c6\u4e2d\u8bad\u7ec3\u4e0e\u5206\u6563\u6267\u884c\u6846\u67b6_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "resolved": "plots/ctde_framework_grayscale_20261029/\u591a\u667a\u80fd\u4f53\u96c6\u4e2d\u8bad\u7ec3\u4e0e\u5206\u6563\u6267\u884c\u6846\u67b6_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/spatiotemporal_architecture_grayscale_20261029/\u65f6\u7a7a\u7279\u5f81\u63d0\u53d6\u4e0e\u5378\u8f7d\u8c03\u5ea6\u6846\u67b6_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "resolved": "plots/spatiotemporal_architecture_grayscale_20261029/\u65f6\u7a7a\u7279\u5f81\u63d0\u53d6\u4e0e\u5378\u8f7d\u8c03\u5ea6\u6846\u67b6_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/task_routing_flow_grayscale_20261029/\u4efb\u52a1\u8def\u7531\u4e0e\u6267\u884c\u6d41\u7a0b_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "resolved": "plots/task_routing_flow_grayscale_20261029/\u4efb\u52a1\u8def\u7531\u4e0e\u6267\u884c\u6d41\u7a0b_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/uav_service_flow_grayscale_20261029/\u591a\u65e0\u4eba\u673a\u534f\u540c\u5378\u8f7d\u4e0e\u670d\u52a1\u6d41\u7a0b_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "resolved": "plots/uav_service_flow_grayscale_20261029/\u591a\u65e0\u4eba\u673a\u534f\u540c\u5378\u8f7d\u4e0e\u670d\u52a1\u6d41\u7a0b_\u7070\u5ea6\u53ef\u7f16\u8f91\u7248.vsdx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/ablations/all_20261029/01_structure_and_learning_rate.png",
+        "resolved": "plots/ablations/all_20261029/01_structure_and_learning_rate.png",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/\u591a\u65e0\u4eba\u673a\u534f\u540c\u5378\u8f7d\u4e0e\u670d\u52a1\u6d41\u7a0b.vsdx",
+        "resolved": "plots/\u591a\u65e0\u4eba\u673a\u534f\u540c\u5378\u8f7d\u4e0e\u670d\u52a1\u6d41\u7a0b.vsdx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "sections/\u591a\u65e0\u4eba\u673a\u534f\u540c\u5378\u8f7d\u4e0e\u8d44\u6e90\u8c03\u5ea6_\u5f00\u9898\u62a5\u544a.docx",
+        "resolved": "sections/\u591a\u65e0\u4eba\u673a\u534f\u540c\u5378\u8f7d\u4e0e\u8d44\u6e90\u8c03\u5ea6_\u5f00\u9898\u62a5\u544a.docx",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      },
+      {
+        "source": "README.md",
+        "target": "plots/C_D/stage_report_20261021/trend_revision/C_D_\u5b8c\u6574\u8bc4\u4f30\u56fe_\u8d8b\u52bf\u7248_20261021.zip",
+        "resolved": "plots/C_D/stage_report_20261021/trend_revision/C_D_\u5b8c\u6574\u8bc4\u4f30\u56fe_\u8d8b\u52bf\u7248_20261021.zip",
+        "exists_in_proposed_tree": false,
+        "scope": "preserved_README_history",
+        "local_file_exists": false,
+        "classification": "historical_asset_not_available_in_current_workspace_or_public_snapshot"
+      }
+    ]
+  },
+  "tests": {
+    "status": "PASS",
+    "runner": "pytest",
+    "test_targets": [
+      "tests/test_config_cli_runner.py::ConfigTests",
+      "tests/test_ablation_review_20261102.py"
+    ],
+    "passed": 24,
+    "subtests_passed": 2,
+    "summary": "24 passed, 2 subtests passed in 5.35s",
+    "new_training_or_model_evaluation": false
+  },
+  "protection_checks": {
+    "src_config_dashboard_and_frozen_chapter_files_hash_checked": 623,
+    "all_unchanged": true,
+    "existing_training_log_and_model_metadata_checked": 5098,
+    "all_existing_log_model_files_unchanged": true,
+    "original_experiment_HEAD_and_index_unchanged": true
+  },
+  "binary_model_files_in_change_list": 0,
+  "new_training_steps": 0,
+  "new_model_evaluation_episodes": 0,
+  "model_files_copied_or_uploaded": 0,
+  "historical_files_deleted": 0,
+  "main_merged": false,
+  "model_integrity_audit_rerun_this_document_task": false,
+  "model_integrity_results_are_the_existing_verified_audit": true
+}
