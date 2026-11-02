@@ -1,0 +1,147 @@
+{
+  "schema": "original_D_shared_continuation_reference.v1",
+  "status": "PASS",
+  "training_seed": 42,
+  "evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "evaluation": {
+    "28000": {
+      "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/episode_metrics.jsonl",
+      "methods": {
+        "c_feature_credit_qmix": {
+          "generated": 605,
+          "completed": 418,
+          "expired": 147,
+          "truncated": 40,
+          "total_energy_j": 181.35750603436418,
+          "cpu_energy_j": 178.8811640295704,
+          "tx_energy_j": 2.476342004793763,
+          "total_reward": 226.30199612442857,
+          "pooled_completion_ratio": 0.6909090909090909,
+          "scene_mean_completion_ratio": 0.6907388642362068,
+          "pooled_energy_per_completed_task_j": 0.43386963166115833,
+          "completed_task_weighted_e2e_delay_s": 0.42607655502392344
+        },
+        "local_only": {
+          "generated": 605,
+          "completed": 323,
+          "expired": 243,
+          "truncated": 39,
+          "total_energy_j": 118.66321643549148,
+          "cpu_energy_j": 118.66321643549148,
+          "tx_energy_j": 0.0,
+          "total_reward": 24.339156612365652,
+          "pooled_completion_ratio": 0.5338842975206611,
+          "scene_mean_completion_ratio": 0.5372476348982819,
+          "pooled_energy_per_completed_task_j": 0.3673783790572492,
+          "completed_task_weighted_e2e_delay_s": 0.3977089783281734
+        },
+        "heuristic": {
+          "generated": 605,
+          "completed": 371,
+          "expired": 190,
+          "truncated": 44,
+          "total_energy_j": 109.1668506307753,
+          "cpu_energy_j": 108.59256812073247,
+          "tx_energy_j": 0.5742825100428339,
+          "total_reward": 130.11141217079256,
+          "pooled_completion_ratio": 0.6132231404958678,
+          "scene_mean_completion_ratio": 0.6103767378351936,
+          "pooled_energy_per_completed_task_j": 0.29425027124198194,
+          "completed_task_weighted_e2e_delay_s": 0.5313207547169811
+        },
+        "random": {
+          "generated": 605,
+          "completed": 27,
+          "expired": 527,
+          "truncated": 51,
+          "total_energy_j": 48.33501688358488,
+          "cpu_energy_j": 45.85769483506644,
+          "tx_energy_j": 2.4773220485184324,
+          "total_reward": -592.5958615322004,
+          "pooled_completion_ratio": 0.04462809917355372,
+          "scene_mean_completion_ratio": 0.045377182842142136,
+          "pooled_energy_per_completed_task_j": 1.7901858105031436,
+          "completed_task_weighted_e2e_delay_s": 0.58
+        }
+      }
+    },
+    "32000": {
+      "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/episode_metrics.jsonl",
+      "methods": {
+        "c_feature_credit_qmix": {
+          "generated": 605,
+          "completed": 423,
+          "expired": 140,
+          "truncated": 42,
+          "total_energy_j": 183.44164829164723,
+          "cpu_energy_j": 181.28969229619128,
+          "tx_energy_j": 2.1519559954559364,
+          "total_reward": 242.19722278534684,
+          "pooled_completion_ratio": 0.6991735537190082,
+          "scene_mean_completion_ratio": 0.700698016240166,
+          "pooled_energy_per_completed_task_j": 0.4336681992710336,
+          "completed_task_weighted_e2e_delay_s": 0.42416075650118207
+        },
+        "local_only": {
+          "generated": 605,
+          "completed": 323,
+          "expired": 243,
+          "truncated": 39,
+          "total_energy_j": 118.66321643549148,
+          "cpu_energy_j": 118.66321643549148,
+          "tx_energy_j": 0.0,
+          "total_reward": 24.339156612365652,
+          "pooled_completion_ratio": 0.5338842975206611,
+          "scene_mean_completion_ratio": 0.5372476348982819,
+          "pooled_energy_per_completed_task_j": 0.3673783790572492,
+          "completed_task_weighted_e2e_delay_s": 0.3977089783281734
+        },
+        "heuristic": {
+          "generated": 605,
+          "completed": 371,
+          "expired": 190,
+          "truncated": 44,
+          "total_energy_j": 109.1668506307753,
+          "cpu_energy_j": 108.59256812073247,
+          "tx_energy_j": 0.5742825100428339,
+          "total_reward": 130.11141217079256,
+          "pooled_completion_ratio": 0.6132231404958678,
+          "scene_mean_completion_ratio": 0.6103767378351936,
+          "pooled_energy_per_completed_task_j": 0.29425027124198194,
+          "completed_task_weighted_e2e_delay_s": 0.5313207547169811
+        },
+        "random": {
+          "generated": 605,
+          "completed": 27,
+          "expired": 527,
+          "truncated": 51,
+          "total_energy_j": 48.33501688358488,
+          "cpu_energy_j": 45.85769483506644,
+          "tx_energy_j": 2.4773220485184324,
+          "total_reward": -592.5958615322004,
+          "pooled_completion_ratio": 0.04462809917355372,
+          "scene_mean_completion_ratio": 0.045377182842142136,
+          "pooled_energy_per_completed_task_j": 1.7901858105031436,
+          "completed_task_weighted_e2e_delay_s": 0.58
+        }
+      }
+    }
+  },
+  "source_files_sha256": {
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/series_manifest.json": "c71d5adf7fbcfc05cb7809471a27e83cf5eb530e0e69ec13caaa21143c5e5db9",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/summary.json": "b747e9dfab623f96209ce759a5ec60237f65a2f3f14ebe68ed917c39412765e8",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/episode_metrics.jsonl": "52177d3692144799b688ce7f646796b8c8eeb048ce6dbc872c7db083972a3e0f",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/aggregate_metrics.json": "5ba4a2238d2c3272ea681c3f543fc6c117860df6971ff09a6f5186b734d72694",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/evaluation_manifest.json": "786caf595127eaa05de827c1171ee3b154ec7c683403eed52d9dbe917803482f",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/episode_metrics.jsonl": "6087636c662ce045c9d3306eb4054b55678648a4fc83b183424d82f7b06b4e5e",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/aggregate_metrics.json": "6a3f1164540c132c7bc45a98c14b766caa280a5b56693bad4b11a7b24c4afb07",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/evaluation_manifest.json": "26c5fa4f390878954c270cc869423bab60bef43daf07b781ca68722fe087fe98",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/aggregate_metrics.json": "bfdd6becadd0c44ff0a5ced5bb1ec81911e50804843108349385aecc6659d755"
+  }
+}

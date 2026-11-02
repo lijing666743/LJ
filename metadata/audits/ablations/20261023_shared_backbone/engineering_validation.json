@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "date": "2026-10-23",
+  "mode": "shared_single_v1",
+  "python": "3.13.11",
+  "torch": "2.7.1+cu118",
+  "device": "cpu",
+  "engineering_steps": 256,
+  "engineering_episodes": 8,
+  "engineering_updates": 63,
+  "engineering_target_copies": 15,
+  "shadow_steps": 74,
+  "unique_pairs": 2,
+  "evaluation_records": 40,
+  "evaluation_checkpoints": 2,
+  "evaluation_updates": 0,
+  "agent_parameters": 292906,
+  "full_D_agent_parameters": 504362,
+  "removed_parameters": 211456,
+  "dashboard_dimensions": [
+    1400,
+    980
+  ],
+  "tests": {
+    "distinct_collected_cases": 161,
+    "runs": [
+      {
+        "passed": 60,
+        "subtests": 5
+      },
+      {
+        "passed": 89,
+        "subtests": 17
+      },
+      {
+        "passed": 28,
+        "subtests": 10
+      }
+    ],
+    "note": "Runs overlap; do not sum passed counts as distinct tests."
+  },
+  "original_configs_unchanged": 24,
+  "frozen_files_verified": 172,
+  "development_8k_started": false,
+  "claim_boundary": "Engineering verification only; no shared-vs-dual performance result.",
+  "artifacts": {
+    "aggregate_metrics": "logs\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a\\aggregate_metrics.json",
+    "dashboard_csv": "dashboard_logs\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a_metrics.csv",
+    "dashboard_png": "plots\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a_dashboard.png",
+    "final_checkpoint": "logs\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a\\checkpoints\\final.pt"
+  },
+  "series_manifest": "logs\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a\\checkpoint_progress\\series_manifest.json",
+  "file_hashes": {
+    "logs\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a\\aggregate_metrics.json": "48d3e0435416b7c4cbbd3a8098dd42004a0de7e65a58b8c0469d62e62a1bfd03",
+    "dashboard_logs\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a_metrics.csv": "2573ea1e2678a82d76457f9f43a54215866ec4482e342c1094a412e681ed4de3",
+    "plots\\ablations\\d_shared_backbone\\seed42\\engineering\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-539cb955d9d6__git-eb1140cefc4a_dashboard.png": "8037dbd118f78d64d21a129ec7192af1c21ebbfce1bee5fcfa681adbd2aa3168"
+  },
+  "cuda_forward_backward_smoke": {
+    "status": "PASS",
+    "device": "NVIDIA GeForce MX450",
+    "optimizer_updates": 0,
+    "training_run": false
+  }
+}

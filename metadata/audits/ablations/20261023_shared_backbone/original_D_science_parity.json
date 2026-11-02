@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "steps": 64,
+  "updates": 15,
+  "config_hash": "247ec4ebee3e44bf0d118b08cb3c9ec3d31cc6811c1635ec7b71dc1bddd6fdb2",
+  "checks": {
+    "online": true,
+    "target": true,
+    "optimizer": true,
+    "replay": true,
+    "epsilon_rng": true,
+    "credit_collection_state": true,
+    "steps": true,
+    "update_count": true,
+    "updates": true,
+    "episodes": true
+  },
+  "scientific_state_sha256": "3184ed9d65636f62e31c81061b64e78abdc4028f7164b00fca6d469736c9e35a",
+  "excluded_metadata": {
+    "episode_field": "new c_feature_backbone_mode",
+    "tx_pair_field": "initial_state_digest only; recursive dataclass hashing includes new default config field"
+  },
+  "audit_digest_differences": [
+    {
+      "episode": 0,
+      "slot": 4,
+      "pair_index": 0,
+      "old": "ba123c5181eaffa357728935d263b158a65e9da53bdf5a2528d62e36d1519bc8",
+      "current": "c32e8675e555516bddb87779b8c3ca274696db579e697d4099bc81aa3d8a3be7"
+    },
+    {
+      "episode": 0,
+      "slot": 23,
+      "pair_index": 0,
+      "old": "fe2403dbd1482920f85db79507d8d23abc610b0b27ab7469c3e1af09f13e5036",
+      "current": "1ebf93d2713f54c944ce519762e8eb87d078baa4c1e6ca30c14f413514ae7748"
+    }
+  ],
+  "boundary": "No original artifacts changed; comparator-only normalization. Not full bytewise checkpoint identity or performance evidence."
+}

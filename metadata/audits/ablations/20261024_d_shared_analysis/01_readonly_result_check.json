@@ -1,0 +1,91 @@
+{
+  "schema": "d_shared_readonly_reanalysis.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-10-24T00:10:53.977794+00:00",
+  "checks": [
+    "four CSV comparison rows exactly equal original comparison JSON",
+    "five 40k scene sums equal both variant aggregate metrics",
+    "energy/completion and completion-weighted delay recomputed"
+  ],
+  "training_or_environment_execution": false,
+  "new_model_load_or_parameter_update": false,
+  "sources_sha256": {
+    "metadata/audits/ablations/20261023_shared_backbone/seed42_40k/04_comparison.json": "4aa18036e9c34cd8d2bd9febb67e7b548a6f098b6cc93e4327f61fbcbc3567e4",
+    "dashboard_logs/ablations/d_shared_backbone/seed42/40k/comparison/D_vs_DShared_seed42_36k40k.csv": "51882b1f73cc923c00e1199b720765bafc6a895185ace1cf1a184add3f1b25b7",
+    "metadata/audits/ablations/20261023_shared_backbone/seed42_40k/02_training_validation.json": "f009a4192c87aba9b313e3bdc7685bae25b77e26752b3cea04885c45b334edac",
+    "metadata/audits/ablations/20261023_shared_backbone/seed42_40k/03_evaluation_validation.json": "c52df1bc46dca3f92abb9c6317a7aa4a76864ac2828e2b360ad3bd6a065bc94e",
+    "src/models/c_feature_qmix_credit.py": "60c7c8e9a78494ac2f6625fe0723adc7e71bcf56313ef54482d19172ca728d56",
+    "src/models/qmix_replay.py": "ea964ab73d8d50a15567bedb04aebdc21264ab70ed4a7ef5cde26e6c5835d576",
+    "src/models/c_feature_qmix_shared.py": "006c95ed299f50caf81eadbe4ec2f321c3f2b2a3d008be1e3aef2f3b5148f6e6",
+    "src/models/c_feature_qmix_agent.py": "4c1f4674df49732b209a045b012e49d1a438b2850f6388e9d9961bc0332e5829"
+  },
+  "final_40000_rows": [
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 425,
+      "expired": 139,
+      "truncated": 41,
+      "total_energy_j": 182.37186433355242,
+      "cpu_energy_j": 180.24739952428874,
+      "tx_energy_j": 2.124464809263685,
+      "total_reward": 244.3598628684019,
+      "pooled_completion_ratio": 0.7024793388429752,
+      "scene_mean_completion_ratio": 0.7035111335754964,
+      "pooled_energy_per_completed_task_j": 0.42911026902012334,
+      "completed_task_weighted_e2e_delay_s": 0.4154823529411765
+    },
+    {
+      "variant": "D-Shared",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 430,
+      "expired": 134,
+      "truncated": 41,
+      "total_energy_j": 182.53485561062337,
+      "cpu_energy_j": 180.99093513027714,
+      "tx_energy_j": 1.5439204803462558,
+      "total_reward": 255.7951685983515,
+      "pooled_completion_ratio": 0.7107438016528925,
+      "scene_mean_completion_ratio": 0.7113743392701031,
+      "pooled_energy_per_completed_task_j": 0.424499664210752,
+      "completed_task_weighted_e2e_delay_s": 0.40213953488372095
+    }
+  ],
+  "per_scene_completed_difference": [
+    {
+      "evaluation_seed": 1042,
+      "D_completed": 105,
+      "shared_completed": 105,
+      "shared_minus_D": 0
+    },
+    {
+      "evaluation_seed": 1043,
+      "D_completed": 85,
+      "shared_completed": 87,
+      "shared_minus_D": 2
+    },
+    {
+      "evaluation_seed": 1044,
+      "D_completed": 90,
+      "shared_completed": 87,
+      "shared_minus_D": -3
+    },
+    {
+      "evaluation_seed": 1045,
+      "D_completed": 73,
+      "shared_completed": 74,
+      "shared_minus_D": 1
+    },
+    {
+      "evaluation_seed": 1046,
+      "D_completed": 72,
+      "shared_completed": 77,
+      "shared_minus_D": 5
+    }
+  ],
+  "causal_conclusion": "Task-Event交互存在源码路径，但当前结果不能识别因果；新实验仅为建议，未启动。"
+}

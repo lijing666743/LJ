@@ -36,6 +36,7 @@ class Runner:
             context.resume_from is None
             and context.evaluate_from is None
             and context.warm_start_from is None
+            and context.pause_at_step is None
         ):
             result = handler(config)
         else:

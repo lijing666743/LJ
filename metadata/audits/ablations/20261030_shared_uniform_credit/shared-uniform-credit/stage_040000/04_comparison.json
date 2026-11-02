@@ -1,0 +1,87 @@
+{
+  "schema": "shared_uniform_credit_three_group_comparison.v1",
+  "status": "PASS",
+  "primary_report_step": 40000,
+  "training_seed": 42,
+  "rows": [
+    {
+      "variant": "D-Shared",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 430,
+      "expired": 134,
+      "truncated": 41,
+      "completion_ratio": 0.7107438016528925,
+      "total_energy_j": 182.53485561062337,
+      "cpu_energy_j": 180.99093513027714,
+      "tx_energy_j": 1.5439204803462558,
+      "energy_per_completed_task_j": 0.424499664210752,
+      "completed_task_weighted_e2e_delay_s": 0.40213953488372095,
+      "total_reward": 255.7951685983515
+    },
+    {
+      "variant": "Shared−Responsibility",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 415,
+      "expired": 151,
+      "truncated": 39,
+      "completion_ratio": 0.6859504132231405,
+      "total_energy_j": 179.21144093154714,
+      "cpu_energy_j": 177.39481220754604,
+      "tx_energy_j": 1.8166287240010872,
+      "energy_per_completed_task_j": 0.4318347974254148,
+      "completed_task_weighted_e2e_delay_s": 0.40187951807228917,
+      "total_reward": 222.32744002491054
+    },
+    {
+      "variant": "Shared+Uniform-TD",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 412,
+      "expired": 150,
+      "truncated": 43,
+      "completion_ratio": 0.6809917355371901,
+      "total_energy_j": 175.49341001095772,
+      "cpu_energy_j": 173.60777034859237,
+      "tx_energy_j": 1.8856396623653415,
+      "energy_per_completed_task_j": 0.4259548786673731,
+      "completed_task_weighted_e2e_delay_s": 0.4092718446601942,
+      "total_reward": 219.69406345274194
+    }
+  ],
+  "interaction": {
+    "metrics": {
+      "completed": {
+        "responsibility_minus_uniform": 18,
+        "uniform_minus_off": -3,
+        "responsibility_minus_off": 15
+      },
+      "completion_ratio": {
+        "responsibility_minus_uniform": 0.02975206611570247,
+        "uniform_minus_off": -0.0049586776859504855,
+        "responsibility_minus_off": 0.024793388429751984
+      },
+      "total_energy_j": {
+        "responsibility_minus_uniform": 7.04144559966565,
+        "uniform_minus_off": -3.7180309205894275,
+        "responsibility_minus_off": 3.3234146790762225
+      },
+      "energy_per_completed_task_j": {
+        "responsibility_minus_uniform": -0.0014552144566210568,
+        "uniform_minus_off": -0.0058799187580417245,
+        "responsibility_minus_off": -0.007335133214662781
+      },
+      "completed_task_weighted_e2e_delay_s": {
+        "responsibility_minus_uniform": -0.007132309776473222,
+        "uniform_minus_off": 0.007392326587905007,
+        "responsibility_minus_off": 0.0002600168114317847
+      }
+    },
+    "claim_boundary": "Single seed descriptive differences; no novelty, significance or equivalence claim"
+  },
+  "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\shared_uniform_credit\\seed42\\shared-uniform-credit\\40k\\comparison\\Shared_Responsibility_Uniform_seed42_final_40000.csv"
+}

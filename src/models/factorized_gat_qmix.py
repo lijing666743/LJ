@@ -320,7 +320,11 @@ class FactorizedQMIX(nn.Module):
 
 
 def build_qmix_agent(config):
+    config.validate()
     if config.method_id == "c_feature_credit_qmix":
+        if config.training.qmix.c_feature_backbone_mode == "shared_single_v1":
+            from .c_feature_qmix_shared import SharedCFeatureQNetwork
+            return SharedCFeatureQNetwork(config)
         from .c_feature_qmix_agent import CFeatureQNetwork
         return CFeatureQNetwork(config)
     return FactorizedGATQNetwork(config)

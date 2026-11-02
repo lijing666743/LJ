@@ -1,16 +1,20 @@
 {
   "schema": "current_workspace_navigation.v1",
-  "updated_at_utc": "2026-10-20T17:22:17.786199+00:00",
+  "updated_at_utc": "2026-11-02T01:01:05.511611+00:00",
   "purpose": "Current navigation; historical identity manifests remain unchanged",
   "navigation": {
     "overview": "README.md",
     "directory_guide": "docs/DIRECTORY_GUIDE.md",
-    "current_status": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+    "current_status": "sections/results/20261102_ALL_ABLATIONS_REVIEW_AND_DECISIONS.md",
     "results": "docs/results/README.md",
     "configurations": "experiments/README.md",
     "paper": "sections/README.md",
     "audit": "metadata/README.md",
-    "methods": "metadata/METHOD_CATALOG.json"
+    "methods": "metadata/METHOD_CATALOG.json",
+    "experiment_index": "sections/experiments/README.md",
+    "next_experiments": "sections/planning/20261102_NEXT_EXPERIMENTS_PLAN.md",
+    "latest_credit_comparison": "dashboard_logs/credit_evidence/20261031_off43/Shared_ON_OFF_Uniform_seed42_43_final_40000.csv",
+    "housekeeping": "metadata/cleanup/20261102_repository_cleanup/README.md"
   },
   "completed_training_budgets": {
     "C": {
@@ -430,7 +434,7 @@
     ],
     "evaluation_timing": "after_all_training_stages_completed",
     "deferred_evaluation_workflow_preflight": "metadata/audits/qmix_c_matched/20261019/seed43_8k40k_deferred_evaluation_preflight.json",
-    "next_required_action": "Specify matched C/D ablations and held-out protocol; no automatic training, budget extension or algorithm change.",
+    "next_required_action": "Review verified current-stage figures with advisor; ablation planning deferred by latest user request. No automatic experiments or main-method switch.",
     "frozen_evaluation_completed_seed_budgets": {
       "43": 40000,
       "44": 40000
@@ -635,5 +639,132 @@
     "independent_final_audit_completed": true,
     "current_status": "completed_and_independently_verified",
     "last_completed_stage_optimizer_updates": 1249
-  }
+  },
+  "latest_bounded_diagnostic": {
+    "method": "c_feature_credit_qmix",
+    "training_seed": 44,
+    "comparison_steps": [
+      36000,
+      40000
+    ],
+    "status": "completed_passive_and_matched_replay_diagnostic",
+    "audit": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/04_diagnostic_validation_and_conclusions.json",
+    "report": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+    "diagnostic_episodes": 10,
+    "diagnostic_environment_steps": 5000,
+    "network_updates": 0,
+    "algorithm_reward_config_or_checkpoint_modified": false,
+    "next_recommendation": "Specify independent CPU rule candidate and C/D matched comparison boundary; no new training or C intervention yet.",
+    "followup_audit": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/07_cpu_idle_intervention_independent_analysis.json",
+    "cross_seed_followup_audit": "metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/03_independent_analysis.json"
+  },
+  "latest_cpu_idle_intervention": {
+    "status": "completed_and_independently_verified",
+    "method": "c_feature_credit_qmix",
+    "training_seed": 44,
+    "comparison_steps": [
+      36000,
+      40000
+    ],
+    "diagnostic_episodes": 10,
+    "diagnostic_environment_steps": 5000,
+    "network_updates": 0,
+    "additional_shadow_steps": 0,
+    "control_completed": [
+      423,
+      409
+    ],
+    "intervention_completed": [
+      435,
+      441
+    ],
+    "audit": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/07_cpu_idle_intervention_independent_analysis.json",
+    "run_validation": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/06_cpu_idle_intervention_run_check.json",
+    "report": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+    "formal_D44_40k_completed_unchanged": 409,
+    "next_recommendation": "Specify independent CPU rule candidate and C/D matched comparison boundary; no new training or C intervention yet.",
+    "cross_seed_followup_audit": "metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/03_independent_analysis.json"
+  },
+  "latest_cpu_idle_cross_seed": {
+    "status": "completed_and_independently_verified",
+    "method": "c_feature_credit_qmix",
+    "training_steps": 40000,
+    "new_training_seeds_evaluated": [
+      42,
+      43
+    ],
+    "reused_training_seed": 44,
+    "original_completed": [
+      425,
+      419,
+      409
+    ],
+    "intervention_completed": [
+      439,
+      434,
+      441
+    ],
+    "new_diagnostic_episodes": 10,
+    "new_environment_steps": 5000,
+    "network_updates": 0,
+    "combined_40k_diagnostic_episodes_including_seed44": 15,
+    "audit": "metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/03_independent_analysis.json",
+    "run_validation": "metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/02_execution_check.json",
+    "report": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+    "formal_results_unchanged": true,
+    "next_recommendation": "C matched frozen intervention now completed; see latest_c_cpu_idle_matched. No new training."
+  },
+  "latest_c_cpu_idle_matched": {
+    "status": "completed_and_independently_verified",
+    "training_seeds": [
+      42,
+      43,
+      44
+    ],
+    "training_steps": 40000,
+    "new_C_episodes": 15,
+    "new_environment_steps": 7500,
+    "reused_D_episodes": 15,
+    "original_C_completed": [
+      412,
+      391,
+      370
+    ],
+    "intervention_C_completed": [
+      412,
+      393,
+      370
+    ],
+    "intervention_D_completed": [
+      439,
+      434,
+      441
+    ],
+    "network_updates": 0,
+    "shadow_steps": 0,
+    "adapter_tests_passed": 12,
+    "C_intervention_events": 25,
+    "C_exact_unchanged_episodes": 14,
+    "audit": "metadata\\audits\\qmix_c_matched\\20261021\\c_cpu_idle_matched_40k\\03_independent_analysis.json",
+    "run_validation": "metadata\\audits\\qmix_c_matched\\20261021\\c_cpu_idle_matched_40k\\02_execution_check.json",
+    "report": "sections\\results\\20261018_C_FEATURE_CREDIT_QMIX.md",
+    "formal_results_unchanged": true,
+    "next_recommendation": "Specify independent D plus CPU inference candidate and matched ablations; no automatic training or main-method switch."
+  },
+  "current_user_priority": {
+    "scope": "organize existing experiments and verified current-stage figures for advisor review",
+    "main_method_switch_decided": false,
+    "ablation_work_deferred_by_user": true,
+    "new_training_allowed_in_this_task": false,
+    "figure_directory": "plots\\C_D\\stage_report_20261021\\trend_revision",
+    "figure_manifest": "plots\\C_D\\stage_report_20261021\\trend_revision\\figure_manifest.json",
+    "data_audit": "metadata/audits/figures/20261021_cd_trend_revision/01_independent_plot_check.json",
+    "main_figure_count": 9,
+    "separately_labelled_diagnostic_figure_count": 1,
+    "previous_figure_directory": "plots\\C_D\\stage_report_20261021",
+    "reporting_audit": "metadata/audits/figures/20261021_cd_trend_revision/02_reporting_visual_check.json",
+    "auxiliary_figure_count": 4,
+    "PNG_archive": "plots\\C_D\\stage_report_20261021\\trend_revision\\C_D_完整评估图_趋势版_20261021.zip"
+  },
+  "navigation_note_20261102": "Navigation updated only; old budget/identity fields retain their original historical scope. No artifact relocation."
 }

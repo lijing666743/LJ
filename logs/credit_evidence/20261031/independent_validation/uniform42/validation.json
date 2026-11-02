@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "job_sha256": "4f10c6c23bcfa826121ff2b4ff07d1e046ba9a0cc872a98b58a557b634e3238d",
+  "checkpoint_sha256": "5d7ba7e12dff76092b0c00192a5ef10b1b837c6f819a15e90e6b40ef8a3b29ef",
+  "summary": {
+    "generated": 2373,
+    "completed": 1712,
+    "expired": 532,
+    "truncated": 129,
+    "completion_ratio": 0.7214496418036241,
+    "total_energy_j": 776.9569713399153,
+    "energy_per_completed_task_j": 0.4538300066237823,
+    "completed_task_weighted_e2e_delay_s": 0.3661331775700935
+  },
+  "actual_executed_episodes": 20,
+  "network_updates": 0,
+  "training_calls": 0,
+  "artifacts_sha256": {
+    "D:\\My_project_li\\logs\\credit_evidence\\20261031\\independent_validation\\uniform42\\episodes.jsonl": "0b63902bf6424b844d9d993b3fa8b4ea9b3e2e46291191a4f9133406dc57fc6d",
+    "D:\\My_project_li\\logs\\credit_evidence\\20261031\\independent_validation\\uniform42\\manifest.json": "3e196978e09094430b6aa4ea79b3fb795d67e2902720c436aa97f57b525e880b"
+  }
+}

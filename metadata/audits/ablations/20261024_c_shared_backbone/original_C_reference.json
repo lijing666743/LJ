@@ -1,0 +1,234 @@
+{
+  "schema": "c_shared_original_reference.v1",
+  "status": "PASS",
+  "training_seed": 42,
+  "evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "episode_horizon": 500,
+  "production_protocol": true,
+  "points": {
+    "4000": {
+      "records_path": "logs/C/seed42/8k/checkpoint_progress/20261013_4k8k/evaluations/development-service-eval__remote_stress_v2__chk-2a92745919ef__cfg-d2463e1929ea__eval-b43a8e43300f/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/8k/checkpoint_progress/20261013_4k8k/evaluations/development-service-eval__remote_stress_v2__chk-2a92745919ef__cfg-d2463e1929ea__eval-b43a8e43300f/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-2a92745919ef__cfg-d2463e1929ea__eval-b43a8e43300f",
+      "summary": {
+        "generated": 605,
+        "completed": 280,
+        "expired": 284,
+        "truncated": 41,
+        "completion_ratio": 0.4628099173553719,
+        "total_energy_j": 142.68592995692717,
+        "cpu_energy_j": 139.72596565523088,
+        "tx_energy_j": 2.959964301696276,
+        "energy_per_completed_task_j": 0.5095926069890256,
+        "completed_task_weighted_e2e_delay_s": 0.47471428571428576,
+        "total_reward": -63.5138267973994
+      }
+    },
+    "8000": {
+      "records_path": "logs/C/seed42/8k/evaluation/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/8k/evaluation/evaluation_manifest.json",
+      "evaluation_run_id": "formal-eval__remote_stress_v2__chk-58da11c49bde__cfg-d2463e1929ea__eval-e866f9e0ccb7",
+      "summary": {
+        "generated": 605,
+        "completed": 329,
+        "expired": 233,
+        "truncated": 43,
+        "completion_ratio": 0.543801652892562,
+        "total_energy_j": 149.11728433857456,
+        "cpu_energy_j": 147.2341435699446,
+        "tx_energy_j": 1.8831407686299713,
+        "energy_per_completed_task_j": 0.45324402534521147,
+        "completed_task_weighted_e2e_delay_s": 0.4299696048632219,
+        "total_reward": 38.82044826788365
+      }
+    },
+    "12000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/12k/evaluations/development-service-eval__remote_stress_v2__chk-7c9034e00432__cfg-d2463e1929ea__eval-f819edd6abf8/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/12k/evaluations/development-service-eval__remote_stress_v2__chk-7c9034e00432__cfg-d2463e1929ea__eval-f819edd6abf8/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-7c9034e00432__cfg-d2463e1929ea__eval-f819edd6abf8",
+      "summary": {
+        "generated": 605,
+        "completed": 353,
+        "expired": 208,
+        "truncated": 44,
+        "completion_ratio": 0.5834710743801653,
+        "total_energy_j": 162.17042920232436,
+        "cpu_energy_j": 159.41341866747572,
+        "tx_energy_j": 2.7570105348486416,
+        "energy_per_completed_task_j": 0.4594063150207489,
+        "completed_task_weighted_e2e_delay_s": 0.43178470254957513,
+        "total_reward": 89.63880974250526
+      }
+    },
+    "16000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/16k/evaluations/development-service-eval__remote_stress_v2__chk-dc8754d78711__cfg-d2463e1929ea__eval-fffa0489957e/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/16k/evaluations/development-service-eval__remote_stress_v2__chk-dc8754d78711__cfg-d2463e1929ea__eval-fffa0489957e/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-dc8754d78711__cfg-d2463e1929ea__eval-fffa0489957e",
+      "summary": {
+        "generated": 605,
+        "completed": 388,
+        "expired": 175,
+        "truncated": 42,
+        "completion_ratio": 0.6413223140495867,
+        "total_energy_j": 179.31180621642775,
+        "cpu_energy_j": 175.2645554296479,
+        "tx_energy_j": 4.047250786779842,
+        "energy_per_completed_task_j": 0.4621438304547107,
+        "completed_task_weighted_e2e_delay_s": 0.4056185567010309,
+        "total_reward": 167.42089542972272
+      }
+    },
+    "20000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/20k/evaluations/development-service-eval__remote_stress_v2__chk-afd9b73163e6__cfg-d2463e1929ea__eval-907f54d57ed6/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/20k/evaluations/development-service-eval__remote_stress_v2__chk-afd9b73163e6__cfg-d2463e1929ea__eval-907f54d57ed6/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-afd9b73163e6__cfg-d2463e1929ea__eval-907f54d57ed6",
+      "summary": {
+        "generated": 605,
+        "completed": 414,
+        "expired": 149,
+        "truncated": 42,
+        "completion_ratio": 0.684297520661157,
+        "total_energy_j": 190.45762927936954,
+        "cpu_energy_j": 184.55729395492358,
+        "tx_energy_j": 5.900335324445965,
+        "energy_per_completed_task_j": 0.4600425828004095,
+        "completed_task_weighted_e2e_delay_s": 0.4166666666666667,
+        "total_reward": 222.66814904051023
+      }
+    },
+    "24000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/24k/evaluations/development-service-eval__remote_stress_v2__chk-ceb8caf8beeb__cfg-d2463e1929ea__eval-bc65caa18154/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/24k/evaluations/development-service-eval__remote_stress_v2__chk-ceb8caf8beeb__cfg-d2463e1929ea__eval-bc65caa18154/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-ceb8caf8beeb__cfg-d2463e1929ea__eval-bc65caa18154",
+      "summary": {
+        "generated": 605,
+        "completed": 415,
+        "expired": 147,
+        "truncated": 43,
+        "completion_ratio": 0.6859504132231405,
+        "total_energy_j": 189.32384072282557,
+        "cpu_energy_j": 184.05558759605532,
+        "tx_energy_j": 5.268253126770259,
+        "energy_per_completed_task_j": 0.4562020258381339,
+        "completed_task_weighted_e2e_delay_s": 0.4108915662650602,
+        "total_reward": 226.26646662020286
+      }
+    },
+    "28000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/28k/evaluations/development-service-eval__remote_stress_v2__chk-940cef6a89ff__cfg-d2463e1929ea__eval-3c01c8197f59/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/28k/evaluations/development-service-eval__remote_stress_v2__chk-940cef6a89ff__cfg-d2463e1929ea__eval-3c01c8197f59/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-940cef6a89ff__cfg-d2463e1929ea__eval-3c01c8197f59",
+      "summary": {
+        "generated": 605,
+        "completed": 410,
+        "expired": 151,
+        "truncated": 44,
+        "completion_ratio": 0.6776859504132231,
+        "total_energy_j": 189.824368949893,
+        "cpu_energy_j": 183.667997567629,
+        "tx_energy_j": 6.156371382263998,
+        "energy_per_completed_task_j": 0.46298626573144636,
+        "completed_task_weighted_e2e_delay_s": 0.42346341463414633,
+        "total_reward": 217.0124810161452
+      }
+    },
+    "32000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/32k/evaluations/development-service-eval__remote_stress_v2__chk-7b1191d87095__cfg-d2463e1929ea__eval-154698747fec/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261014_16k32k/32k/evaluations/development-service-eval__remote_stress_v2__chk-7b1191d87095__cfg-d2463e1929ea__eval-154698747fec/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-7b1191d87095__cfg-d2463e1929ea__eval-154698747fec",
+      "summary": {
+        "generated": 605,
+        "completed": 416,
+        "expired": 146,
+        "truncated": 43,
+        "completion_ratio": 0.687603305785124,
+        "total_energy_j": 192.23415894392812,
+        "cpu_energy_j": 186.25971401721947,
+        "tx_energy_j": 5.97444492670865,
+        "energy_per_completed_task_j": 0.4621013436152118,
+        "completed_task_weighted_e2e_delay_s": 0.42091346153846154,
+        "total_reward": 228.50989061432784
+      }
+    },
+    "36000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261014_32k40k/36k/evaluations/development-service-eval__remote_stress_v2__chk-978e17ee04bf__cfg-d2463e1929ea__eval-88394a17cfc6/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261014_32k40k/36k/evaluations/development-service-eval__remote_stress_v2__chk-978e17ee04bf__cfg-d2463e1929ea__eval-88394a17cfc6/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-978e17ee04bf__cfg-d2463e1929ea__eval-88394a17cfc6",
+      "summary": {
+        "generated": 605,
+        "completed": 413,
+        "expired": 151,
+        "truncated": 41,
+        "completion_ratio": 0.6826446280991736,
+        "total_energy_j": 188.55139077556208,
+        "cpu_energy_j": 182.56940180514033,
+        "tx_energy_j": 5.981988970421754,
+        "energy_per_completed_task_j": 0.4565408977616515,
+        "completed_task_weighted_e2e_delay_s": 0.4247457627118644,
+        "total_reward": 218.05648618683182
+      }
+    },
+    "40000": {
+      "records_path": "logs/C/seed42/checkpoint_progress/20261014_32k40k/40k/evaluations/development-service-eval__remote_stress_v2__chk-bb2cff17b356__cfg-d2463e1929ea__eval-a9653a49fce5/episode_metrics.jsonl",
+      "manifest_path": "logs/C/seed42/checkpoint_progress/20261014_32k40k/40k/evaluations/development-service-eval__remote_stress_v2__chk-bb2cff17b356__cfg-d2463e1929ea__eval-a9653a49fce5/evaluation_manifest.json",
+      "evaluation_run_id": "development-service-eval__remote_stress_v2__chk-bb2cff17b356__cfg-d2463e1929ea__eval-a9653a49fce5",
+      "summary": {
+        "generated": 605,
+        "completed": 412,
+        "expired": 151,
+        "truncated": 42,
+        "completion_ratio": 0.6809917355371901,
+        "total_energy_j": 187.70649261883867,
+        "cpu_energy_j": 182.3333111956157,
+        "tx_energy_j": 5.373181423222952,
+        "energy_per_completed_task_j": 0.45559828305543365,
+        "completed_task_weighted_e2e_delay_s": 0.4148058252427185,
+        "total_reward": 217.16409276483947
+      }
+    }
+  },
+  "source_files_sha256": {
+    "logs/C/seed42/8k/checkpoint_progress/20261013_4k8k/evaluations/development-service-eval__remote_stress_v2__chk-2a92745919ef__cfg-d2463e1929ea__eval-b43a8e43300f/episode_metrics.jsonl": "6545cd7fd8edd8371b69d9544864ed963582992a086e0f762c728c68c23c79ee",
+    "logs/C/seed42/8k/checkpoint_progress/20261013_4k8k/evaluations/development-service-eval__remote_stress_v2__chk-2a92745919ef__cfg-d2463e1929ea__eval-b43a8e43300f/evaluation_manifest.json": "6ae559c7e3d76cf61473143245c0a384050833ff43c90d349f1ef6d3cf961d96",
+    "logs/C/seed42/8k/evaluation/episode_metrics.jsonl": "3069ef82394e81f23cf1a624ed21b832d86f3ab0761533169b53ad0256c3bd2d",
+    "logs/C/seed42/8k/evaluation/evaluation_manifest.json": "eb5a1334f67e057150752bc1d549d061fea1352980376732cea3a48f43043a06",
+    "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/12k/evaluations/development-service-eval__remote_stress_v2__chk-7c9034e00432__cfg-d2463e1929ea__eval-f819edd6abf8/episode_metrics.jsonl": "77df2bdeda07d1185e2654443737d24d09edaf80ae674a324eb1943cbeb3da2f",
+    "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/12k/evaluations/development-service-eval__remote_stress_v2__chk-7c9034e00432__cfg-d2463e1929ea__eval-f819edd6abf8/evaluation_manifest.json": "54d9c94dc142e8a8bde92419271f63f3b3f612e4c2a655ac2c0231874680b620",
+    "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/16k/evaluations/development-service-eval__remote_stress_v2__chk-dc8754d78711__cfg-d2463e1929ea__eval-fffa0489957e/episode_metrics.jsonl": "146e46a2764885b55aec66ef8775cda49ba7c5c98b428f27567ea17efd6585da",
+    "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/16k/evaluations/development-service-eval__remote_stress_v2__chk-dc8754d78711__cfg-d2463e1929ea__eval-fffa0489957e/evaluation_manifest.json": "6e7204615d8cc9f6659b8e9f040fefe703c4251e3209daeec2c3f58edfe5fd72",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/20k/evaluations/development-service-eval__remote_stress_v2__chk-afd9b73163e6__cfg-d2463e1929ea__eval-907f54d57ed6/episode_metrics.jsonl": "a854e46620be086c5d56770376959c29adcdca404be51e4644b7eef71233f4cd",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/20k/evaluations/development-service-eval__remote_stress_v2__chk-afd9b73163e6__cfg-d2463e1929ea__eval-907f54d57ed6/evaluation_manifest.json": "522870721564f01e2d30a695e95f73185d59dfaa9158cd2ded8ac536bc282c33",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/24k/evaluations/development-service-eval__remote_stress_v2__chk-ceb8caf8beeb__cfg-d2463e1929ea__eval-bc65caa18154/episode_metrics.jsonl": "a3c2faefbb26d9176aa4aa6273546b3364bb67701061a671e0dc8121136fcb71",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/24k/evaluations/development-service-eval__remote_stress_v2__chk-ceb8caf8beeb__cfg-d2463e1929ea__eval-bc65caa18154/evaluation_manifest.json": "25915f593ad67306a6450494cba972580f491573dde8c7eec8062292f467952e",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/28k/evaluations/development-service-eval__remote_stress_v2__chk-940cef6a89ff__cfg-d2463e1929ea__eval-3c01c8197f59/episode_metrics.jsonl": "b1d535fc4ed68d8083c54ba0c04ace54722433f6e3ef0255df76f4705e462e40",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/28k/evaluations/development-service-eval__remote_stress_v2__chk-940cef6a89ff__cfg-d2463e1929ea__eval-3c01c8197f59/evaluation_manifest.json": "36e74ad28795768ad1936d3058c2d17773590e4a5df18e9b183202a905e96f0d",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/32k/evaluations/development-service-eval__remote_stress_v2__chk-7b1191d87095__cfg-d2463e1929ea__eval-154698747fec/episode_metrics.jsonl": "ea6c37f5f16651ab914ae3e625539c3701302d5cc032088ef98529673c71d95b",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/32k/evaluations/development-service-eval__remote_stress_v2__chk-7b1191d87095__cfg-d2463e1929ea__eval-154698747fec/evaluation_manifest.json": "7b157dafd8f1173932a08c7c932f6a1e42d3a4ca47fe4c938b2653bab6cbac0d",
+    "metadata/audits/c32k_progress/20261014_16k32k/comparison_summary.json": "6ff5f4fc21b532d294f651854da56d3aecf85354404a11151328bf1551ffdd90",
+    "metadata/audits/c32k_progress/20261014_16k32k/source_evaluation_runs.json": "01d7ec2d5848f0eb7b85926e989eb0dafe53250d6deaf9df180c3e0a10fa62b9",
+    "metadata/audits/checkpoint_progress/20261013_4k8k12k16k/comparison_summary.json": "b23720f6b7d9d73e94c37aff2b68da96b90d7839b5da35fe9886c1fd28d59ed2",
+    "metadata/audits/c40k_progress/20261014_32k40k/C_36k_run.json": "8c6ce8e9879ab3aceb84cb03fdb0f48d0ea11c6eb7f7d44333c9020e97953cd4",
+    "metadata/audits/c40k_progress/20261014_32k40k/C_40k_run.json": "b5976b2647b68c0e495beec1cd5ad965b6c0f546585403d5ad337338fe6b9f2f",
+    "logs/C/seed42/8k/checkpoint_progress/20261013_4k8k/evaluations/development-service-eval__remote_stress_v2__chk-2a92745919ef__cfg-d2463e1929ea__eval-b43a8e43300f/aggregate_metrics.json": "f1d45428ee7384d445c10ab47e19c1a35dd35d966d6ca04061ee7567c33c3967",
+    "logs/C/seed42/8k/evaluation/aggregate_metrics.json": "3b61d52a10c29bb15ab6478a5aeeacb5702a765b0b9132ca1968c1f36d1156dc",
+    "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/12k/evaluations/development-service-eval__remote_stress_v2__chk-7c9034e00432__cfg-d2463e1929ea__eval-f819edd6abf8/aggregate_metrics.json": "0331fa58ada06bc5ccb73c50485eca92aa75339720108351ab61e71141976900",
+    "logs/C/seed42/checkpoint_progress/20261013_4k8k12k16k/16k/evaluations/development-service-eval__remote_stress_v2__chk-dc8754d78711__cfg-d2463e1929ea__eval-fffa0489957e/aggregate_metrics.json": "0ae2da8eb18fae8bd5843632764573c0934fd2d867bb23c3a2b3558862324855",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/20k/evaluations/development-service-eval__remote_stress_v2__chk-afd9b73163e6__cfg-d2463e1929ea__eval-907f54d57ed6/aggregate_metrics.json": "85e62cdace773a5fa42fe67850d3de0cbb961036937bb50686d97f22f72f1182",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/24k/evaluations/development-service-eval__remote_stress_v2__chk-ceb8caf8beeb__cfg-d2463e1929ea__eval-bc65caa18154/aggregate_metrics.json": "c846f3dd25eefcb2724fb99933727a03aa32255ffeebe513873b2d8b1c71320e",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/28k/evaluations/development-service-eval__remote_stress_v2__chk-940cef6a89ff__cfg-d2463e1929ea__eval-3c01c8197f59/aggregate_metrics.json": "17dc5b457951f10c38d056a66804603ac07fea8c33347f0334f8f6d7eabd3e1f",
+    "logs/C/seed42/checkpoint_progress/20261014_16k32k/32k/evaluations/development-service-eval__remote_stress_v2__chk-7b1191d87095__cfg-d2463e1929ea__eval-154698747fec/aggregate_metrics.json": "986ef57ac0c40ea83c700100fa4e25f4143f8344b6b7fae468bc8f4a45b267a9",
+    "logs/C/seed42/checkpoint_progress/20261014_32k40k/36k/evaluations/development-service-eval__remote_stress_v2__chk-978e17ee04bf__cfg-d2463e1929ea__eval-88394a17cfc6/episode_metrics.jsonl": "5756f1799297436e0c847e7e7a4d03ec0aff6b4c0f3632f96e38e9e5fbfc45d9",
+    "logs/C/seed42/checkpoint_progress/20261014_32k40k/36k/evaluations/development-service-eval__remote_stress_v2__chk-978e17ee04bf__cfg-d2463e1929ea__eval-88394a17cfc6/evaluation_manifest.json": "79e06ec22ddb66f5a5cd1bce2f55bd507958c97fc0e484ad83413e4f2becdfde",
+    "logs/C/seed42/checkpoint_progress/20261014_32k40k/36k/evaluations/development-service-eval__remote_stress_v2__chk-978e17ee04bf__cfg-d2463e1929ea__eval-88394a17cfc6/aggregate_metrics.json": "5755ca74320df0e61835b00272d4be155874ad6ace542973ff23ef698c568b37",
+    "logs/C/seed42/checkpoint_progress/20261014_32k40k/40k/evaluations/development-service-eval__remote_stress_v2__chk-bb2cff17b356__cfg-d2463e1929ea__eval-a9653a49fce5/episode_metrics.jsonl": "05da6b5a2512616c9bf8806b6a28cd389f0a2fd4a09fa701c49339524891536c",
+    "logs/C/seed42/checkpoint_progress/20261014_32k40k/40k/evaluations/development-service-eval__remote_stress_v2__chk-bb2cff17b356__cfg-d2463e1929ea__eval-a9653a49fce5/evaluation_manifest.json": "59e78ffc4d4909ac555c99a9e81e853d09f3a3e71bd41b829e251e88f81e0857",
+    "logs/C/seed42/checkpoint_progress/20261014_32k40k/40k/evaluations/development-service-eval__remote_stress_v2__chk-bb2cff17b356__cfg-d2463e1929ea__eval-a9653a49fce5/aggregate_metrics.json": "78fc9f765c1b2e1574d157cfe8ecc2d70932b87cc5e8ccd6bd2f78c7ccfd19cf"
+  },
+  "source_boundary": "Existing immutable original-C records only; no checkpoint loading or rerunning"
+}

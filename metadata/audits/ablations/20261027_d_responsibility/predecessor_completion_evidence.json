@@ -1,0 +1,175 @@
+{
+  "schema": "d_responsibility_predecessor_completion_evidence.v1",
+  "observed_at_utc": "2026-10-27T16:05:05.622127+00:00",
+  "predecessor_audit": "metadata/audits/ablations/20261026_d_tx_pair",
+  "scientific_acceptance": "PASS",
+  "training": {
+    "factual_steps": 40000,
+    "episodes": 80,
+    "optimizer_updates": 1249,
+    "validation": "PASS"
+  },
+  "evaluation": {
+    "total_records": 200,
+    "new_records_directly_checked": 40,
+    "original_D_records_directly_checked": 40,
+    "network_updates": 0,
+    "training_calls": 0,
+    "validation": "PASS"
+  },
+  "comparison_validation": "PASS",
+  "direct_readonly_reconciliation": {
+    "raw_JSONL_summary_aggregate_validation_CSV": "PASS",
+    "matched_scene_and_method_coverage": "PASS",
+    "fixed_baselines_and_external_traces": "PASS",
+    "new_checkpoint_steps": [
+      36000,
+      40000
+    ]
+  },
+  "native_session": {
+    "session_id": 44405,
+    "exited": true,
+    "exit_code": 1,
+    "campaign_pid": 30372,
+    "campaign_pid_present": false,
+    "last_child_pid": 36108,
+    "last_child_pid_present": false,
+    "active_child_pid": null,
+    "campaign_lock_present": false,
+    "shutdown_diagnostic": "Exception ignored on flushing sys.stdout; Exception ignored in sys.unraisablehook",
+    "diagnostic_scope": "Observed after campaign completion output; all training/evaluation/comparison validations PASS and final artifacts reconcile. No restart or mutation of predecessor."
+  },
+  "files_sha256": {
+    "metadata/audits/ablations/20261026_d_tx_pair/run_state.json": "c420ea218f68673f6dfecaad4f6a2b3248127b8163ab5bc4e96380cbf13d8606",
+    "metadata/audits/ablations/20261026_d_tx_pair/d-tx-pair-off/stage_040000/02_training_validation.json": "9cd5f200b6aced832ee9d8d0d07bfecd16a27ccfcc306648d5200dbae65a2541",
+    "metadata/audits/ablations/20261026_d_tx_pair/d-tx-pair-off/stage_040000/03_evaluation_validation.json": "81d60d8a01efe38ee12e4c5c65089216d95b7b5a8ceedc875e50009781b24716",
+    "metadata/audits/ablations/20261026_d_tx_pair/d-tx-pair-off/stage_040000/04_comparison.json": "527673e307e82a63063082cae5cc2aa7b8c1888435b5b2da57ed785e1ac4fb85",
+    "dashboard_logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/comparison/D_DTXPair_seed42_through_40000.csv": "689974a3e62c8cefdfa7ebfadcc9fc3d1b6d2dca59c16c7750a52399e4c2f085"
+  },
+  "directly_checked_record_files": [
+    {
+      "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/episode_metrics.jsonl",
+      "sha256": "c51ea3498b8bde8c9fe6c92b69a40ef4b72c109bdd5ebf53eea3727bc8a4c2f8"
+    },
+    {
+      "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/evaluation_manifest.json",
+      "sha256": "4adb3f4da57ef85125f9593d1339e8f5be891168eee4182adeadfebafb8209cb"
+    },
+    {
+      "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/aggregate_metrics.json",
+      "sha256": "5201e37c68cdbf494cf8524fc51b863f93dfeb5bd853bf18727657a5c1ed9657"
+    },
+    {
+      "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__5f5a636fe9bf950d/episode_metrics.jsonl",
+      "sha256": "72c0caa3836847e28d7b11bffa440647d7aff25bb2ee382e3e6a00da146d2875"
+    },
+    {
+      "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__5f5a636fe9bf950d/evaluation_manifest.json",
+      "sha256": "588b77d5492c76977e26d1f7d8c1f444cd301b4251fe613ad2700c19bccee56d"
+    },
+    {
+      "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__5f5a636fe9bf950d/aggregate_metrics.json",
+      "sha256": "257ddd061dbe00f624b557ac53a12b412b3b885eefaaa3357a4d1356e64c9d61"
+    },
+    {
+      "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/episode_metrics.jsonl",
+      "sha256": "bf6199909e38882b7dcd75391cf000f7dbb6f307215946c94771a791dc83e8bf"
+    },
+    {
+      "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/evaluation_manifest.json",
+      "sha256": "65da2141a41392dc975c9961d845856302e54e1ce663aa44437777e84a6449b8"
+    },
+    {
+      "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/aggregate_metrics.json",
+      "sha256": "b95f4f5d13f81279bd70aa6a1c6a356a8abe3d35019204c2df3aeaa04caffdca"
+    },
+    {
+      "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__8ceda8535e894b7b/episode_metrics.jsonl",
+      "sha256": "18247413d6553f39e6bde9a66820b4ecb78e3df7deea5dfc4aa44146207b45df"
+    },
+    {
+      "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__8ceda8535e894b7b/evaluation_manifest.json",
+      "sha256": "52c94dc5160af748566e90ab2cc4e0928eaa30ce1b1875819ff18e09abe1f048"
+    },
+    {
+      "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__8ceda8535e894b7b/aggregate_metrics.json",
+      "sha256": "6aee17b4933dee65eea203b67463c71c898e9303f760143876856286e124617b"
+    }
+  ],
+  "new_result_rows": [
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 36000,
+      "generated": 605,
+      "completed": 430,
+      "expired": 133,
+      "truncated": 42,
+      "completion_ratio": 0.7107438016528925,
+      "total_energy_j": 185.08923727080986,
+      "cpu_energy_j": 182.88170418627902,
+      "tx_energy_j": 2.207533084530832,
+      "energy_per_completed_task_j": 0.430440086676302,
+      "completed_task_weighted_e2e_delay_s": 0.4132093023255814,
+      "total_reward": 257.5398070776868
+    },
+    {
+      "variant": "D−TX-Pair",
+      "training_seed": 42,
+      "training_steps": 36000,
+      "generated": 605,
+      "completed": 403,
+      "expired": 162,
+      "truncated": 40,
+      "completion_ratio": 0.6661157024793388,
+      "total_energy_j": 172.1673705893562,
+      "cpu_energy_j": 170.74723649912323,
+      "tx_energy_j": 1.420134090232965,
+      "energy_per_completed_task_j": 0.42721431908028834,
+      "completed_task_weighted_e2e_delay_s": 0.3978660049627792,
+      "total_reward": 196.57267416839883
+    },
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 425,
+      "expired": 139,
+      "truncated": 41,
+      "completion_ratio": 0.7024793388429752,
+      "total_energy_j": 182.37186433355242,
+      "cpu_energy_j": 180.24739952428874,
+      "tx_energy_j": 2.124464809263685,
+      "energy_per_completed_task_j": 0.42911026902012334,
+      "completed_task_weighted_e2e_delay_s": 0.4154823529411765,
+      "total_reward": 244.3598628684019
+    },
+    {
+      "variant": "D−TX-Pair",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 420,
+      "expired": 145,
+      "truncated": 40,
+      "completion_ratio": 0.6942148760330579,
+      "total_energy_j": 179.84294236860285,
+      "cpu_energy_j": 178.02410734968132,
+      "tx_energy_j": 1.8188350189215252,
+      "energy_per_completed_task_j": 0.4281974818300068,
+      "completed_task_weighted_e2e_delay_s": 0.4097619047619048,
+      "total_reward": 233.5561397584198
+    }
+  ],
+  "final_report": {
+    "status": "prepared_for_current_heartbeat_final_response",
+    "heartbeat_trigger_utc": "2026-10-27T16:02:13.886Z",
+    "fixed_primary_step": 40000,
+    "confirm_delivery_in_chat_before_implementation": true
+  },
+  "implementation_started": false,
+  "development_training_started": false,
+  "next_action": "Display final TX table in this turn. At the next hourly trigger confirm this chat delivery, then begin the authorized Responsibility preparation and engineering gates."
+}

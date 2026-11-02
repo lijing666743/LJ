@@ -1,0 +1,45 @@
+{"phase": "checkpoint_preflight", "checkpoint_steps": 4000}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1042, "completed": 113, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1042, "completed": 73, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1042, "completed": 100, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1042, "completed": 5, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1043, "completed": 68, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1043, "completed": 60, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1043, "completed": 64, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1043, "completed": 5, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1044, "completed": 95, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1044, "completed": 70, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1044, "completed": 92, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1044, "completed": 6, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1045, "completed": 66, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1045, "completed": 61, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1045, "completed": 53, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1045, "completed": 6, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1046, "completed": 72, "generated": 129}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1046, "completed": 59, "generated": 129}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1046, "completed": 62, "generated": 129}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1046, "completed": 5, "generated": 129}
+{"checkpoint_finished": 4000, "reused": false}
+{"phase": "checkpoint_preflight", "checkpoint_steps": 8000}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1042, "completed": 104, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1042, "completed": 73, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1042, "completed": 100, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1042, "completed": 5, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1043, "completed": 68, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1043, "completed": 60, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1043, "completed": 64, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1043, "completed": 5, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1044, "completed": 55, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1044, "completed": 70, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1044, "completed": 92, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1044, "completed": 6, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1045, "completed": 59, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1045, "completed": 61, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1045, "completed": 53, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1045, "completed": 6, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1046, "completed": 52, "generated": 129}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1046, "completed": 59, "generated": 129}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1046, "completed": 62, "generated": 129}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1046, "completed": 5, "generated": 129}
+{"checkpoint_finished": 8000, "reused": false}
+{"status": "PASS", "until_step": 8000, "new_checkpoints": 2, "reused_checkpoints": 0, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\c_shared_backbone\\seed42\\40k\\comparison\\C_vs_CShared_seed42_through_8000.csv", "stage_directory": "D:\\My_project_li\\metadata\\audits\\ablations\\20261024_c_shared_backbone\\stage_008000"}

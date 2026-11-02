@@ -1,0 +1,19 @@
+{
+  "schema": "d_tx_pair_native_launch_request.v1",
+  "launch_requested_at_utc": "2026-10-26T22:24:02.280117+00:00",
+  "campaign_pid": 3652,
+  "command": [
+    "D:/Miniconda/python.exe",
+    "-u",
+    "-B",
+    "-X",
+    "utf8",
+    "-m",
+    "src.training.d_tx_pair_campaign",
+    "--audit-directory",
+    "D:\\My_project_li\\metadata\\audits\\ablations\\20261026_d_tx_pair"
+  ],
+  "supervisor_log": "D:\\My_project_li\\logs\\ablations\\d_tx_pair\\seed42\\campaign_console\\supervisor.log",
+  "native_process_detached_from_chat_turn": true,
+  "scope": "single seed42 fromzero40k; no extra experiments"
+}

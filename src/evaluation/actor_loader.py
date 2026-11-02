@@ -36,6 +36,7 @@ _ARCHITECTURE_FIELDS = (
     "tx_decoder_mode",
     "cpu_frequency_decoder_mode",
     "route_private_backbone",
+    "c_feature_backbone_mode",
     "tx_upper_decoder_mode",
     "cpu_scheduler_mode",
     "cpu_anti_starvation_mode",
@@ -292,17 +293,20 @@ def _load_final_actor_only(
 
     tensor_spec = MAPPOTensorSpec.from_config(config)
     tensor_identity = asdict(tensor_spec)
-    if not tensor_spec.route_private_backbone:
+    shared_c = config.training.mappo.c_feature_backbone_mode == "shared_single_v1"
+    if not tensor_spec.route_private_backbone and not shared_c:
         tensor_identity.pop("route_private_backbone")
     architecture_identity = {
         "tensor_spec": _jsonable(tensor_identity),
         "network_config": {
-            name: getattr(config.training.mappo, name)
+            name: (tensor_spec.route_private_backbone if name == "route_private_backbone"
+                   else getattr(config.training.mappo, name))
             for name in _ARCHITECTURE_FIELDS
-            if (name != "route_private_backbone" or tensor_spec.route_private_backbone)
+            if (name != "route_private_backbone" or tensor_spec.route_private_backbone or shared_c)
             and (name not in {"tx_upper_decoder_mode", "cpu_scheduler_mode"} or getattr(config.training.mappo, name) not in {"legacy", "legacy_hierarchical"})
             and (name != "cpu_anti_starvation_mode" or getattr(config.training.mappo, name) != "off")
             and (name != "route_feature_mode" or getattr(config.training.mappo, name) != "original_option_features_v1")
+            and (name != "c_feature_backbone_mode" or getattr(config.training.mappo, name) != "dual_private_v1")
         },
     }
     action_identity = _action_domain_identity(config)
@@ -452,6 +456,8 @@ def _validate_source_compatibility(
             source_value = "off"
         if name == "route_private_backbone" and source_value is None:
             source_value = False
+        if name == "c_feature_backbone_mode" and source_value is None:
+            source_value = "dual_private_v1"
         target_value = getattr(config.training.mappo, name)
         if source_value != target_value:
             raise EvaluationCheckpointError(

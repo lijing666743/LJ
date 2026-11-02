@@ -1,0 +1,2051 @@
+{
+  "status": "APPLIED_NARROWER_PERIODIC_ONLY",
+  "policy": "Keep unique final40k and last36k; retire earlier checkpoints only after informed retention choice. All raw/config/metrics/receipt data remain. Historical restore and fresh intermediate re-evaluation would be unavailable.",
+  "experiments": [
+    {
+      "experiment": "logs/C/seed42",
+      "final_path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 11,
+      "candidate_gib": 0.22643505036830902,
+      "candidates": [
+        {
+          "path": "logs/C/seed42/16k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-551432924db1__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 18399527,
+          "mtime_ns": 1791884814277955800,
+          "device": 18333281759814636231,
+          "inode": 3377699720597700,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/C/seed42/16k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-551432924db1__git-eb1140cefc4a/checkpoints/step_12000.pt",
+          "size": 28389452,
+          "mtime_ns": 1791882356901008800,
+          "device": 18333281759814636231,
+          "inode": 2533274790465730,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/C/seed42/16k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-551432924db1__git-eb1140cefc4a/checkpoints/step_8000.pt",
+          "size": 21320012,
+          "mtime_ns": 1791880062986667700,
+          "device": 18333281759814636231,
+          "inode": 2251799813755070,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/C/seed42/32k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-02c7757520b8__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 18454247,
+          "mtime_ns": 1791908119251344300,
+          "device": 18333281759814636231,
+          "inode": 2814749767155799,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/C/seed42/32k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-02c7757520b8__git-eb1140cefc4a/checkpoints/step_16000.pt",
+          "size": 24303052,
+          "mtime_ns": 1791900272439790600,
+          "device": 18333281759814636231,
+          "inode": 2251799813755429,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/C/seed42/32k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-02c7757520b8__git-eb1140cefc4a/checkpoints/step_20000.pt",
+          "size": 19913804,
+          "mtime_ns": 1791902040726558200,
+          "device": 18333281759814636231,
+          "inode": 2533274790466088,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/C/seed42/32k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-02c7757520b8__git-eb1140cefc4a/checkpoints/step_24000.pt",
+          "size": 27048844,
+          "mtime_ns": 1791904191876744500,
+          "device": 18333281759814636231,
+          "inode": 2251799813755435,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/C/seed42/32k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-02c7757520b8__git-eb1140cefc4a/checkpoints/step_28000.pt",
+          "size": 22775308,
+          "mtime_ns": 1791906246565958000,
+          "device": 18333281759814636231,
+          "inode": 2533274790466093,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/step_32000.pt",
+          "size": 18455271,
+          "mtime_ns": 1791978651309577600,
+          "device": 18333281759814636231,
+          "inode": 844424930205003,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/C/seed42/8k/training/checkpoints/final.pt",
+          "size": 18372199,
+          "mtime_ns": 1791805154997449400,
+          "device": 18333281759814636231,
+          "inode": 844424930204086,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/C/seed42/8k/training/checkpoints/step_4000.pt",
+          "size": 25701068,
+          "mtime_ns": 1791802956258550300,
+          "device": 18333281759814636231,
+          "inode": 844424930204085,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 18481831,
+          "mtime_ns": 1791983313664561700,
+          "device": 18333281759814636231,
+          "inode": 844424930205013,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/step_36000.pt",
+          "size": 25629388,
+          "mtime_ns": 1791981237721478200,
+          "device": 18333281759814636231,
+          "inode": 844424930205009,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "bb2cff17b356112f5c9044e26b459259e77bdb648f2a019966e1969e499a49d7",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        },
+        {
+          "path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/step_36000.pt",
+          "sha256": "978e17ee04bf21909a916b427f49dd8d23db8d2b41ed0c9927b50ee92de3bdb7",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        }
+      ],
+      "status": "REQUIRES_MORE_EVIDENCE"
+    },
+    {
+      "experiment": "logs/C/seed43",
+      "final_path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 0.1752392603084445,
+      "candidates": [
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_12000.pt",
+          "size": 28657036,
+          "mtime_ns": 1791992340553577600,
+          "device": 18333281759814636231,
+          "inode": 844424930206594,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_16000.pt",
+          "size": 24234060,
+          "mtime_ns": 1791994432842751300,
+          "device": 18333281759814636231,
+          "inode": 844424930206595,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_20000.pt",
+          "size": 19860108,
+          "mtime_ns": 1791996244228937900,
+          "device": 18333281759814636231,
+          "inode": 844424930206597,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_24000.pt",
+          "size": 27220876,
+          "mtime_ns": 1791998146372163500,
+          "device": 18333281759814636231,
+          "inode": 844424930206598,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_28000.pt",
+          "size": 22874124,
+          "mtime_ns": 1791999983020631600,
+          "device": 18333281759814636231,
+          "inode": 844424930206610,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_32000.pt",
+          "size": 18452199,
+          "mtime_ns": 1792001792018225200,
+          "device": 18333281759814636231,
+          "inode": 844424930206611,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_4000.pt",
+          "size": 25651852,
+          "mtime_ns": 1791988643738665800,
+          "device": 18333281759814636231,
+          "inode": 844424930206588,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_8000.pt",
+          "size": 21211468,
+          "mtime_ns": 1791990411013959100,
+          "device": 18333281759814636231,
+          "inode": 844424930206592,
+          "links": 1,
+          "training_step": 8000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 18478759,
+          "mtime_ns": 1792005469451689600,
+          "device": 18333281759814636231,
+          "inode": 844424930208331,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_36000.pt",
+          "size": 25829196,
+          "mtime_ns": 1792003839481171100,
+          "device": 18333281759814636231,
+          "inode": 844424930206612,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "5f4de43d4f698355edec1ae08c01c34e6a600eb5b78323049b306ce5c642d707",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        },
+        {
+          "path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/step_36000.pt",
+          "sha256": "5adb86986134f74630db3a578dbc482eeb6cd261e0d3516e6a986fd1d2e9f836",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        }
+      ],
+      "status": "REQUIRES_MORE_EVIDENCE"
+    },
+    {
+      "experiment": "logs/C/seed44",
+      "final_path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 0.17537807952612638,
+      "candidates": [
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_12000.pt",
+          "size": 28649292,
+          "mtime_ns": 1792034771509917600,
+          "device": 18333281759814636231,
+          "inode": 3377699720577959,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_16000.pt",
+          "size": 24300492,
+          "mtime_ns": 1792036872312853000,
+          "device": 18333281759814636231,
+          "inode": 3096224743886609,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_20000.pt",
+          "size": 19851404,
+          "mtime_ns": 1792038565727855000,
+          "device": 18333281759814636231,
+          "inode": 2533274790465673,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_24000.pt",
+          "size": 27041420,
+          "mtime_ns": 1792040512904761400,
+          "device": 18333281759814636231,
+          "inode": 3659174697308656,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_28000.pt",
+          "size": 22883148,
+          "mtime_ns": 1792042485964056600,
+          "device": 18333281759814636231,
+          "inode": 3659174697308658,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_32000.pt",
+          "size": 18452199,
+          "mtime_ns": 1792044515964001700,
+          "device": 18333281759814636231,
+          "inode": 3096224743887883,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_4000.pt",
+          "size": 25802956,
+          "mtime_ns": 1792029911813592700,
+          "device": 18333281759814636231,
+          "inode": 1125899906919532,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_8000.pt",
+          "size": 21329868,
+          "mtime_ns": 1792032236619608400,
+          "device": 18333281759814636231,
+          "inode": 844424930208932,
+          "links": 1,
+          "training_step": 8000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 18478759,
+          "mtime_ns": 1792048689081094300,
+          "device": 18333281759814636231,
+          "inode": 3940649674019898,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_36000.pt",
+          "size": 25664972,
+          "mtime_ns": 1792046789309084200,
+          "device": 18333281759814636231,
+          "inode": 3377699720598541,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "8567019d7330a14dda78bdc62cc3b640ec8ba20b589c749114544b4598a98be1",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        },
+        {
+          "path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/step_36000.pt",
+          "sha256": "c0fe9d0f11e738a9cd666fcc1de8da078d94d71e1554642560a38e7f5839fe2b",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        }
+      ],
+      "status": "REQUIRES_MORE_EVIDENCE"
+    },
+    {
+      "experiment": "logs/ablations/d_responsibility/seed42/d-responsibility-off",
+      "final_path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.277630656957626,
+      "candidates": [
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 514841607,
+          "mtime_ns": 1793143250263252100,
+          "device": 18333281759814636231,
+          "inode": 29273397578015472,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392761927,
+          "mtime_ns": 1793137372973095600,
+          "device": 18333281759814636231,
+          "inode": 844424930239219,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 756927175,
+          "mtime_ns": 1793155902516832500,
+          "device": 18333281759814636231,
+          "inode": 34621422135519291,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 636182279,
+          "mtime_ns": 1793150119128499600,
+          "device": 18333281759814636231,
+          "inode": 844424930240574,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 996111559,
+          "mtime_ns": 1793167871711167100,
+          "device": 18333281759814636231,
+          "inode": 10977524091824895,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 877523719,
+          "mtime_ns": 1793163881018650400,
+          "device": 18333281759814636231,
+          "inode": 844424930240686,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 270412039,
+          "mtime_ns": 1793130744555753500,
+          "device": 18333281759814636231,
+          "inode": 31806672368411298,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148310639,
+          "mtime_ns": 1793125667672565900,
+          "device": 18333281759814636231,
+          "inode": 844424930239166,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1232864775,
+          "mtime_ns": 1793177968587967100,
+          "device": 18333281759814636231,
+          "inode": 5910974511033182,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1114223047,
+          "mtime_ns": 1793173510900942000,
+          "device": 18333281759814636231,
+          "inode": 844424930241325,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "7e7d3e8da8b2a22430b1989d753c167dca59e4530ba0ae4d5807a6988e77b381",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261027_d_responsibility/d-responsibility-off/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "80dd0ffb2ed09bbe2b853395078e67b9dc88dc2d64b5bc6e0b54a43e5ece23df",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261027_d_responsibility/d-responsibility-off/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/ablations/d_route_encoder_lr/seed42",
+      "final_path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.2766609489917755,
+      "candidates": [
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-7956dd45fc42__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 514857159,
+          "mtime_ns": 1792840850546786700,
+          "device": 18333281759814636231,
+          "inode": 25895697857469253,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-7956dd45fc42__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392625607,
+          "mtime_ns": 1792836746977417800,
+          "device": 18333281759814636231,
+          "inode": 844424930220872,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-cb0690cbd230__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 756745863,
+          "mtime_ns": 1792849996691525900,
+          "device": 18333281759814636231,
+          "inode": 844424930220939,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-cb0690cbd230__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 636152839,
+          "mtime_ns": 1792845733178437000,
+          "device": 18333281759814636231,
+          "inode": 844424930220917,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-7c60c3ca7772__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 995754247,
+          "mtime_ns": 1792882666418303400,
+          "device": 18333281759814636231,
+          "inode": 14355223812333921,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-7c60c3ca7772__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 877102215,
+          "mtime_ns": 1792878732833150000,
+          "device": 18333281759814636231,
+          "inode": 17169973579440480,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e5b0879859c7__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 270356551,
+          "mtime_ns": 1792832193920080400,
+          "device": 18333281759814636231,
+          "inode": 23080948090362621,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e5b0879859c7__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148435247,
+          "mtime_ns": 1792828579716785400,
+          "device": 18333281759814636231,
+          "inode": 844424930220827,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1233049095,
+          "mtime_ns": 1792892742668815700,
+          "device": 18333281759814636231,
+          "inode": 31525197391683976,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1114160455,
+          "mtime_ns": 1792888459911815400,
+          "device": 18333281759814636231,
+          "inode": 844424930222476,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "f2315a0ed6245daf4a7f079650b3cca008780bcda1a85b1e7f8c891ebd7ae9c1",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261024_d_route_encoder_lr/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "74f47eb5683eed7f268fcfc138d35b5ee7b059356aa53ab679064cfa3bbef39a",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261024_d_route_encoder_lr/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/ablations/d_route_event/seed42/d-event-off",
+      "final_path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.275563448667526,
+      "candidates": [
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-45b00e66ea9b__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 514877639,
+          "mtime_ns": 1792915389394720900,
+          "device": 18333281759814636231,
+          "inode": 14636698789058332,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-45b00e66ea9b__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392775239,
+          "mtime_ns": 1792911306614012400,
+          "device": 18333281759814636231,
+          "inode": 844424930236187,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6aaadaefaea5__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 756430535,
+          "mtime_ns": 1792924548929692100,
+          "device": 18333281759814636231,
+          "inode": 15481123719190346,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6aaadaefaea5__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 635987655,
+          "mtime_ns": 1792920243040549100,
+          "device": 18333281759814636231,
+          "inode": 844424930236233,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197aca4ef626__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 995301639,
+          "mtime_ns": 1792934744414360100,
+          "device": 18333281759814636231,
+          "inode": 30680772461565812,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197aca4ef626__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 876695815,
+          "mtime_ns": 1792930656786680200,
+          "device": 18333281759814636231,
+          "inode": 844424930236279,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-a2c3f3ded132__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 270372551,
+          "mtime_ns": 1792906696395860700,
+          "device": 18333281759814636231,
+          "inode": 13510798882215661,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-a2c3f3ded132__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148410223,
+          "mtime_ns": 1792903001232459600,
+          "device": 18333281759814636231,
+          "inode": 844424930236140,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1232298375,
+          "mtime_ns": 1792944289714914900,
+          "device": 18333281759814636231,
+          "inode": 28428972647880610,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1113641863,
+          "mtime_ns": 1792940263803727500,
+          "device": 18333281759814636231,
+          "inode": 844424930236325,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "60c04ef91bf1d083c50111d63eaf67bdca713545f7fd3d23899172003320b57f",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261025_d_route_event/d-event-off/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "92a225885152c9fe844cb3283e74fd145e0ba809b9abe64070d6f249ac57d8be",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261025_d_route_event/d-event-off/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/ablations/d_route_event/seed42/shared-event-off",
+      "final_path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.232957838103175,
+      "candidates": [
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6df67ebb6d59__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 509160775,
+          "mtime_ns": 1792956997007346800,
+          "device": 18333281759814636231,
+          "inode": 19140298416429051,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6df67ebb6d59__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 387576519,
+          "mtime_ns": 1792953981097193000,
+          "device": 18333281759814636231,
+          "inode": 844424930236414,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0b74ae8e96eb__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 750070471,
+          "mtime_ns": 1792963903192859100,
+          "device": 18333281759814636231,
+          "inode": 11821949021952045,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0b74ae8e96eb__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 629783367,
+          "mtime_ns": 1792960751336204000,
+          "device": 18333281759814636231,
+          "inode": 844424930236460,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-41a5693d749a__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 988472455,
+          "mtime_ns": 1792970956499420700,
+          "device": 18333281759814636231,
+          "inode": 22799473113667667,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-41a5693d749a__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 869856967,
+          "mtime_ns": 1792968018590364800,
+          "device": 18333281759814636231,
+          "inode": 844424930236506,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-a0bdbbb3ca9f__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 265821703,
+          "mtime_ns": 1792950433418995100,
+          "device": 18333281759814636231,
+          "inode": 17451448556165068,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-a0bdbbb3ca9f__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144361613,
+          "mtime_ns": 1792947704773502800,
+          "device": 18333281759814636231,
+          "inode": 844424930236367,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1224798663,
+          "mtime_ns": 1792978488971439100,
+          "device": 18333281759814636231,
+          "inode": 16607023626033287,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1106348807,
+          "mtime_ns": 1792975487246684000,
+          "device": 18333281759814636231,
+          "inode": 844424930236554,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "9e95c789a2c3c65264024bd491e3742c3f2872729be7fe6a0bf6e80f9421538b",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261025_d_route_event/shared-event-off/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "618b98a75ffaeaf047b44a3fc20082eb5a7aea24bc055b45fbc3f1e6e1f652a4",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261025_d_route_event/shared-event-off/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/ablations/d_shared_backbone/seed42",
+      "final_path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.232434032484889,
+      "candidates": [
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-35474a2fe0fc__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 509235911,
+          "mtime_ns": 1792737059482813400,
+          "device": 18333281759814636231,
+          "inode": 2251799813769685,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-35474a2fe0fc__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 387616903,
+          "mtime_ns": 1792733998121634200,
+          "device": 18333281759814636231,
+          "inode": 1125899906927060,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9582faaaa5a0__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 749969799,
+          "mtime_ns": 1792747006574335700,
+          "device": 18333281759814636231,
+          "inode": 2251799813770130,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9582faaaa5a0__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 630032583,
+          "mtime_ns": 1792743834496890500,
+          "device": 18333281759814636231,
+          "inode": 1125899906927503,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 987683079,
+          "mtime_ns": 1792755737866870200,
+          "device": 18333281759814636231,
+          "inode": 2251799813770370,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 869822343,
+          "mtime_ns": 1792752754565997900,
+          "device": 18333281759814636231,
+          "inode": 1125899906927745,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-85686000a6e8__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 265818055,
+          "mtime_ns": 1792729799518195500,
+          "device": 18333281759814636231,
+          "inode": 14073748835617124,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-85686000a6e8__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144362765,
+          "mtime_ns": 1792727017544091000,
+          "device": 18333281759814636231,
+          "inode": 1125899906926946,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1223433799,
+          "mtime_ns": 1792765144640635700,
+          "device": 18333281759814636231,
+          "inode": 2251799813770493,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1105321095,
+          "mtime_ns": 1792762137005117400,
+          "device": 18333281759814636231,
+          "inode": 1125899906927860,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        },
+        {
+          "path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "8e7dc355b1e6c68d84bef98340ae665662ac2eff9c9cfd8f02ecd764fadb0bfa",
+          "status": "NO_MATCHING_PASS_RECEIPT",
+          "matching_pass_receipts": []
+        }
+      ],
+      "status": "REQUIRES_MORE_EVIDENCE"
+    },
+    {
+      "experiment": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off",
+      "final_path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.274326771497726,
+      "candidates": [
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-ac40532e88e2__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 514730759,
+          "mtime_ns": 1793075174103413500,
+          "device": 18333281759814636231,
+          "inode": 21392098230115438,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-ac40532e88e2__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392656711,
+          "mtime_ns": 1793068940087094900,
+          "device": 18333281759814636231,
+          "inode": 844424930237549,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 756361415,
+          "mtime_ns": 1793086107198927700,
+          "device": 18333281759814636231,
+          "inode": 19421773393140889,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 635818439,
+          "mtime_ns": 1793081466900518800,
+          "device": 18333281759814636231,
+          "inode": 844424930237596,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-70b4568477b3__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 994849543,
+          "mtime_ns": 1793098680291472900,
+          "device": 18333281759814636231,
+          "inode": 19140298416430283,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-70b4568477b3__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 876391495,
+          "mtime_ns": 1793093179875685900,
+          "device": 18333281759814636231,
+          "inode": 844424930237642,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-7f3d1cba70a8__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 270347655,
+          "mtime_ns": 1793061815292770900,
+          "device": 18333281759814636231,
+          "inode": 28710447624592420,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-7f3d1cba70a8__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148367407,
+          "mtime_ns": 1793056530424256300,
+          "device": 18333281759814636231,
+          "inode": 844424930237496,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1231734791,
+          "mtime_ns": 1793113027872768000,
+          "device": 18333281759814636231,
+          "inode": 16044073672613118,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1113045511,
+          "mtime_ns": 1793106583706262300,
+          "device": 18333281759814636231,
+          "inode": 844424930237680,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "321768a9ef85e90e566ed69ccdba6a4336082b53d692f4fab8a7885d088a8976",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261026_d_tx_pair/d-tx-pair-off/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "dae076758fa0651c2bbc42668654b0860d155c108b900a51d50bedd04523ec42",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261026_d_tx_pair/d-tx-pair-off/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off",
+      "final_path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.227583108469844,
+      "candidates": [
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144390285,
+          "mtime_ns": 1793248168186203700,
+          "device": 18333281759814636231,
+          "inode": 844424930244858,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_008000.pt",
+          "size": 266302087,
+          "mtime_ns": 1793287178534212000,
+          "device": 18333281759814636231,
+          "inode": 17451448556173648,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 387201351,
+          "mtime_ns": 1793291388374430300,
+          "device": 18333281759814636231,
+          "inode": 16325548649331029,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_016000.pt",
+          "size": 508862599,
+          "mtime_ns": 1793295634706791300,
+          "device": 18333281759814636231,
+          "inode": 16607023626041686,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 628862599,
+          "mtime_ns": 1793299827503876500,
+          "device": 18333281759814636231,
+          "inode": 38843546786140719,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_024000.pt",
+          "size": 749222919,
+          "mtime_ns": 1793304286531323700,
+          "device": 18333281759814636231,
+          "inode": 31806672368417111,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 868211463,
+          "mtime_ns": 1793308478501967600,
+          "device": 18333281759814636231,
+          "inode": 32088147345127768,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_032000.pt",
+          "size": 986279495,
+          "mtime_ns": 1793312577193246100,
+          "device": 18333281759814636231,
+          "inode": 15481123719199066,
+          "links": 1,
+          "training_step": 32000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1221273479,
+          "mtime_ns": 1793321556699372400,
+          "device": 18333281759814636231,
+          "inode": 16888498602752348,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1103000199,
+          "mtime_ns": 1793316964597768200,
+          "device": 18333281759814636231,
+          "inode": 47569271064213849,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "a64acd25323039155f6572373f0409656c01417228c54f2ed8b9f599994c29ef",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261029_shared_responsibility/shared-responsibility-off/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "64b820d793f87ecf45a5db08b45b0b83040a3197b575100a9172f53fdf6839f5",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261029_shared_responsibility/shared-responsibility-off/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit",
+      "final_path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.224714217707515,
+      "candidates": [
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144411725,
+          "mtime_ns": 1793355871243447300,
+          "device": 18333281759814636231,
+          "inode": 844424930246512,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_008000.pt",
+          "size": 266034375,
+          "mtime_ns": 1793360020982104600,
+          "device": 18333281759814636231,
+          "inode": 16044073672621937,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 387029191,
+          "mtime_ns": 1793363007411923300,
+          "device": 18333281759814636231,
+          "inode": 12103423998672754,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_016000.pt",
+          "size": 508653831,
+          "mtime_ns": 1793366080204998500,
+          "device": 18333281759814636231,
+          "inode": 11821949021962099,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 628265415,
+          "mtime_ns": 1793369083184894400,
+          "device": 18333281759814636231,
+          "inode": 62487444829880155,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_024000.pt",
+          "size": 748670663,
+          "mtime_ns": 1793372279910375500,
+          "device": 18333281759814636231,
+          "inode": 23925373020520308,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 867624839,
+          "mtime_ns": 1793375261449717900,
+          "device": 18333281759814636231,
+          "inode": 11540474045251446,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_032000.pt",
+          "size": 985562311,
+          "mtime_ns": 1793378232931225800,
+          "device": 18333281759814636231,
+          "inode": 7036874417847923,
+          "links": 1,
+          "training_step": 32000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1220337031,
+          "mtime_ns": 1793384170044543800,
+          "device": 18333281759814636231,
+          "inode": 24488322973908598,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1102234311,
+          "mtime_ns": 1793381247939851600,
+          "device": 18333281759814636231,
+          "inode": 16888498602713988,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "5d7ba7e12dff76092b0c00192a5ef10b1b837c6f819a15e90e6b40ef8a3b29ef",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261030_shared_uniform_credit/shared-uniform-credit/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "203c07beb04eb77164004e681ace6fc1d5560c20c9bc2631ed88873e62ea7a6c",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/ablations/20261030_shared_uniform_credit/shared-uniform-credit/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/credit_evidence/20261031/responsibility/seed43",
+      "final_path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.216182826086879,
+      "candidates": [
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144276237,
+          "mtime_ns": 1793438778359433100,
+          "device": 18333281759814636231,
+          "inode": 844424930254343,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_008000.pt",
+          "size": 265256647,
+          "mtime_ns": 1793441510137637500,
+          "device": 18333281759814636231,
+          "inode": 2533274790518300,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 386469511,
+          "mtime_ns": 1793444460533470600,
+          "device": 18333281759814636231,
+          "inode": 21673573206842888,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_016000.pt",
+          "size": 506412487,
+          "mtime_ns": 1793448519764478600,
+          "device": 18333281759814636231,
+          "inode": 3377699720650288,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 626703431,
+          "mtime_ns": 1793451492076741600,
+          "device": 18333281759814636231,
+          "inode": 12103423998680626,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_024000.pt",
+          "size": 747093255,
+          "mtime_ns": 1793454494641177900,
+          "device": 18333281759814636231,
+          "inode": 26177172834213425,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 866320071,
+          "mtime_ns": 1793457434298625700,
+          "device": 18333281759814636231,
+          "inode": 22517998136974899,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_032000.pt",
+          "size": 984560199,
+          "mtime_ns": 1793460315742022500,
+          "device": 18333281759814636231,
+          "inode": 11821949021969973,
+          "links": 1,
+          "training_step": 32000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1221777671,
+          "mtime_ns": 1793466108239990000,
+          "device": 18333281759814636231,
+          "inode": 13229323905486124,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1102743367,
+          "mtime_ns": 1793463349864605000,
+          "device": 18333281759814636231,
+          "inode": 12384898975391286,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "57e25809f6eead7428f65d42c51feb9e2a5d8c8613632afa11b3e5334d55ab14",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/credit_evidence/20261031/responsibility/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "a01ace4e6f1f5182457ab410a28bd221033427f5806c7135699bd2c11103e57e",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/credit_evidence/20261031/responsibility/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/credit_evidence/20261031/uniform/seed43",
+      "final_path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.217099724337459,
+      "candidates": [
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144324941,
+          "mtime_ns": 1793469175022787900,
+          "device": 18333281759814636231,
+          "inode": 844424930254422,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_008000.pt",
+          "size": 265347399,
+          "mtime_ns": 1793471889125446700,
+          "device": 18333281759814636231,
+          "inode": 9570149208284761,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 386442631,
+          "mtime_ns": 1793474799587221200,
+          "device": 18333281759814636231,
+          "inode": 11821949021970010,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_016000.pt",
+          "size": 506542087,
+          "mtime_ns": 1793477763513667700,
+          "device": 18333281759814636231,
+          "inode": 11821949021970011,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 626968967,
+          "mtime_ns": 1793480640254276400,
+          "device": 18333281759814636231,
+          "inode": 11258999068548700,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_024000.pt",
+          "size": 747268295,
+          "mtime_ns": 1793483561971537600,
+          "device": 18333281759814636231,
+          "inode": 55169095435411031,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 866510855,
+          "mtime_ns": 1793486513155937000,
+          "device": 18333281759814636231,
+          "inode": 23080948090396253,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_032000.pt",
+          "size": 984671175,
+          "mtime_ns": 1793490138315977700,
+          "device": 18333281759814636231,
+          "inode": 25332747904081502,
+          "links": 1,
+          "training_step": 32000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1221682695,
+          "mtime_ns": 1793498005787294400,
+          "device": 18333281759814636231,
+          "inode": 15762598695919201,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1102629063,
+          "mtime_ns": 1793493967175484800,
+          "device": 18333281759814636231,
+          "inode": 28147497671188063,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "0bb667e6243851ec2c99d3a1355b27925265372c9b4ffc62eb4d0c4bc530b417",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/credit_evidence/20261031/uniform/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "6453cb20ef8f8f233de215d0896a463cb738923c0aed9cc1385d3c06de6ee389",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/credit_evidence/20261031/uniform/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/credit_evidence/20261031_off43/off/seed43",
+      "final_path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.221128819510341,
+      "candidates": [
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 144306381,
+          "mtime_ns": 1793508705306700000,
+          "device": 18333281759814636231,
+          "inode": 844424930257987,
+          "links": 1,
+          "training_step": 4000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_008000.pt",
+          "size": 265284743,
+          "mtime_ns": 1793511496867667800,
+          "device": 18333281759814636231,
+          "inode": 11540474045262916,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 386499143,
+          "mtime_ns": 1793514441538874600,
+          "device": 18333281759814636231,
+          "inode": 19703248369871952,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_016000.pt",
+          "size": 506747079,
+          "mtime_ns": 1793517495646868100,
+          "device": 18333281759814636231,
+          "inode": 12384898975394898,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 627677575,
+          "mtime_ns": 1793520502482076500,
+          "device": 18333281759814636231,
+          "inode": 34058472182115409,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_024000.pt",
+          "size": 748360711,
+          "mtime_ns": 1793523526394326300,
+          "device": 18333281759814636231,
+          "inode": 23362423067110483,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 867559303,
+          "mtime_ns": 1793526671640912900,
+          "device": 18333281759814636231,
+          "inode": 12947848928816213,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_032000.pt",
+          "size": 985967623,
+          "mtime_ns": 1793530408207532300,
+          "device": 18333281759814636231,
+          "inode": 14073748835658838,
+          "links": 1,
+          "training_step": 32000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1223176839,
+          "mtime_ns": 1793538242632493600,
+          "device": 18333281759814636231,
+          "inode": 30399297484876887,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1104126791,
+          "mtime_ns": 1793534450767472200,
+          "device": 18333281759814636231,
+          "inode": 53198770598440020,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "f117226894c9c3c3d9d533d6ec56d29c91e7812d68b1723484a99d0da115bfe1",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/credit_evidence/20261031_off43/off/stage_040000/02_training_validation.json"
+          ]
+        },
+        {
+          "path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "5697fb2910f2aff879a6fb6dcf381189d5fc140bb09f90a8dd3d554185459640",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/credit_evidence/20261031_off43/off/stage_040000/02_training_validation.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/strong_baselines/development/c_feature_credit_qmix/seed42",
+      "final_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.274510473012924,
+      "candidates": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 514692551,
+          "mtime_ns": 1792314104676539200,
+          "device": 18333281759814636231,
+          "inode": 5348024557580717,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392697095,
+          "mtime_ns": 1792309456499185300,
+          "device": 18333281759814636231,
+          "inode": 4222124650738092,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 756344775,
+          "mtime_ns": 1792338538539076800,
+          "device": 18333281759814636231,
+          "inode": 3096224743894566,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 635722951,
+          "mtime_ns": 1792331023482562800,
+          "device": 18333281759814636231,
+          "inode": 3096224743894565,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 995005703,
+          "mtime_ns": 1792376943327678300,
+          "device": 18333281759814636231,
+          "inode": 5066549580870046,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 876519175,
+          "mtime_ns": 1792372339580160800,
+          "device": 18333281759814636231,
+          "inode": 4785074604159389,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 270371591,
+          "mtime_ns": 1792302388402791000,
+          "device": 18333281759814636231,
+          "inode": 3096224743895130,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148366831,
+          "mtime_ns": 1792298668386297300,
+          "device": 18333281759814636231,
+          "inode": 4222124650737752,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1231936007,
+          "mtime_ns": 1792392513305577600,
+          "device": 18333281759814636231,
+          "inode": 5348024557580911,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1113282503,
+          "mtime_ns": 1792388390956176700,
+          "device": 18333281759814636231,
+          "inode": 4503599627448942,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/qmix_c_matched/20261019/seed42_40k_evaluation_check.json",
+            "metadata/audits/qmix_c_matched/20261019/seed42_40k_training_check.json",
+            "metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/01_preflight.json",
+            "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json"
+          ]
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "69d40f839537cddec0004e3fb3be64a4e0cd96d9a15ae9b8fcf3ca98bbf918b9",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/qmix_c_matched/20261019/seed42_40k_evaluation_check.json",
+            "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/strong_baselines/development/c_feature_credit_qmix/seed43",
+      "final_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.270474046468735,
+      "candidates": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/16k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-9e7047a6d882__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 512869511,
+          "mtime_ns": 1792417415865384700,
+          "device": 18333281759814636231,
+          "inode": 3096224743896291,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/16k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-9e7047a6d882__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392419591,
+          "mtime_ns": 1792412847506122000,
+          "device": 18333281759814636231,
+          "inode": 2814749767185634,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/24k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-c375bbf551b4__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 755776519,
+          "mtime_ns": 1792426647633004400,
+          "device": 18333281759814636231,
+          "inode": 14918173765697089,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/24k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-c375bbf551b4__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 634813639,
+          "mtime_ns": 1792422053535608000,
+          "device": 18333281759814636231,
+          "inode": 3377699720607310,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/32k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-96005352b13d__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 994994759,
+          "mtime_ns": 1792435924895700900,
+          "device": 18333281759814636231,
+          "inode": 3096224743896672,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/32k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-96005352b13d__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 876403079,
+          "mtime_ns": 1792431510260123000,
+          "device": 18333281759814636231,
+          "inode": 3659174697317982,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/8k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-ecd40c89f4ab__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 269800327,
+          "mtime_ns": 1792405381335518000,
+          "device": 18333281759814636231,
+          "inode": 3940649674027927,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/8k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-ecd40c89f4ab__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148309167,
+          "mtime_ns": 1792401604580370400,
+          "device": 18333281759814636231,
+          "inode": 3377699720606614,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1233640839,
+          "mtime_ns": 1792445295641803000,
+          "device": 18333281759814636231,
+          "inode": 3377699720607344,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1114393735,
+          "mtime_ns": 1792440896985025900,
+          "device": 18333281759814636231,
+          "inode": 3659174697317999,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "2b7e797a91cc72cf9c3a0fa208b4d0fcfb6bb4bc1eb97f8e6ea400d26e6e82ff",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/qmix_c_matched/20261020/seed43_40k_training_check.json",
+            "metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/01_preflight.json",
+            "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json"
+          ]
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "67192da3e398d3a6b9eb3adce4e302d6116149597ad2de860f95eb1b579b4890",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    },
+    {
+      "experiment": "logs/strong_baselines/development/c_feature_credit_qmix/seed44",
+      "final_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/final.pt",
+      "candidate_count": 8,
+      "candidate_gib": 4.2590804398059845,
+      "candidates": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/16k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-6a276b46fb09__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 511782791,
+          "mtime_ns": 1792481541622134400,
+          "device": 18333281759814636231,
+          "inode": 3377699720597667,
+          "links": 1,
+          "training_step": 16000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/16k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-6a276b46fb09__git-eb1140cefc4a/checkpoints/step_012000.pt",
+          "size": 392022023,
+          "mtime_ns": 1792476885330306500,
+          "device": 18333281759814636231,
+          "inode": 2533274790465603,
+          "links": 1,
+          "training_step": 12000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/24k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-550ef31861fc__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 753192327,
+          "mtime_ns": 1792491173795450900,
+          "device": 18333281759814636231,
+          "inode": 2814749767176447,
+          "links": 1,
+          "training_step": 24000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/24k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-550ef31861fc__git-eb1140cefc4a/checkpoints/step_020000.pt",
+          "size": 632816007,
+          "mtime_ns": 1792486553034850300,
+          "device": 18333281759814636231,
+          "inode": 2533274790465789,
+          "links": 1,
+          "training_step": 20000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/32k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-28d708fc2cfa__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 991130951,
+          "mtime_ns": 1792501016966563800,
+          "device": 18333281759814636231,
+          "inode": 2814749767176539,
+          "links": 1,
+          "training_step": 32000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/32k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-28d708fc2cfa__git-eb1140cefc4a/checkpoints/step_028000.pt",
+          "size": 873070087,
+          "mtime_ns": 1792496639399278600,
+          "device": 18333281759814636231,
+          "inode": 2533274790465820,
+          "links": 1,
+          "training_step": 28000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/8k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-505599d604ea__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 270258119,
+          "mtime_ns": 1792472394928059300,
+          "device": 18333281759814636231,
+          "inode": 3940649674018827,
+          "links": 1,
+          "training_step": 8000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/8k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-505599d604ea__git-eb1140cefc4a/checkpoints/step_004000.pt",
+          "size": 148880495,
+          "mtime_ns": 1792468382296379800,
+          "device": 18333281759814636231,
+          "inode": 3940649674018731,
+          "links": 1,
+          "training_step": 4000
+        }
+      ],
+      "keep": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/final.pt",
+          "size": 1229901319,
+          "mtime_ns": 1792512026267497900,
+          "device": 18333281759814636231,
+          "inode": 1407374883625371,
+          "links": 1,
+          "training_step": 40000
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "size": 1111081351,
+          "mtime_ns": 1792507474169902400,
+          "device": 18333281759814636231,
+          "inode": 1407374883625370,
+          "links": 1,
+          "training_step": 36000
+        }
+      ],
+      "retained_checkpoint_validation": [
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/final.pt",
+          "sha256": "7200a3210bff4b205f244a21b979c8c2dd13bed58e2f246c02053176942eaea7",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/qmix_c_matched/20261021/seed44_40k_training_check.json",
+            "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json"
+          ]
+        },
+        {
+          "path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/step_036000.pt",
+          "sha256": "2e6480fb8e754bdd482a92bed273c692dd2676b167bfff454c7d6b439a553c7d",
+          "status": "PASS",
+          "matching_pass_receipts": [
+            "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json"
+          ]
+        }
+      ],
+      "status": "REVIEWABLE_NOT_AUTHORIZED_FOR_DELETION"
+    }
+  ],
+  "note": "Saved checkpoint bytes/receipts only; no model deserialization, evaluation or training. User retention choice pending.",
+  "original_status": "PROPOSAL_NOT_APPLIED",
+  "actual_plan": "metadata/cleanup/20261102_repository_cleanup/checkpoint_retirement_plan.json",
+  "actual_retired_files": 72
+}

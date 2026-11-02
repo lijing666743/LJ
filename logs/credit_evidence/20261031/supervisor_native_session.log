@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\My_project_li\src\training\credit_evidence_campaign.py", line 150, in <module>
+    run_campaign(Path(parser.parse_args().audit_directory))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\My_project_li\src\training\credit_evidence_campaign.py", line 116, in run_campaign
+    proof = validate_training(config, 40000)
+  File "D:\My_project_li\src\training\credit_evidence_validation.py", line 119, in validate_training
+    history = validate_history(data, config, point, previous)
+  File "D:\My_project_li\src\training\credit_evidence_validation.py", line 61, in validate_history
+    raise ValueError("Uniform targets/optimization were not actually applied")
+ValueError: Uniform targets/optimization were not actually applied

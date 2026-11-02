@@ -1,0 +1,13 @@
+{
+  "status": "APPLIED",
+  "checked_at_utc": "2026-10-31T11:51:00.246190+00:00",
+  "automation_id": "automation",
+  "name": "责任信用seed43三组串行每小时进度",
+  "frequency": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=0;BYSECOND=0",
+  "same_original_thread": true,
+  "conditional_scope": "Read-only until predecessor80k is complete, exited, unlocked and final report displayed; then engineering and one OFF43 40k launch",
+  "prompt_sha256": "9e1680e760a9ff2dd262678c20f5130bc2ba7bcf4d37efd6ebc3bc3f7f28cda0",
+  "new_authorization_sha256": "66503f20403b74e036d68e1bf3a1c5dfa6aa9ec94f88a8ea02c86ffa272e4fac",
+  "registration_tests_passed": 7,
+  "new_production_started": false
+}

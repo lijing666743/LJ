@@ -1,0 +1,8 @@
+﻿metric,available,value,reason
+route_local_remote_defer_counts,False,,No action payload or Route telemetry persisted; action_trace_sha256 is not a trajectory.
+expiration_stages,False,,No lifecycle rows or terminal_stage persisted.
+cpu_busy_idle_and_backlogged_idle_slots,False,,No CPU slot or served-cycle payload persisted; CPU energy does not identify busy duration.
+queue_time_series_or_per_task_waiting,False,,Only backlog mean / max / final statistics persisted.
+rejection_reason_and_affected_task,False,,Only aggregate executor_rejection count persisted.
+matched_task_outcomes,False,,No task IDs or lifecycle records persisted; matching external hashes cannot recover task outcomes.
+task_event_causal_effect,False,,No credit-disabled or learning-rate-matched frozen counterpart; observational summaries do not identify this effect.

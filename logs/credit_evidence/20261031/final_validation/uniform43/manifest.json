@@ -1,0 +1,56 @@
+{
+  "schema": "credit_frozen_evaluation.v1",
+  "job": {
+    "schema": "credit_frozen_job.v1",
+    "label": "uniform43",
+    "checkpoint": "D:\\My_project_li\\logs\\credit_evidence\\20261031\\uniform\\seed43\\40k\\c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a\\checkpoints\\final.pt",
+    "checkpoint_sha256": "0bb667e6243851ec2c99d3a1355b27925265372c9b4ffc62eb4d0c4bc530b417",
+    "runtime": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_20261031",
+    "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+    "scenes": [
+      2026103100,
+      2026103101,
+      2026103102,
+      2026103103,
+      2026103104,
+      2026103105,
+      2026103106,
+      2026103107,
+      2026103108,
+      2026103109,
+      2026103110,
+      2026103111,
+      2026103112,
+      2026103113,
+      2026103114,
+      2026103115,
+      2026103116,
+      2026103117,
+      2026103118,
+      2026103119
+    ],
+    "horizon": 500,
+    "expected_steps": 40000,
+    "output": "D:\\My_project_li\\logs\\credit_evidence\\20261031\\final_validation\\uniform43",
+    "method_suite": [
+      "c_feature_credit_qmix"
+    ],
+    "worker_sha256": "8f01164dd5ac450a46589bd470d8eec2e330df8c5e4485457806adf39102279d",
+    "purpose": "independent_validation_not_final_test",
+    "job_path": "D:\\My_project_li\\metadata\\audits\\credit_evidence\\20261031\\jobs\\uniform43.json"
+  },
+  "actual_imports": {
+    "src.config": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_20261031\\src\\config.py",
+    "src.models.qmix_trainer": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_20261031\\src\\models\\qmix_trainer.py",
+    "src.evaluation.qmix_runner": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_20261031\\src\\evaluation\\qmix_runner.py"
+  },
+  "source_training_config_hash": "41702abee0c8c6cc5046b797c86770e0528bbdaeb3d388d7392f3fc6bade7101",
+  "training_seed": 43,
+  "evaluation_config_hash": "4168f63002129b93ebe1d56b89add3fb900e60296d5f0cf2f7cf3301ddf62fe0",
+  "actual_executed_episodes": 20,
+  "network_updates": 0,
+  "training_calls": 0,
+  "exploration": false,
+  "agent_state_sha256_before_and_after": "70404ba2144bb827d6eabc9f4bfae6bc77e25c78fd16c51e83404ec6ac0afc61",
+  "telemetry": "No new behavior telemetry claimed"
+}

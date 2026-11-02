@@ -1,0 +1,16 @@
+{
+  "schema": "d_lr_engineering_frozen_evaluation.v1",
+  "status": "PASS",
+  "checkpoint_steps": [
+    128,
+    256
+  ],
+  "episode_count": 40,
+  "device": "cpu",
+  "network_updates": 0,
+  "optimizer_construction_and_updates_forbidden": true,
+  "fixed_baseline_repeat_matches": 15,
+  "source_checkpoints_unchanged": true,
+  "series_manifest": "logs\\ablations\\d_route_encoder_lr\\seed42\\engineering_256\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-b3a1ee302637__git-eb1140cefc4a\\checkpoint_progress\\series_manifest.json",
+  "claim_boundary": "Engineering only, horizon32; no developmental structure or learning-rate effect conclusion."
+}

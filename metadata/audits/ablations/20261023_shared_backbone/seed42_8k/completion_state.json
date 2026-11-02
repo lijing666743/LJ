@@ -1,0 +1,33 @@
+{
+  "schema": "shared_development_completion_state.v1",
+  "pid": 24220,
+  "config": "D:\\My_project_li\\experiments\\ablations\\d-shared-backbone\\configs\\d-shared-seed42-8k.json",
+  "console_log": "D:\\My_project_li\\logs\\ablations\\d_shared_backbone\\seed42\\8k_console\\training_console.log",
+  "status": "completed",
+  "phase": "completed",
+  "started_at_utc": "2026-10-23T03:20:03.118868+00:00",
+  "ended_at_utc": "2026-10-23T04:36:10.992476+00:00",
+  "worker_alive": false,
+  "heartbeat_at_utc": "2026-10-23T04:36:10.992513+00:00",
+  "config_hash": "85686000a6e8653f11fec09e5a8da7c0c37cc99f2236c169eec18c9d28d0025d",
+  "last_progress": {
+    "checkpoint_finished": 8000,
+    "index": 2,
+    "of": 2,
+    "reused": false
+  },
+  "artifacts": [
+    "D:\\My_project_li\\metadata\\audits\\ablations\\20261023_shared_backbone\\seed42_8k\\02_training_validation.json",
+    "D:\\My_project_li\\metadata\\audits\\ablations\\20261023_shared_backbone\\seed42_8k\\03_comparison.json",
+    "D:\\My_project_li\\dashboard_logs\\ablations\\d_shared_backbone\\seed42\\8k\\comparison\\D_vs_DShared_seed42_4k8k.csv",
+    "D:\\My_project_li\\sections\\results\\20261023_D_SHARED_SEED42_8K.md"
+  ],
+  "validation_status": "PASS",
+  "factual_steps": 8000,
+  "frozen_evaluation_updates": 0,
+  "evaluated_checkpoints": [
+    4000,
+    8000
+  ],
+  "claim_boundary": "Early single-training-seed development comparison, not a final ablation or statistical significance result"
+}

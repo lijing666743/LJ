@@ -573,6 +573,7 @@ class MAPPOConfig:
     actor_learning_rate: float = 3.0e-4
     route_head_lr_scale: float = 1.0
     route_private_backbone: bool = False
+    c_feature_backbone_mode: str = "dual_private_v1"
     tx_upper_decoder_mode: str = "legacy"
     cpu_scheduler_mode: str = "legacy_hierarchical"
     cpu_anti_starvation_mode: str = "off"
@@ -880,6 +881,11 @@ def compute_effective_route_entropy_schedule(
 
 @dataclass(frozen=True)
 class QMIXConfig:
+    c_feature_backbone_mode: str = "dual_private_v1"
+    c_feature_optimizer_mode: str = "legacy_route_scaled_v1"
+    route_event_supervision_mode: str = "event_q_on_v1"
+    tx_pair_supervision_mode: str = "paired_q_on_v1"
+    responsibility_td_supervision_mode: str = "responsibility_td_on_v1"
     encoder_hidden_dimension: int = 128
     gat_layer_count: int = 1
     attention_head_count: int = 4
@@ -1243,7 +1249,106 @@ class RunConfig:
             raise ConfigError("action.power_levels must be (0.0, 0.25, 0.5, 1.0)")
         if tuple(self.action.cpu_frequency_levels) != (0.0, 0.25, 0.5, 1.0):
             raise ConfigError("action.cpu_frequency_levels must be (0.0, 0.25, 0.5, 1.0)")
+        qmix_backbone = self.training.qmix.c_feature_backbone_mode
+        if not isinstance(qmix_backbone, str) or qmix_backbone not in {
+            "dual_private_v1", "shared_single_v1"
+        }:
+            raise ConfigError("invalid training.qmix.c_feature_backbone_mode")
+        # Fixed evaluation policies inherit the source configuration; this
+        # architecture marker does not alter their environment or decisions.
+        if qmix_backbone == "shared_single_v1" and self.method_id not in {
+            "c_feature_credit_qmix", "local_only", "random", "heuristic"
+        }:
+            raise ConfigError("shared_single_v1 requires C-feature QMIX")
+        qmix_optimizer = self.training.qmix.c_feature_optimizer_mode
+        if not isinstance(qmix_optimizer, str) or qmix_optimizer not in {
+            "legacy_route_scaled_v1", "route_encoder_base_v1"
+        }:
+            raise ConfigError("invalid training.qmix.c_feature_optimizer_mode")
+        if qmix_optimizer == "route_encoder_base_v1":
+            # Fixed evaluation policies carry the learned source's marker but
+            # never construct this optimizer or change their own decisions.
+            if self.method_id not in {
+                "c_feature_credit_qmix", "local_only", "random", "heuristic"
+            } or qmix_backbone != "dual_private_v1":
+                raise ConfigError("route_encoder_base_v1 requires dual-private C-feature QMIX")
+        route_event_mode = self.training.qmix.route_event_supervision_mode
+        if not isinstance(route_event_mode, str) or route_event_mode not in {
+            "event_q_on_v1", "event_q_off_v1"
+        }:
+            raise ConfigError("invalid training.qmix.route_event_supervision_mode")
+        if route_event_mode == "event_q_off_v1" and self.method_id not in {
+            "c_feature_credit_qmix", "local_only", "random", "heuristic"
+        }:
+            # Only enhanced QMIX owns this treatment. Fixed evaluation policies
+            # carry its source marker without constructing a learning target.
+            raise ConfigError("event_q_off_v1 requires C-feature QMIX")
+        tx_pair_mode = self.training.qmix.tx_pair_supervision_mode
+        if not isinstance(tx_pair_mode, str) or tx_pair_mode not in {
+            "paired_q_on_v1", "paired_q_off_v1"
+        }:
+            raise ConfigError("invalid training.qmix.tx_pair_supervision_mode")
+        if tx_pair_mode == "paired_q_off_v1":
+            # Fixed evaluation policies inherit this source marker only.
+            if (self.method_id not in {"c_feature_credit_qmix", "local_only", "random", "heuristic"}
+                    or qmix_backbone != "dual_private_v1"
+                    or qmix_optimizer != "legacy_route_scaled_v1"
+                    or route_event_mode != "event_q_on_v1"):
+                raise ConfigError("paired_q_off_v1 requires dual-private C-feature QMIX, legacy LR and Route event ON")
+        responsibility_mode = self.training.qmix.responsibility_td_supervision_mode
+        if not isinstance(responsibility_mode, str) or responsibility_mode not in {"responsibility_td_on_v1", "responsibility_td_off_v1", "uniform_td_on_v1"}:
+            raise ConfigError("invalid training.qmix.responsibility_td_supervision_mode")
+        if responsibility_mode == "responsibility_td_off_v1" and (
+                self.method_id not in {"c_feature_credit_qmix", "local_only", "random", "heuristic"}
+                or qmix_backbone not in {"dual_private_v1", "shared_single_v1"} or qmix_optimizer != "legacy_route_scaled_v1"
+                or route_event_mode != "event_q_on_v1" or tx_pair_mode != "paired_q_on_v1"):
+            raise ConfigError("responsibility_td_off_v1 requires D/Shared, legacy LR, Route and TX supervision ON")
+        if responsibility_mode == "uniform_td_on_v1" and (
+                self.method_id not in {"c_feature_credit_qmix", "local_only", "random", "heuristic"}
+                or qmix_backbone != "shared_single_v1" or qmix_optimizer != "legacy_route_scaled_v1"
+                or route_event_mode != "event_q_on_v1" or tx_pair_mode != "paired_q_on_v1"):
+            raise ConfigError("uniform_td_on_v1 requires shared C-feature QMIX, legacy LR, Route and TX supervision ON")
         mappo = self.training.mappo
+        c_backbone = mappo.c_feature_backbone_mode
+        if not isinstance(c_backbone, str) or c_backbone not in {
+            "dual_private_v1", "shared_single_v1"
+        }:
+            raise ConfigError("invalid training.mappo.c_feature_backbone_mode")
+        if c_backbone == "shared_single_v1":
+            # Fixed evaluation policies inherit this source marker. They do not
+            # construct a learned policy or alter the environment for the arm.
+            if self.method_id not in {"ca_gat_mappo", "local_only", "random", "heuristic"}:
+                raise ConfigError("MAPPO shared_single_v1 requires C (ca_gat_mappo)")
+            # The historical private flag is the complete C initialization
+            # template. The explicit mode changes actual tensor geometry and
+            # removes its copied encoders; no credit/decoder gate is relaxed.
+            required = {
+                "route_private_backbone": True,
+                "route_decoder_mode": "unified_node_v1",
+                "route_feature_mode": "physical_relations_v1",
+                "tx_decoder_mode": "hierarchical_candidate_aware_v1",
+                "tx_upper_decoder_mode": "private_candidate_binary_v1",
+                "cpu_scheduler_mode": "deadline_joint_v1",
+                "cpu_anti_starvation_mode": "deadline_feasibility_v1",
+                "actor_ratio_mode": "branch_specific",
+                "policy_loss_aggregation_mode": "branchwise_active_mean_v1",
+                "agent_credit_mode": "role_decomposed",
+                "route_credit_mode": "task_event_value_v1",
+                "route_value_mode": "candidate_counterfactual_q_v1",
+                "route_actor_credit_source": "task_event",
+                "route_q_input_mode": "normalized",
+                "route_exploration_mode": "annealed_top_level_log_barrier_v1",
+                "route_training_telemetry_enabled": True,
+                "tx_upper_optimization_mode": "ppo_standard",
+                "tx_upper_credit_mode": "paired_shadow_v1",
+            }
+            for name, expected in required.items():
+                if getattr(mappo, name) != expected:
+                    raise ConfigError(
+                        f"C shared_single_v1 retains training.mappo.{name}={expected}"
+                    )
+            if self.reward.credit_assignment_mode != "responsibility_terminal":
+                raise ConfigError("C shared_single_v1 retains responsibility_terminal credit")
         if not isinstance(self.reward, RewardCreditConfig):
             raise ConfigError("reward must be a RewardCreditConfig")
         if (
@@ -2673,8 +2778,26 @@ def canonicalize_config_identity(config: Mapping[str, Any]) -> dict[str, Any]:
             environment.pop("workload_timing_mode")
 
     training = canonical.get("training")
+    qmix = training.get("qmix") if isinstance(training, dict) else None
+    if isinstance(qmix, dict) and qmix.get("c_feature_backbone_mode", "dual_private_v1") == "dual_private_v1":
+        # Default mode preserves every original C/D configuration identity.
+        qmix.pop("c_feature_backbone_mode", None)
+    if isinstance(qmix, dict) and qmix.get("c_feature_optimizer_mode", "legacy_route_scaled_v1") == "legacy_route_scaled_v1":
+        # An explicit default must preserve all existing configuration hashes.
+        qmix.pop("c_feature_optimizer_mode", None)
+    if isinstance(qmix, dict) and qmix.get("route_event_supervision_mode", "event_q_on_v1") == "event_q_on_v1":
+        # Historical ON checkpoints/configurations retain exactly their identity.
+        qmix.pop("route_event_supervision_mode", None)
+    if isinstance(qmix, dict) and qmix.get("tx_pair_supervision_mode", "paired_q_on_v1") == "paired_q_on_v1":
+        # Preserve all historical ON configuration and checkpoint identities.
+        qmix.pop("tx_pair_supervision_mode", None)
+    if isinstance(qmix, dict) and qmix.get("responsibility_td_supervision_mode", "responsibility_td_on_v1") == "responsibility_td_on_v1":
+        qmix.pop("responsibility_td_supervision_mode", None)
     mappo = training.get("mappo") if isinstance(training, dict) else None
     if isinstance(mappo, dict):
+        if mappo.get("c_feature_backbone_mode", "dual_private_v1") == "dual_private_v1":
+            # Preserve canonical identities of all original C/D checkpoints.
+            mappo.pop("c_feature_backbone_mode", None)
         if (
             mappo.get("policy_loss_aggregation_mode")
             == PolicyLossAggregationMode.ACTIVE_BRANCH_MEAN_V1.value

@@ -1,0 +1,9 @@
+{
+  "status": "ACTIVE",
+  "automation_id": "td",
+  "created_at_utc": "2026-10-30T09:32:07.249943+00:00",
+  "destination": "this_thread",
+  "frequency": "hourly Asia/Shanghai top of hour",
+  "scope": "read_only_status_and_final_three_group_analysis",
+  "delete_after_final_table_delivered": true
+}

@@ -1,0 +1,7 @@
+{
+  "automation_id": "automation",
+  "created_at_utc": "2026-10-31T08:04:45.805198+00:00",
+  "timezone": "Asia/Shanghai",
+  "frequency": "hourly at minute0",
+  "scope": "read-only status in this chat; production only by unique supervisor"
+}

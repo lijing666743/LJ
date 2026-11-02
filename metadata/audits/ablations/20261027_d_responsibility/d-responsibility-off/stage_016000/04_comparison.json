@@ -1,0 +1,192 @@
+{
+  "schema": "d_responsibility_comparison.v1",
+  "status": "PASS",
+  "variant": "d-responsibility-off",
+  "stage_report_step": 16000,
+  "primary_report_step": 40000,
+  "training_seed": 42,
+  "rows": [
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 4000,
+      "generated": 605,
+      "completed": 43,
+      "expired": 512,
+      "truncated": 50,
+      "completion_ratio": 0.07107438016528926,
+      "total_energy_j": 20.283440037015332,
+      "cpu_energy_j": 20.071101651152325,
+      "tx_energy_j": 0.2123383858630023,
+      "energy_per_completed_task_j": 0.47170790783756583,
+      "completed_task_weighted_e2e_delay_s": 0.6283720930232559,
+      "total_reward": -583.9266727306334
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 4000,
+      "generated": 605,
+      "completed": 11,
+      "expired": 542,
+      "truncated": 52,
+      "completion_ratio": 0.01818181818181818,
+      "total_energy_j": 3.487678954398621,
+      "cpu_energy_j": 3.3451029720341827,
+      "tx_energy_j": 0.14257598236443822,
+      "energy_per_completed_task_j": 0.31706172312714737,
+      "completed_task_weighted_e2e_delay_s": 0.6872727272727271,
+      "total_reward": -656.0239679795233
+    },
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 8000,
+      "generated": 605,
+      "completed": 352,
+      "expired": 210,
+      "truncated": 43,
+      "completion_ratio": 0.5818181818181818,
+      "total_energy_j": 160.12935341114445,
+      "cpu_energy_j": 157.52729174066133,
+      "tx_energy_j": 2.602061670483139,
+      "energy_per_completed_task_j": 0.4549129358271149,
+      "completed_task_weighted_e2e_delay_s": 0.4439772727272727,
+      "total_reward": 84.64711586408971
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 8000,
+      "generated": 605,
+      "completed": 317,
+      "expired": 245,
+      "truncated": 43,
+      "completion_ratio": 0.5239669421487604,
+      "total_energy_j": 143.77151976564025,
+      "cpu_energy_j": 140.54833025610355,
+      "tx_energy_j": 3.2231895095366774,
+      "energy_per_completed_task_j": 0.45353791724176734,
+      "completed_task_weighted_e2e_delay_s": 0.5176656151419559,
+      "total_reward": 7.42811891378099
+    },
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 12000,
+      "generated": 605,
+      "completed": 329,
+      "expired": 229,
+      "truncated": 47,
+      "completion_ratio": 0.543801652892562,
+      "total_energy_j": 140.87435365945416,
+      "cpu_energy_j": 138.5873782930925,
+      "tx_energy_j": 2.286975366361628,
+      "energy_per_completed_task_j": 0.4281895248007725,
+      "completed_task_weighted_e2e_delay_s": 0.4866869300911854,
+      "total_reward": 38.84804157261668
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 12000,
+      "generated": 605,
+      "completed": 355,
+      "expired": 203,
+      "truncated": 47,
+      "completion_ratio": 0.5867768595041323,
+      "total_energy_j": 169.31036063218477,
+      "cpu_energy_j": 167.17843997399908,
+      "tx_energy_j": 2.1319206581857086,
+      "energy_per_completed_task_j": 0.47693059333009796,
+      "completed_task_weighted_e2e_delay_s": 0.47115492957746474,
+      "total_reward": 100.97244965703311
+    },
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 16000,
+      "generated": 605,
+      "completed": 384,
+      "expired": 176,
+      "truncated": 45,
+      "completion_ratio": 0.6347107438016529,
+      "total_energy_j": 176.4770421237848,
+      "cpu_energy_j": 174.02226550423563,
+      "tx_energy_j": 2.4547766195491687,
+      "energy_per_completed_task_j": 0.45957563053068956,
+      "completed_task_weighted_e2e_delay_s": 0.4477083333333334,
+      "total_reward": 160.28717336984258
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 16000,
+      "generated": 605,
+      "completed": 397,
+      "expired": 166,
+      "truncated": 42,
+      "completion_ratio": 0.656198347107438,
+      "total_energy_j": 178.44312297734822,
+      "cpu_energy_j": 175.86460899945365,
+      "tx_energy_j": 2.578513977894588,
+      "energy_per_completed_task_j": 0.4494788991872751,
+      "completed_task_weighted_e2e_delay_s": 0.4261964735516373,
+      "total_reward": 186.9634726876244
+    }
+  ],
+  "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\16k\\comparison\\D_DResponsibility_seed42_through_16000.csv",
+  "missing_variants": [],
+  "paired_differences": [
+    {
+      "training_steps": 4000,
+      "direction": "D−Responsibility minus D",
+      "off_minus_on": {
+        "completed": -32,
+        "completion_ratio": -0.05289256198347108,
+        "total_energy_j": -16.79576108261671,
+        "energy_per_completed_task_j": -0.15464618471041847,
+        "completed_task_weighted_e2e_delay_s": 0.05890063424947123
+      },
+      "claim_boundary": "Single training seed; descriptive comparison, no significance claim"
+    },
+    {
+      "training_steps": 8000,
+      "direction": "D−Responsibility minus D",
+      "off_minus_on": {
+        "completed": -35,
+        "completion_ratio": -0.057851239669421406,
+        "total_energy_j": -16.3578336455042,
+        "energy_per_completed_task_j": -0.0013750185853475538,
+        "completed_task_weighted_e2e_delay_s": 0.07368834241468314
+      },
+      "claim_boundary": "Single training seed; descriptive comparison, no significance claim"
+    },
+    {
+      "training_steps": 12000,
+      "direction": "D−Responsibility minus D",
+      "off_minus_on": {
+        "completed": 26,
+        "completion_ratio": 0.04297520661157028,
+        "total_energy_j": 28.43600697273061,
+        "energy_per_completed_task_j": 0.04874106852932547,
+        "completed_task_weighted_e2e_delay_s": -0.015532000513720667
+      },
+      "claim_boundary": "Single training seed; descriptive comparison, no significance claim"
+    },
+    {
+      "training_steps": 16000,
+      "direction": "D−Responsibility minus D",
+      "off_minus_on": {
+        "completed": 13,
+        "completion_ratio": 0.02148760330578503,
+        "total_energy_j": 1.966080853563426,
+        "energy_per_completed_task_j": -0.010096731343414433,
+        "completed_task_weighted_e2e_delay_s": -0.021511859781696063
+      },
+      "claim_boundary": "Single training seed; descriptive comparison, no significance claim"
+    }
+  ],
+  "reference_sha256": "6534d381eadc20e2fc2a0b743d20dbce9b936f7c48eb7274e74af3b79fd36b56",
+  "claim_boundary": "Single training seed; descriptive off-minus-on differences; fixed40k primary; shadow collection retained; new off-only telemetry cannot recover old on behavior"
+}

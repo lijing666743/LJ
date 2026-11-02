@@ -1,0 +1,7 @@
+﻿training_seed,contrast,generated,completed_difference,completion_percentage_points,scene_wins,scene_ties,scene_losses,claim_boundary
+42,responsibility_minus_off,2373,50,2.1070375052675936,12,6,2,two training seeds; scene pairing is not training replication
+42,responsibility_minus_uniform,2373,72,3.034134007585335,14,0,6,two training seeds; scene pairing is not training replication
+42,uniform_minus_off,2373,-22,-0.9270965023177412,7,2,11,two training seeds; scene pairing is not training replication
+43,responsibility_minus_off,2373,51,2.1491782553729455,14,0,6,two training seeds; scene pairing is not training replication
+43,responsibility_minus_uniform,2373,2,0.08428150021070376,11,1,8,two training seeds; scene pairing is not training replication
+43,uniform_minus_off,2373,49,2.0648967551622417,11,3,6,two training seeds; scene pairing is not training replication

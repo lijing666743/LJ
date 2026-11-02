@@ -1,0 +1,22 @@
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=33/48 steps=16500 lr=0.0003 eps=0.5102 loss=1.7004467918521025 reward=-7.2777 done=54/113
+epoch=34/48 steps=17000 lr=0.0003 eps=0.4953 loss=1.9064400098500531 reward=-67.016 done=35/135
+epoch=35/48 steps=17500 lr=0.0003 eps=0.4805 loss=1.6667871644424752 reward=41.667 done=72/103
+epoch=36/48 steps=18000 lr=0.0003 eps=0.4656 loss=1.7088363406034313 reward=-20.524 done=49/115
+epoch=37/48 steps=18500 lr=0.0003 eps=0.4508 loss=1.5551200049047653 reward=13.815 done=62/106
+epoch=38/48 steps=19000 lr=0.0003 eps=0.4359 loss=1.6008887288957243 reward=13.702 done=67/119
+epoch=39/48 steps=19500 lr=0.0003 eps=0.4211 loss=1.6598316889025673 reward=15.561 done=73/131
+epoch=40/48 steps=20000 lr=0.0003 eps=0.4062 loss=1.9467487689156626 reward=-5.1085 done=67/136
+epoch=41/48 steps=20500 lr=0.0003 eps=0.3914 loss=1.9715557806513895 reward=6.8704 done=69/129
+epoch=42/48 steps=21000 lr=0.0003 eps=0.3766 loss=1.8641222803575859 reward=18.62 done=67/111
+epoch=43/48 steps=21500 lr=0.0003 eps=0.3617 loss=1.8422308767129305 reward=-22.718 done=46/110
+epoch=44/48 steps=22000 lr=0.0003 eps=0.3469 loss=1.7971003253444395 reward=22.633 done=72/116
+epoch=45/48 steps=22500 lr=0.0003 eps=0.3320 loss=1.8943102843397583 reward=-25.168 done=67/150
+epoch=46/48 steps=23000 lr=0.0003 eps=0.3172 loss=1.8536105501621885 reward=1.9977 done=74/141
+epoch=47/48 steps=23500 lr=0.0003 eps=0.3023 loss=1.6931687773834427 reward=16.614 done=77/134
+epoch=48/48 steps=24000 lr=0.0003 eps=0.2875 loss=1.8077327836279873 reward=4.7016 done=72/131
+status=completed: QMIX training completed: transitions=24000, optimizer_updates=737; diagnostics only
+artifacts=logs\ablations\d_tx_pair\seed42\d-tx-pair-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a\config_snapshot.yaml, logs\ablations\d_tx_pair\seed42\d-tx-pair-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a\raw_metrics.jsonl, logs\ablations\d_tx_pair\seed42\d-tx-pair-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a\aggregate_metrics.json, dashboard_logs\ablations\d_tx_pair\seed42\d-tx-pair-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a_metrics.csv, plots\ablations\d_tx_pair\seed42\d-tx-pair-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a_dashboard.png, logs\ablations\d_tx_pair\seed42\d-tx-pair-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bd668e267c5a__git-eb1140cefc4a\checkpoints\final.pt

@@ -1,0 +1,57 @@
+{
+  "training_seed": 42,
+  "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+  "actor_and_checkpoint_unchanged": true,
+  "scenes": [
+    {
+      "evaluation_seed": 1042,
+      "path": "logs\\strong_baselines\\diagnostics\\c_feature_credit_qmix\\cpu_idle_cross_seed_40k_20261021\\seed42\\step_040000_scene_1042.json",
+      "sha256": "2e04f5e556d14b1af38e448abb37ccb68a068979d9f25a6ff24d16d43a87c246",
+      "original_completed": 105,
+      "intervention_completed": 109,
+      "interventions": 100,
+      "original_total_energy_j": 49.354885201797785,
+      "intervention_total_energy_j": 49.4980294291481
+    },
+    {
+      "evaluation_seed": 1043,
+      "path": "logs\\strong_baselines\\diagnostics\\c_feature_credit_qmix\\cpu_idle_cross_seed_40k_20261021\\seed42\\step_040000_scene_1043.json",
+      "sha256": "ff7ca4d4aaa6a5b166840e0e6eb120adbcebe6631ae3048d81a4980475e8c2c8",
+      "original_completed": 85,
+      "intervention_completed": 88,
+      "interventions": 103,
+      "original_total_energy_j": 39.2542242033227,
+      "intervention_total_energy_j": 39.47574319011051
+    },
+    {
+      "evaluation_seed": 1044,
+      "path": "logs\\strong_baselines\\diagnostics\\c_feature_credit_qmix\\cpu_idle_cross_seed_40k_20261021\\seed42\\step_040000_scene_1044.json",
+      "sha256": "7aa5176b6dcbe0512108e73d8525cf4d59c65970bcd65483032adea225aa1981",
+      "original_completed": 90,
+      "intervention_completed": 93,
+      "interventions": 36,
+      "original_total_energy_j": 45.50654175935499,
+      "intervention_total_energy_j": 46.52399687674052
+    },
+    {
+      "evaluation_seed": 1045,
+      "path": "logs\\strong_baselines\\diagnostics\\c_feature_credit_qmix\\cpu_idle_cross_seed_40k_20261021\\seed42\\step_040000_scene_1045.json",
+      "sha256": "e7ee21e7f583ac6e6da48383a9cb5301a596a367d2aa37c0ebc0b7535e350624",
+      "original_completed": 73,
+      "intervention_completed": 75,
+      "interventions": 105,
+      "original_total_energy_j": 25.311119877471043,
+      "intervention_total_energy_j": 25.627088960411047
+    },
+    {
+      "evaluation_seed": 1046,
+      "path": "logs\\strong_baselines\\diagnostics\\c_feature_credit_qmix\\cpu_idle_cross_seed_40k_20261021\\seed42\\step_040000_scene_1046.json",
+      "sha256": "3d6f434e3b8e022b79d7104ec7ea30ce541f2aa0d05e0372c7305dd0c299250e",
+      "original_completed": 72,
+      "intervention_completed": 74,
+      "interventions": 207,
+      "original_total_energy_j": 22.94509329160591,
+      "intervention_total_energy_j": 23.41137805907875
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "readonly_replay_subset.v1",
+  "not_a_model_checkpoint": true,
+  "source_variant": "Shared",
+  "source_checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+  "source_config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+  "scientific_signature_except_backbone_mode": "0dd24ea120d54cecbd71cc2900ac4f5b832b0a8f4e24716d4f8693c4158841f4",
+  "episodes": [
+    0,
+    26,
+    53,
+    79
+  ],
+  "offsets": [
+    128,
+    384
+  ],
+  "selected_replay_sha256": "ec25299be2459672d1d6a9bffa7f7f7d1b8096693c389e3e6504ac41900ed3d1",
+  "subset_file": "logs\\diagnostics\\d_shared_20261024\\fixed_replay_Shared.pt",
+  "subset_file_sha256": "463b39a49eeed6986f495c09f21e4b25047ea6b99ed528d47d78ede52b0fe1ff",
+  "complete_real_episode_count": 4,
+  "selected_real_chunks": 64,
+  "new_environment_steps": 0,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "shared_responsibility_four_cell_comparison.v1",
+  "status": "PASS",
+  "primary_report_step": 40000,
+  "training_seed": 42,
+  "rows": [
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 425,
+      "expired": 139,
+      "truncated": 41,
+      "completion_ratio": 0.7024793388429752,
+      "total_energy_j": 182.37186433355242,
+      "cpu_energy_j": 180.24739952428874,
+      "tx_energy_j": 2.124464809263685,
+      "energy_per_completed_task_j": 0.42911026902012334,
+      "completed_task_weighted_e2e_delay_s": 0.4154823529411765,
+      "total_reward": 244.3598628684019
+    },
+    {
+      "variant": "D-Shared",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 430,
+      "expired": 134,
+      "truncated": 41,
+      "completion_ratio": 0.7107438016528925,
+      "total_energy_j": 182.53485561062337,
+      "cpu_energy_j": 180.99093513027714,
+      "tx_energy_j": 1.5439204803462558,
+      "energy_per_completed_task_j": 0.424499664210752,
+      "completed_task_weighted_e2e_delay_s": 0.40213953488372095,
+      "total_reward": 255.7951685983515
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 422,
+      "expired": 143,
+      "truncated": 40,
+      "completion_ratio": 0.6975206611570248,
+      "total_energy_j": 177.70715221308188,
+      "cpu_energy_j": 175.78445649017212,
+      "tx_energy_j": 1.9226957229097807,
+      "energy_per_completed_task_j": 0.4211069957655969,
+      "completed_task_weighted_e2e_delay_s": 0.4182938388625593,
+      "total_reward": 237.51242083346943
+    },
+    {
+      "variant": "Shared−Responsibility",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "generated": 605,
+      "completed": 415,
+      "expired": 151,
+      "truncated": 39,
+      "completion_ratio": 0.6859504132231405,
+      "total_energy_j": 179.21144093154714,
+      "cpu_energy_j": 177.39481220754604,
+      "tx_energy_j": 1.8166287240010872,
+      "energy_per_completed_task_j": 0.4318347974254148,
+      "completed_task_weighted_e2e_delay_s": 0.40187951807228917,
+      "total_reward": 222.32744002491054
+    }
+  ],
+  "interaction": {
+    "metrics": {
+      "completed": {
+        "responsibility_on_minus_off_dual": 3,
+        "responsibility_on_minus_off_shared": 15,
+        "dual_benefit_minus_shared_benefit": -12
+      },
+      "completion_ratio": {
+        "responsibility_on_minus_off_dual": 0.0049586776859503745,
+        "responsibility_on_minus_off_shared": 0.024793388429751984,
+        "dual_benefit_minus_shared_benefit": -0.01983471074380161
+      },
+      "total_energy_j": {
+        "responsibility_on_minus_off_dual": 4.66471212047054,
+        "responsibility_on_minus_off_shared": 3.3234146790762225,
+        "dual_benefit_minus_shared_benefit": 1.3412974413943175
+      },
+      "energy_per_completed_task_j": {
+        "responsibility_on_minus_off_dual": 0.008003273254526433,
+        "responsibility_on_minus_off_shared": -0.007335133214662781,
+        "dual_benefit_minus_shared_benefit": 0.015338406469189214
+      },
+      "completed_task_weighted_e2e_delay_s": {
+        "responsibility_on_minus_off_dual": -0.0028114859213827503,
+        "responsibility_on_minus_off_shared": 0.0002600168114317847,
+        "dual_benefit_minus_shared_benefit": -0.003071502732814535
+      }
+    },
+    "claim_boundary": "Single seed descriptive interaction; positive interaction is not absolute superiority"
+  },
+  "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\shared_responsibility\\seed42\\shared-responsibility-off\\40k\\comparison\\D_Shared_Responsibility_seed42_final_40000.csv"
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "c_cpu_idle_reporting_check.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-10-21T05:01:17.194097+00:00",
+  "C_scene_records_checked": 15,
+  "D_scene_records_reused_by_sha256": 15,
+  "new_C_episodes": 15,
+  "new_environment_steps": 7500,
+  "network_updates": 0,
+  "shadow_steps": 0,
+  "adapter_tests_passed": 12,
+  "C_no_intervention_exact_action_hidden_metric_reproductions": 14,
+  "C_interventions_positive_actual_CPU_service": 25,
+  "all_178_preflight_protected_inputs_unchanged": true,
+  "D_selector_unchanged": true,
+  "analysis_sha256": "fde701f10a9019733290096e0f07fba341d603687e5295d78de2092b6eac0910",
+  "test_source_sha256": "c17bbb2a0f5da55fe21b54ca6c2fdfda20c7456e9ecf583fd43c11b060e8b62f",
+  "documents": {
+    "README.md": "e6e3ddb336c18d515983f66072d1f9d3039969751ba0563c5d4e7cf36cdffe54",
+    "docs/results/CURRENT_EXPERIMENT_STATUS.md": "c5b0a7edd51b3ddb1c3282c246669a21e87fd85c0aa7662eb233c6b3d2c82108",
+    "metadata/CURRENT_WORKSPACE_INDEX.json": "cb0eabc735d125469ef76a5f0af7da4980cb6fab187dfe843d437acb536ff05c",
+    "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md": "d890451f990dc02a9409fcaff084743eb3d85b0343a3baa9422e29915fa3b2d9"
+  },
+  "no_training_no_cleanup_no_publication": true
+}

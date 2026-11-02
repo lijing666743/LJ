@@ -1,0 +1,130 @@
+{
+  "schema": "bounded_late_diagnostic_final_validation.v1",
+  "checked_at_utc": "2026-10-21T00:36:10.646920+00:00",
+  "status": "PASS",
+  "evidence_files": [
+    {
+      "path": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/01_saved_record_comparison.json",
+      "sha256": "1e8aaab0e0b3eb802d27908e18009430d89f7150509b086e223925892695aab9"
+    },
+    {
+      "path": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/02_passive_reproduction_check.json",
+      "sha256": "a7b852883884f72f0f268b7281b873f05d36926bbde24cdeee1b0aaf65a89404"
+    },
+    {
+      "path": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/02b_task_transition_and_service_summary.json",
+      "sha256": "ea4c3086e8bfca6e851257f64f18a769a6af38eecbce7db63f4dff8d6b17d91c"
+    },
+    {
+      "path": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/03a_saved_training_signal_windows.json",
+      "sha256": "9c2f6dc032565f878d613bcf34443d051c253df542a025c8140d2338d8e7febd"
+    },
+    {
+      "path": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/03b_matched_replay_probe_plan.json",
+      "sha256": "4d29d4aafcb60e2121172a499d2cf73bd60816f73d3ffb959002633687402834"
+    },
+    {
+      "path": "metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/03b_matched_replay_gradient_probe.json",
+      "sha256": "e470a8dd68c6bb98aed4a374d26e8a2c377cc2168616079878cc4708e3ff6a43"
+    }
+  ],
+  "checks": {
+    "ten_passive_episode_actions_metrics_external_hidden_exact": true,
+    "task_stage_and_cpu_energy_accounting": true,
+    "fixed_predeclared_matched_chunks": true,
+    "common_replay_and_full_episode_credit_identity": true,
+    "production_loss_component_equation": true,
+    "independent_transition_weighted_aggregates": true,
+    "q_targets_and_branch_gradients_finite_on_all_probe_chunks": true,
+    "network_and_target_parameter_bytes_unchanged": true,
+    "source_fingerprints_unchanged": true,
+    "checkpoint_bytes_unchanged": true
+  },
+  "counts": {
+    "passive_episodes": 10,
+    "additional_diagnostic_environment_steps": 5000,
+    "recorded_replay_time_slots_per_model": 500,
+    "model_chunk_probes": 32,
+    "optimizer_constructed": false,
+    "network_updates": 0,
+    "additional_shadow_steps": 0
+  },
+  "matched_state_cpu_idle": {
+    "36000": {
+      "idle_and_positive_both_legal": 1116,
+      "greedy_idle_with_legal_positive": 77,
+      "fraction": 0.06899641577060932
+    },
+    "40000": {
+      "idle_and_positive_both_legal": 1116,
+      "greedy_idle_with_legal_positive": 167,
+      "fraction": 0.1496415770609319
+    }
+  },
+  "conclusions": {
+    "established": [
+      "The 36k to 40k seed44 net -14 consists of 59 lost and 45 gained tasks.",
+      "All 59 lost tasks terminate in CPU waiting/service, including three horizon truncations.",
+      "Unbound expirations decline 9 to 4; global Defer decisions decline 416 to 342.",
+      "Optimistic deadline-capacity available but Idle rate rises from 352/6340 to 685/6487.",
+      "Identical recorded decision positions show more greedy CPU Idle at 40k (77/1116 to 167/1116).",
+      "On common replay chunks CPU private team-versus-auxiliary gradient opposition occurs in 0/8 at 36k and 4/8 at 40k.",
+      "Transition-weighted TD error decreases on both selected cohorts; no finite-value or decoding failure was observed in this diagnostic."
+    ],
+    "not_established": [
+      "That every observed Idle action was harmful or every capacity-feasible task was jointly schedulable.",
+      "That responsibility/Route/TX auxiliary credit uniquely causes the CPU preference shift.",
+      "That the target-network copy causes the regression, or that larger Q means proven overestimation.",
+      "That a modified policy would improve completion/energy on unvisited or held-out scenes."
+    ]
+  },
+  "next_operation_recommendation": {
+    "type": "bounded_frozen_CPU_idle_intervention_before_any_training",
+    "compare": "Retain 36k/40k original ten passive episodes as controls; only override an original Idle choice when a legal positive CPU atom passes the existing optimistic deadline bound, choosing the highest-Q such atom.",
+    "feedback": "Route/TX networks are retained and react normally to their resulting states; their whole-trajectory actions are not falsely claimed fixed.",
+    "budget_if_later_authorized_or_selected": "10 additional diagnostic episodes / 5000 environment steps; zero training/optimizer/shadow steps.",
+    "measure": [
+      "completed/expired/truncated",
+      "CPU energy",
+      "J per completed",
+      "task-level outcome shifts"
+    ],
+    "decision_gate": "Only if completion/energy evidence supports the hypothesis, design one independent candidate or matched ablation; preserve fixed C/D baseline and 40k report points.",
+    "executed": false
+  },
+  "implementation_or_training_change": false,
+  "limitations": [
+    "Only seed44 and five reused development scenes were behaviorally reproduced.",
+    "The 16 chunks cover 500 recorded time slots; gradient cosines are per-chunk descriptive statistics, not actual optimizer updates.",
+    "New 36k40k replay is off-policy relative to the 36k model; model-specific target networks and task-value bootstrap targets differ.",
+    "No counterfactual intervention or new training has been run."
+  ],
+  "documentation_validation": {
+    "status": "PASS",
+    "relative_file_links_checked": 62,
+    "all_relative_file_targets_exist": true,
+    "utf8_and_json_parsing": true,
+    "unchanged_scientific_config_hash": "9355ac0590f8c1e027d038a1aee5673b78ad11196fdda79db7caf018468e44e3",
+    "updated_existing_files": [
+      {
+        "path": "README.md",
+        "sha256": "14745f43a67bcf39a8338f35a0d36739bce35a1175a310592f6a38b7b95cfd72"
+      },
+      {
+        "path": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+        "sha256": "fdedd5ed61cc8110e38ca4731719d1811b0365e83c2858ed5fb755328feaef3d"
+      },
+      {
+        "path": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+        "sha256": "6bc0f57067c01c652adcfeb24cbd22607b65ec0f2964592d7b690ee505c279f5"
+      },
+      {
+        "path": "metadata/CURRENT_WORKSPACE_INDEX.json",
+        "sha256": "3751ea673f2bcf59236d1a0a34945105a9dcb7c0f30c1ac36c53fd9d8f92eca0"
+      }
+    ],
+    "new_runtime_manual": false,
+    "new_plot_or_spreadsheet": false,
+    "github_publish_performed": false
+  }
+}

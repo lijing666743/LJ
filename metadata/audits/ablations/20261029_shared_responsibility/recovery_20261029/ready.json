@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "config_hash": "1d6287bb4eaaa9fd0457acf499517a8de835b5a0f66cfb6714fb641e810ecaa1",
+  "recovery_source_sha256": "f61576d2e62eee3a4f6ded1219b3681a0bdb59daab67a2d15a399bc94ac9eebe",
+  "checkpoint": "logs\\ablations\\shared_responsibility\\seed42\\shared-responsibility-off\\40k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a\\checkpoints\\step_004000.pt",
+  "checkpoint_sha256": "6957ab3d87bfc3a475e0e85e34daa2a0ebf8112357998254cad20ab70af1ef64",
+  "authorization_sha256": "36ca0d8d2b801045ea708ec714a65bc4e4d8e9bb7f26abab5367d65bcd788512",
+  "restore_validation_sha256": "ea58475224c8514253d34c5c256f3b6345e73fd526f4c379349d184909691855",
+  "incident_validation_sha256": "d827c9d8614e0ebf4bf36ab474e66becc54e0007f797d9be7fe7c0be9fff10db"
+}

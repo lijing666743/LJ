@@ -1,0 +1,250 @@
+{
+  "schema": "d_tx_pair_original_reference.v1",
+  "status": "PASS",
+  "training_seed": 42,
+  "evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "episode_horizon": 500,
+  "production_protocol": true,
+  "points": {
+    "4000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_004000/qmix-eval__c01e1778319c826d/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_004000/qmix-eval__c01e1778319c826d/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__c01e1778319c826d",
+        "summary": {
+          "generated": 605,
+          "completed": 43,
+          "expired": 512,
+          "truncated": 50,
+          "completion_ratio": 0.07107438016528926,
+          "total_energy_j": 20.283440037015332,
+          "cpu_energy_j": 20.071101651152325,
+          "tx_energy_j": 0.2123383858630023,
+          "energy_per_completed_task_j": 0.47170790783756583,
+          "completed_task_weighted_e2e_delay_s": 0.6283720930232559,
+          "total_reward": -583.9266727306334
+        }
+      }
+    },
+    "8000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_008000/qmix-eval__6bb14647daa1439e/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_008000/qmix-eval__6bb14647daa1439e/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__6bb14647daa1439e",
+        "summary": {
+          "generated": 605,
+          "completed": 352,
+          "expired": 210,
+          "truncated": 43,
+          "completion_ratio": 0.5818181818181818,
+          "total_energy_j": 160.12935341114445,
+          "cpu_energy_j": 157.52729174066133,
+          "tx_energy_j": 2.602061670483139,
+          "energy_per_completed_task_j": 0.4549129358271149,
+          "completed_task_weighted_e2e_delay_s": 0.4439772727272727,
+          "total_reward": 84.64711586408971
+        }
+      }
+    },
+    "12000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_012000/qmix-eval__ef1e52786c2ae167/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_012000/qmix-eval__ef1e52786c2ae167/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__ef1e52786c2ae167",
+        "summary": {
+          "generated": 605,
+          "completed": 329,
+          "expired": 229,
+          "truncated": 47,
+          "completion_ratio": 0.543801652892562,
+          "total_energy_j": 140.87435365945416,
+          "cpu_energy_j": 138.5873782930925,
+          "tx_energy_j": 2.286975366361628,
+          "energy_per_completed_task_j": 0.4281895248007725,
+          "completed_task_weighted_e2e_delay_s": 0.4866869300911854,
+          "total_reward": 38.84804157261668
+        }
+      }
+    },
+    "16000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_016000/qmix-eval__b8c68134245f3551/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_016000/qmix-eval__b8c68134245f3551/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__b8c68134245f3551",
+        "summary": {
+          "generated": 605,
+          "completed": 384,
+          "expired": 176,
+          "truncated": 45,
+          "completion_ratio": 0.6347107438016529,
+          "total_energy_j": 176.4770421237848,
+          "cpu_energy_j": 174.02226550423563,
+          "tx_energy_j": 2.4547766195491687,
+          "energy_per_completed_task_j": 0.45957563053068956,
+          "completed_task_weighted_e2e_delay_s": 0.4477083333333334,
+          "total_reward": 160.28717336984258
+        }
+      }
+    },
+    "20000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_020000/qmix-eval__7fa04e939c68eea4/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_020000/qmix-eval__7fa04e939c68eea4/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__7fa04e939c68eea4",
+        "summary": {
+          "generated": 605,
+          "completed": 354,
+          "expired": 209,
+          "truncated": 42,
+          "completion_ratio": 0.5851239669421487,
+          "total_energy_j": 160.09661599128927,
+          "cpu_energy_j": 157.62461423769952,
+          "tx_energy_j": 2.4720017535897445,
+          "energy_per_completed_task_j": 0.45225032765900924,
+          "completed_task_weighted_e2e_delay_s": 0.47954802259887,
+          "total_reward": 87.06604601649568
+        }
+      }
+    },
+    "24000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_024000/qmix-eval__fa2d6ecbc28bb20d/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_024000/qmix-eval__fa2d6ecbc28bb20d/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__fa2d6ecbc28bb20d",
+        "summary": {
+          "generated": 605,
+          "completed": 395,
+          "expired": 168,
+          "truncated": 42,
+          "completion_ratio": 0.6528925619834711,
+          "total_energy_j": 177.63606255543874,
+          "cpu_energy_j": 175.74241001784748,
+          "tx_energy_j": 1.8936525375912383,
+          "energy_per_completed_task_j": 0.44971155077326264,
+          "completed_task_weighted_e2e_delay_s": 0.4375696202531646,
+          "total_reward": 179.89678792014428
+        }
+      }
+    },
+    "28000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__3903f835494aa005",
+        "summary": {
+          "generated": 605,
+          "completed": 418,
+          "expired": 147,
+          "truncated": 40,
+          "completion_ratio": 0.6909090909090909,
+          "total_energy_j": 181.35750603436418,
+          "cpu_energy_j": 178.8811640295704,
+          "tx_energy_j": 2.476342004793763,
+          "energy_per_completed_task_j": 0.43386963166115833,
+          "completed_task_weighted_e2e_delay_s": 0.42607655502392344,
+          "total_reward": 226.30199612442857
+        }
+      }
+    },
+    "32000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__9eae271e9e9eeea4",
+        "summary": {
+          "generated": 605,
+          "completed": 423,
+          "expired": 140,
+          "truncated": 42,
+          "completion_ratio": 0.6991735537190082,
+          "total_energy_j": 183.44164829164723,
+          "cpu_energy_j": 181.28969229619128,
+          "tx_energy_j": 2.1519559954559364,
+          "energy_per_completed_task_j": 0.4336681992710336,
+          "completed_task_weighted_e2e_delay_s": 0.42416075650118207,
+          "total_reward": 242.19722278534684
+        }
+      }
+    },
+    "36000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__4b557b66e2134fc1",
+        "summary": {
+          "generated": 605,
+          "completed": 430,
+          "expired": 133,
+          "truncated": 42,
+          "completion_ratio": 0.7107438016528925,
+          "total_energy_j": 185.08923727080986,
+          "cpu_energy_j": 182.88170418627902,
+          "tx_energy_j": 2.207533084530832,
+          "energy_per_completed_task_j": 0.430440086676302,
+          "completed_task_weighted_e2e_delay_s": 0.4132093023255814,
+          "total_reward": 257.5398070776868
+        }
+      }
+    },
+    "40000": {
+      "D": {
+        "records_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/episode_metrics.jsonl",
+        "manifest_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__f07f3863cc75d1d6",
+        "summary": {
+          "generated": 605,
+          "completed": 425,
+          "expired": 139,
+          "truncated": 41,
+          "completion_ratio": 0.7024793388429752,
+          "total_energy_j": 182.37186433355242,
+          "cpu_energy_j": 180.24739952428874,
+          "tx_energy_j": 2.124464809263685,
+          "energy_per_completed_task_j": 0.42911026902012334,
+          "completed_task_weighted_e2e_delay_s": 0.4154823529411765,
+          "total_reward": 244.3598628684019
+        }
+      }
+    }
+  },
+  "source_files_sha256": {
+    "metadata/audits/ablations/20261025_d_route_event/original_D_DShared_reference.json": "fd0506744d4691ad66eed3a0c3150fe252b9f4b2989fd6e3d295f0fd76739189",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_004000/qmix-eval__c01e1778319c826d/episode_metrics.jsonl": "009bb1cd60e9a405b732ac32976f6f840d91d368593280f262eb5b2b271068a3",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_004000/qmix-eval__c01e1778319c826d/evaluation_manifest.json": "298d50069dbb4b7f1da8d53ed9341f9118499956fe2c885f451e64438894d9a4",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_004000/qmix-eval__c01e1778319c826d/aggregate_metrics.json": "509f6009dd55cd5061d7818020bb72b63d220c920e30570197495e15646cfde6",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_008000/qmix-eval__6bb14647daa1439e/episode_metrics.jsonl": "bd20986791c0ecbd326bb10016be54f3700dde27e12e1d3bdbe0e12785596a49",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_008000/qmix-eval__6bb14647daa1439e/evaluation_manifest.json": "98e1004707f99f7f2439de72baa9120deeec95c22517ab7f6242ae211ffb5345",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1b3cae3cdac5__git-eb1140cefc4a/checkpoint_progress/step_008000/qmix-eval__6bb14647daa1439e/aggregate_metrics.json": "addd2e1962e5a345290ba6d640f628fa9b74bf89a7415c9fd0cda72b8bf9dc16",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_012000/qmix-eval__ef1e52786c2ae167/episode_metrics.jsonl": "bb94ee7b0eeb939b40a43e0e80266bd1270d65ff6bb3bb390b6bf6d377f5111b",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_012000/qmix-eval__ef1e52786c2ae167/evaluation_manifest.json": "96a92d1b8ebfb3baf7a3f48a1f1fee9fede156d4fea5c45c2c996cc515e401dd",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_012000/qmix-eval__ef1e52786c2ae167/aggregate_metrics.json": "ddfd4e8a9842e0150b0ed6d60cb0fa11b544fa396fd893322915a633616ffbcc",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_016000/qmix-eval__b8c68134245f3551/episode_metrics.jsonl": "1b4e0fade55c68bf7e7a05f242eb825a8262b43e4343576e0fa1dd3dc1a9a80b",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_016000/qmix-eval__b8c68134245f3551/evaluation_manifest.json": "5248651523fbf2a41eca459fcbc97fc3af7cfdf31629e2a83604a8ac7be80395",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f3b23eca17ec__git-eb1140cefc4a/checkpoint_progress/step_016000/qmix-eval__b8c68134245f3551/aggregate_metrics.json": "67fcbfb73851ca5da08b06d3b8eba865a7241c36e74417683f9ff072cef2130e",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_020000/qmix-eval__7fa04e939c68eea4/episode_metrics.jsonl": "ed480afd28b0b15cc5f01e5d2bfdb069757746255acd449cc7c418a99256ee3e",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_020000/qmix-eval__7fa04e939c68eea4/evaluation_manifest.json": "60c7c7298fea1c3259b5e4e0ac58930e2574ea12b731a940c55cab4a14beb58c",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_020000/qmix-eval__7fa04e939c68eea4/aggregate_metrics.json": "45f84d3f8a74529d8fa81d074ca667842acc84badf332d4c478efa6a97eb3efa",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_024000/qmix-eval__fa2d6ecbc28bb20d/episode_metrics.jsonl": "6187475819013a1d240076489897dd24b820c53cc5ff07def42884366717cad2",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_024000/qmix-eval__fa2d6ecbc28bb20d/evaluation_manifest.json": "77869c21174cd557e02c6ad1539a076242c4efefcbd8659d8be3ff318079c708",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f76b44e1144b__git-eb1140cefc4a/checkpoint_progress/step_024000/qmix-eval__fa2d6ecbc28bb20d/aggregate_metrics.json": "53e80fabf3028b69037a504bbb2a709114e40f0fcee6db4370a8e79e303d38fe",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/episode_metrics.jsonl": "52177d3692144799b688ce7f646796b8c8eeb048ce6dbc872c7db083972a3e0f",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/evaluation_manifest.json": "786caf595127eaa05de827c1171ee3b154ec7c683403eed52d9dbe917803482f",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_028000/qmix-eval__3903f835494aa005/aggregate_metrics.json": "5ba4a2238d2c3272ea681c3f543fc6c117860df6971ff09a6f5186b734d72694",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/episode_metrics.jsonl": "6087636c662ce045c9d3306eb4054b55678648a4fc83b183424d82f7b06b4e5e",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/evaluation_manifest.json": "26c5fa4f390878954c270cc869423bab60bef43daf07b781ca68722fe087fe98",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-fc8a9c13ec86__git-eb1140cefc4a/checkpoint_progress/step_032000/qmix-eval__9eae271e9e9eeea4/aggregate_metrics.json": "6a3f1164540c132c7bc45a98c14b766caa280a5b56693bad4b11a7b24c4afb07",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/episode_metrics.jsonl": "c51ea3498b8bde8c9fe6c92b69a40ef4b72c109bdd5ebf53eea3727bc8a4c2f8",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/evaluation_manifest.json": "4adb3f4da57ef85125f9593d1339e8f5be891168eee4182adeadfebafb8209cb",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_036000/qmix-eval__4b557b66e2134fc1/aggregate_metrics.json": "5201e37c68cdbf494cf8524fc51b863f93dfeb5bd853bf18727657a5c1ed9657",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/episode_metrics.jsonl": "bf6199909e38882b7dcd75391cf000f7dbb6f307215946c94771a791dc83e8bf",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/evaluation_manifest.json": "65da2141a41392dc975c9961d845856302e54e1ce663aa44437777e84a6449b8",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__f07f3863cc75d1d6/aggregate_metrics.json": "b95f4f5d13f81279bd70aa6a1c6a356a8abe3d35019204c2df3aeaa04caffdca"
+  },
+  "source_boundary": "Original full D saved records only; no old checkpoint loads or reruns"
+}

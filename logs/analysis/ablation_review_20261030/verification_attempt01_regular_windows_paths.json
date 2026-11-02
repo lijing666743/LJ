@@ -1,0 +1,61 @@
+{
+  "status": "FAIL",
+  "created_at_utc": "2026-10-30T07:37:58.605765+00:00",
+  "scope": "Saved-data analysis, plots and planning only; no new experiment execution",
+  "original_source_files_rechecked": 421,
+  "original_source_sha_unchanged": false,
+  "figure_artifacts_rechecked": 21,
+  "figure_input_csv_rechecked": 9,
+  "local_markdown_links_checked": 83,
+  "data_tests": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "script_ast_parse": "PASS",
+  "final40k_rows": 8,
+  "visual_qa": {
+    "figures_reviewed": 7,
+    "status": "PASS",
+    "checks": [
+      "Chinese text, legends and axes readable",
+      "Matched references and difference directions explicit",
+      "Shared responsibility-off has only the factual40k point",
+      "Historical and cancelled curves separated from completed40k results",
+      "No smoothing, invented missing points or fabricated uncertainty",
+      "Final negative difference label and A/B point label placement reviewed after repair"
+    ]
+  },
+  "documents": {
+    "sections\\results\\20261030_ABLATION_REVIEW_AND_DECISIONS.md": "1b72b0204e8169d6249cfab1647a0580c03e9fba861531bb6f3e5c96a5e79bd1",
+    "sections\\planning\\20261030_NEXT_EXPERIMENTS_PLAN.md": "b9f0da45a24d0db958204f162171a3cd6c904017d3acc43055f450fec863a185",
+    "sections\\results\\20261030_EXPERIMENT_NAVIGATION.md": "dc6f77a0aacedac79e604562b14708b59b420c4360e929b30e013f93f2f0073c"
+  },
+  "failures": [
+    {
+      "kind": "source_changed_or_missing",
+      "path": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\40k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\\checkpoint_progress\\step_004000\\evaluations\\development-service-eval__remote_stress_v2__chk-a9199899df84__cfg-d2463e1929ea__eval-d51a31dd7925\\episode_metrics.jsonl"
+    },
+    {
+      "kind": "source_changed_or_missing",
+      "path": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\40k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\\checkpoint_progress\\step_004000\\evaluations\\development-service-eval__remote_stress_v2__chk-a9199899df84__cfg-d2463e1929ea__eval-d51a31dd7925\\evaluation_manifest.json"
+    },
+    {
+      "kind": "source_changed_or_missing",
+      "path": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\40k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\\checkpoint_progress\\step_004000\\evaluations\\development-service-eval__remote_stress_v2__chk-a9199899df84__cfg-d2463e1929ea__eval-d51a31dd7925\\aggregate_metrics.json"
+    },
+    {
+      "kind": "source_changed_or_missing",
+      "path": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\40k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\\checkpoint_progress\\step_008000\\evaluations\\development-service-eval__remote_stress_v2__chk-ef219ba7c30c__cfg-d2463e1929ea__eval-83a971d23467\\episode_metrics.jsonl"
+    },
+    {
+      "kind": "source_changed_or_missing",
+      "path": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\40k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\\checkpoint_progress\\step_008000\\evaluations\\development-service-eval__remote_stress_v2__chk-ef219ba7c30c__cfg-d2463e1929ea__eval-83a971d23467\\evaluation_manifest.json"
+    },
+    {
+      "kind": "source_changed_or_missing",
+      "path": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\40k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\\checkpoint_progress\\step_008000\\evaluations\\development-service-eval__remote_stress_v2__chk-ef219ba7c30c__cfg-d2463e1929ea__eval-83a971d23467\\aggregate_metrics.json"
+    }
+  ]
+}

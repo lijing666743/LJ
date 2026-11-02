@@ -1,0 +1,50 @@
+[
+  {
+    "path": "README.md",
+    "before_sha256": "932c7f69fb029b56c882c4c9b07f5ef72471a3f490cfcbd86dbf61beffd23359",
+    "after_sha256": "f13214681a2741282d824fa7489abc6b8d359ea7ee243c2069db75f67ee119b6",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/README.md"
+  },
+  {
+    "path": "sections/2_system_model.md",
+    "before_sha256": "b81e4279aad9c299d587bbb1372f63e690dff9ddcaa0f248dfeb46f5ec7e4a33",
+    "after_sha256": "cae1f2c472090e5450ed9175edaa67be877156cc6b7274177f765742a4696f31",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/2_system_model.md"
+  },
+  {
+    "path": "sections/experiments/credit_evidence.md",
+    "before_sha256": "d6daf60cefca1ead38b6a771de9cf8cc4760cd48ced70332101ad4ee2c8a23b0",
+    "after_sha256": "44e1420d42ce36ee4ce7b16b5c9e4b6a30aaabc65236e8a9a60ef510169e848e",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/experiments/credit_evidence.md"
+  },
+  {
+    "path": "sections/results/20261030_ABLATION_REVIEW_AND_DECISIONS.md",
+    "before_sha256": "1b72b0204e8169d6249cfab1647a0580c03e9fba861531bb6f3e5c96a5e79bd1",
+    "after_sha256": "84d339cb2acbaf5590d6697de4c38fa1861d3cccebcdee8ee519c6be694b613e",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/results/20261030_ABLATION_REVIEW_AND_DECISIONS.md"
+  },
+  {
+    "path": "sections/results/20261030_CONVERGENCE_AND_SUBMISSION_ASSESSMENT.md",
+    "before_sha256": "54999d3ac69c73d4e10098b61a6bb38db5e7b24348175a4bf719c3d9527850c1",
+    "after_sha256": "e3408b23bca5ed53334ba71318891c3477db540d0e3e5052de48e2c3d2aff6fa",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/results/20261030_CONVERGENCE_AND_SUBMISSION_ASSESSMENT.md"
+  },
+  {
+    "path": "sections/results/20261030_EXPERIMENT_NAVIGATION.md",
+    "before_sha256": "dc6f77a0aacedac79e604562b14708b59b420c4360e929b30e013f93f2f0073c",
+    "after_sha256": "ad1788edb495bcab8c85724fe5ac52ed5a48c57c9a68bfae4b749f1a45f5bf01",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/results/20261030_EXPERIMENT_NAVIGATION.md"
+  },
+  {
+    "path": "sections/results/20261102_ALL_ABLATIONS_REVIEW_AND_DECISIONS.md",
+    "before_sha256": "66247b44fac6e14c3e4496f0777e24d362b97237c8a145a92d83886145b41609",
+    "after_sha256": "0b471ada60bf7ac7b97f26ef1128ee92626115fba4b6833f158239be0c5883e9",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/results/20261102_ALL_ABLATIONS_REVIEW_AND_DECISIONS.md"
+  },
+  {
+    "path": "sections/experiments/ablations.md",
+    "before_sha256": "1f45a2f137ed37be0848c13e8422f5b4711598273043ef1696977e3cc8cb7914",
+    "after_sha256": "06fc2e09606aba90094d74b41ddafba08ce99224455070f76585a2f0e10794f5",
+    "backup": "metadata/cleanup/20261102_ablation_figures_refresh/documents_before/sections/experiments/ablations.md"
+  }
+]

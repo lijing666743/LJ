@@ -1,0 +1,52 @@
+[
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/sections_readme_HEAD_candidate.bin",
+    "sha256": "12f046abfecd46d6088c24502c4fb167110af069d3f7ca2cc279beb75554281c",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/sections_readme_session_candidate.txt",
+    "sha256": "3acb8add703a8770a7c5904db521c22e9e1f181731f2649c12d335a745a614c8",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/sections_readme_git_7148aa2e99.bin",
+    "sha256": "7148aa2e99aa880500b9b2fee388cd75262aabfba9bb1d80fe2b550319325a84",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/sections_readme_recovered_e39efdf883.bin",
+    "sha256": "e39efdf88397309b51b3f05ff1abf847ad61567a8c21d16240ced7cc311662db",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/sections_readme_recovered_29341b58a4.bin",
+    "sha256": "29341b58a4e5b9f675d8c405548e9c16a1ff32c4be17824637ef1f0997bbacd6",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/recovery_session_line_14117.json",
+    "sha256": "fe196d1b17a6724f82ee3b65121ced20945b9e27c287d485c361d014ad51855e",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/recovery_session_line_15857.json",
+    "sha256": "d3bb716f4e11c739a7e3bf0d7b96454c312d231a049f9bbc9b73f9f480817524",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/recovery_session_line_15863.json",
+    "sha256": "f6462c94fc44b084835a755df5706ff0ecfeb0e573d76cc636ff56075152e0c5",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/recovery_session_line_15865.json",
+    "sha256": "f8e049769491e4c9e1d7ab502b2dd355a092d2f2b7da6fb1ed9fea6f49efd029",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  },
+  {
+    "path": "metadata/cleanup/20261102_repository_cleanup/recovery_session_line_16133.json",
+    "sha256": "5a3060927d611eaf9ed7f25ce48e753790e8b13bac1bc6f836685a31ec9c895e",
+    "reason": "task-created temporary recovery extract; exact original retained once in navigation_before"
+  }
+]

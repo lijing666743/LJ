@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "frozen_points_repooled": 76,
+  "frozen_method_scene_records": 1520,
+  "independent_records_repooled": 120,
+  "pooled_metric_comparisons": 492,
+  "training_episodes_crosschecked_against_csv": 960,
+  "training_models": 12,
+  "no_model_or_environment_execution": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "snapshot": "metadata/reference/frozen_runtime/d_shared40k_20261024",
+  "manifest_sha256": "09c8cb589ef74730e7bb5e53f1e28636df2f36986d4a3e7fe7466a6b986491a8",
+  "files": 180,
+  "all_existing_30_configs_unchanged": true,
+  "all_43_D_shared_fingerprints_match": true,
+  "D_training_evaluation_comparison": "PASS"
+}

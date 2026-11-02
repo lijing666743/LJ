@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="26" time="39.428" timestamp="2026-10-24T08:43:03.937001+08:00" hostname="DESKTOP-4RBUISE"><testcase classname="tests.test_d_lr_optimizer" name="test_explicit_default_preserves_canonical_hash_and_matched_mode_changes_it" time="0.245" /><testcase classname="tests.test_d_lr_optimizer" name="test_unknown_optimizer_modes_are_rejected[]" time="0.219" /><testcase classname="tests.test_d_lr_optimizer" name="test_unknown_optimizer_modes_are_rejected[shared_single_v1]" time="0.203" /><testcase classname="tests.test_d_lr_optimizer" name="test_unknown_optimizer_modes_are_rejected[False]" time="0.226" /><testcase classname="tests.test_d_lr_optimizer" name="test_unknown_optimizer_modes_are_rejected[1]" time="0.248" /><testcase classname="tests.test_d_lr_optimizer" name="test_unknown_optimizer_modes_are_rejected[None]" time="0.229" /><testcase classname="tests.test_d_lr_optimizer" name="test_ablation_does_not_silently_apply_to_C_plain_qmix_or_shared[ca_gat_mappo-dual_private_v1]" time="0.209" /><testcase classname="tests.test_d_lr_optimizer" name="test_ablation_does_not_silently_apply_to_C_plain_qmix_or_shared[factorized_action_gat_qmix-dual_private_v1]" time="0.202" /><testcase classname="tests.test_d_lr_optimizer" name="test_ablation_does_not_silently_apply_to_C_plain_qmix_or_shared[c_feature_credit_qmix-shared_single_v1]" time="0.203" /><testcase classname="tests.test_d_lr_optimizer" name="test_fixed_baselines_inherit_only_the_source_marker[local_only]" time="0.215" /><testcase classname="tests.test_d_lr_optimizer" name="test_fixed_baselines_inherit_only_the_source_marker[heuristic]" time="0.221" /><testcase classname="tests.test_d_lr_optimizer" name="test_fixed_baselines_inherit_only_the_source_marker[random]" time="0.220" /><testcase classname="tests.test_d_lr_optimizer" name="test_only_four_private_encoder_members_move_and_all_weights_stay_identical" time="2.597" /><testcase classname="tests.test_d_lr_optimizer" name="test_default_Adam_membership_and_real_updates_equal_independent_legacy_formula[dual_private_v1]" time="1.510" /><testcase classname="tests.test_d_lr_optimizer" name="test_default_Adam_membership_and_real_updates_equal_independent_legacy_formula[shared_single_v1]" time="0.440" /><testcase classname="tests.test_d_lr_optimizer" name="test_matching_learning_rate_really_changes_only_expected_first_Adam_moves" time="0.475" /><testcase classname="tests.test_d_lr_optimizer" name="test_mode_optimizer_membership_and_saved_lr_tampering_is_rejected[mode]" time="0.293" /><testcase classname="tests.test_d_lr_optimizer" name="test_mode_optimizer_membership_and_saved_lr_tampering_is_rejected[lr]" time="0.266" /><testcase classname="tests.test_d_lr_optimizer" name="test_mode_optimizer_membership_and_saved_lr_tampering_is_rejected[members]" time="0.284" /><testcase classname="tests.test_d_lr_optimizer" name="test_mode_optimizer_membership_and_saved_lr_tampering_is_rejected[contract]" time="0.299" /><testcase classname="tests.test_d_lr_optimizer" name="test_mode_optimizer_membership_and_saved_lr_tampering_is_rejected[audit]" time="0.268" /><testcase classname="tests.test_d_lr_optimizer" name="test_cross_mode_budget_extension_is_rejected" time="0.182" /><testcase classname="tests.test_d_lr_optimizer" name="test_real_training_all_credit_losses_active_and_resume_matches_uninterrupted" time="26.188" /><testcase classname="tests.test_d_lr_optimizer" name="test_real_continuation_restore_is_exact_and_rejects_saved_lr_corruption" time="0.317"><failure message="ValueError: QMIX source checkpoint kind/interval is inconsistent">real_resume = (&lt;src.models.qmix_trainer.QMIXTrainer object at 0x0000024DD2859350&gt;, &lt;src.models.qmix_trainer.QMIXTrainer object at 0x...dowsPath('D:/My_project_li/logs/engineering/d_route_encoder_lr_20261024/pytest_core/d_lr_real_resume0/step_000064.pt'))
+tmp_path = WindowsPath('D:/My_project_li/logs/engineering/d_route_encoder_lr_20261024/pytest_core/test_real_continuation_restore0')
+
+    def test_real_continuation_restore_is_exact_and_rejects_saved_lr_corruption(real_resume, tmp_path):
+        partial, _, _, path = real_resume
+&gt;       restored = QMIXContinuationTrainer.from_checkpoint(partial.config, path)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_d_lr_optimizer.py:214: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\models\qmix_continuation.py:168: in from_checkpoint
+    data = load_continuation_checkpoint(path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('D:/My_project_li/logs/engineering/d_route_encoder_lr_20261024/pytest_core/d_lr_real_resume0/step_000064.pt')
+
+    def load_continuation_checkpoint(path):
+        data = torch.load(path, map_location="cpu", weights_only=True, mmap=True)
+        if data.get("schema") != CHECKPOINT_SCHEMA or data.get("method_id") not in QMIX_METHOD_IDS:
+            raise ValueError("continuation requires a current QMIX checkpoint schema")
+        if data.get("implementation_source_sha256") != implementation_fingerprints():
+            raise ValueError("QMIX core implementation differs from the source checkpoint")
+        validate_checkpoint_contract(data)
+        provenance = data.get("budget_extension")
+        if provenance is not None:
+            if (provenance.get("schema") != "qmix_budget_extension.v1"
+                    or provenance.get("continuation_source_sha256") != continuation_fingerprint()
+                    or not provenance.get("ancestors")):
+                raise ValueError("QMIX continuation implementation/provenance differs")
+        config = source_config(data)
+        if provenance is not None:
+            previous = None
+            for ancestor in provenance["ancestors"]:
+                ancestor_path = Path(ancestor["path"])
+                if not ancestor_path.is_file() or file_sha256(ancestor_path) != ancestor["sha256"]:
+                    raise ValueError("QMIX ancestor checkpoint is missing or its identity changed")
+                ancestor_config = source_config(ancestor)
+                if ancestor["steps"] != ancestor_config.training.qmix.max_training_environment_steps:
+                    raise ValueError("QMIX ancestor is not its declared budget end")
+                if previous is not None:
+                    validate_budget_extension(previous, ancestor_config)
+                previous = ancestor_config
+            validate_budget_extension(previous, config)
+        q, horizon = config.training.qmix, config.environment.episode_horizon
+        if (type(data["steps"]) is not int or not 0 &lt; data["steps"] &lt;= q.max_training_environment_steps
+                or data["steps"] != data["next_episode"] * horizon):
+            raise ValueError("QMIX source is not a complete episode boundary")
+        expected_kind = "final" if data["steps"] == q.max_training_environment_steps else "periodic"
+        if data["kind"] != expected_kind or data["steps"] % q.checkpoint_interval_steps:
+&gt;           raise ValueError("QMIX source checkpoint kind/interval is inconsistent")
+E           ValueError: QMIX source checkpoint kind/interval is inconsistent
+
+src\models\qmix_continuation.py:111: ValueError</failure></testcase><testcase classname="tests.test_d_lr_optimizer" name="test_real_restore_cross_mode_rejected_before_Adam_load" time="0.461" /><testcase classname="tests.test_d_lr_optimizer" name="test_all_preexisting_34_JSON_files_remain_byte_identical" time="0.016" /></testsuite></testsuites>

@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "scope": "Read-only saved-data figures; no model/training/environment calls",
+  "figure_count": 7,
+  "outputs": [
+    {
+      "name": "01_fixed40k_overview",
+      "caption": "相同40k、单训练seed终点对比；非统计显著性或总体最优证明。",
+      "paths": [
+        "plots/ablations/review_20261030/01_fixed40k_overview.png",
+        "plots/ablations/review_20261030/01_fixed40k_overview.svg",
+        "plots/ablations/review_20261030/01_fixed40k_overview.pdf"
+      ]
+    },
+    {
+      "name": "02_matched_component_effects",
+      "caption": "匹配参照的完成任务数和单位完成能耗差，避免把共享off与原D混比。",
+      "paths": [
+        "plots/ablations/review_20261030/02_matched_component_effects.png",
+        "plots/ablations/review_20261030/02_matched_component_effects.svg",
+        "plots/ablations/review_20261030/02_matched_component_effects.pdf"
+      ]
+    },
+    {
+      "name": "03_structure_credit_interactions",
+      "caption": "事件Q交互差−5、责任TD交互差−12；四格描述，不是纯参数隔离因果结论。",
+      "paths": [
+        "plots/ablations/review_20261030/03_structure_credit_interactions.png",
+        "plots/ablations/review_20261030/03_structure_credit_interactions.svg",
+        "plots/ablations/review_20261030/03_structure_credit_interactions.pdf"
+      ]
+    },
+    {
+      "name": "04_per_scene_differences",
+      "caption": "固定五开发场景的异质性分解；不能把合计正收益写成所有场景稳定有益。",
+      "paths": [
+        "plots/ablations/review_20261030/04_per_scene_differences.png",
+        "plots/ablations/review_20261030/04_per_scene_differences.svg",
+        "plots/ablations/review_20261030/04_per_scene_differences.pdf"
+      ]
+    },
+    {
+      "name": "05_verified_checkpoint_curves",
+      "caption": "单seed已有冻结曲线及新Shared责任off终点；缺失点没有插值或补造。",
+      "paths": [
+        "plots/ablations/review_20261030/05_verified_checkpoint_curves.png",
+        "plots/ablations/review_20261030/05_verified_checkpoint_curves.svg",
+        "plots/ablations/review_20261030/05_verified_checkpoint_curves.pdf"
+      ]
+    },
+    {
+      "name": "06_partial_and_historical",
+      "caption": "部分结果和历史汇总各自保留来源层级，不能宣称完整训练消融。",
+      "paths": [
+        "plots/ablations/review_20261030/06_partial_and_historical.png",
+        "plots/ablations/review_20261030/06_partial_and_historical.svg",
+        "plots/ablations/review_20261030/06_partial_and_historical.pdf"
+      ]
+    },
+    {
+      "name": "07_seed_and_frozen_diagnostics",
+      "caption": "原D训练变异背景及已完成CPU Idle冻结干预，均与训练消融严格区分。",
+      "paths": [
+        "plots/ablations/review_20261030/07_seed_and_frozen_diagnostics.png",
+        "plots/ablations/review_20261030/07_seed_and_frozen_diagnostics.svg",
+        "plots/ablations/review_20261030/07_seed_and_frozen_diagnostics.pdf"
+      ]
+    }
+  ],
+  "input_csv_sha256": {
+    "final40k.csv": "05557005cba446a7026c12f8acd466e55836ab2854978c50e9989094616b1b71",
+    "full_verified_checkpoints.csv": "bc7d92a31c8647bb23a9536a27cc70919d3d6b3aee1821ed288682f3376f3888",
+    "per_scene40k.csv": "2f7d52ce4f7da48512cedf247294b7a4abf1a18b5b40b794b26ec7f76e71f912",
+    "component_effects.csv": "07f844d3a38a49151d19a7ae9ef484529e726f090843648fdbc824236758ea04",
+    "interactions.csv": "afa1c878b9ef8af1e2da396174fee4d6a564d9ad1e84a9f04113becdf382fd22",
+    "cancelled_C_partial.csv": "cb3b8b5ea60c961b232727a7597ae5bf1cb84aed49a7d7918e73eae653fea124",
+    "historical_AB_summary_only.csv": "f67b0e697a025d47016c3e32d1292c0ed06d4c83e415b3131c4ce82ec097daea",
+    "baseline_seed_sensitivity.csv": "e0279ddf597a352a0cf22eef73597914f8dfd0bc36cacce57345977ba22320d7",
+    "frozen_cpu_idle_diagnostic.csv": "8d19ce31053e93ec3a3445225733320630644d74dbef932a6e190ea6b0c6ecb8"
+  },
+  "output_sha256": {
+    "plots/ablations/review_20261030/01_fixed40k_overview.png": "ce0a43b258d3fe4ded8b64ba1bd563925f3b7646a3f432f53c3279fb37aff105",
+    "plots/ablations/review_20261030/01_fixed40k_overview.svg": "f841deba258645d0b1db4687d320e42739c7c78916fead0861295723be79d807",
+    "plots/ablations/review_20261030/01_fixed40k_overview.pdf": "35c0c0a76b784b2f317332da4275b832355f6a0a5f81eb42f910af1484a80468",
+    "plots/ablations/review_20261030/02_matched_component_effects.png": "3729f9c5a01c0dabda1500fd23d10745e481ca64519ec5cabe5384ae92f314cd",
+    "plots/ablations/review_20261030/02_matched_component_effects.svg": "3cb2ddf7cba39235440ddbbb46c389389ef29a1096839e4927d36dc26664c2d3",
+    "plots/ablations/review_20261030/02_matched_component_effects.pdf": "d4a71feab9fd4a03cfad7bcc5cba4789cff67adddeb685cc813e9dc967b3afe5",
+    "plots/ablations/review_20261030/03_structure_credit_interactions.png": "0830570ace23b33f514cd69185e186c9d0b06fe2994c03aa28fe8bd745adfaac",
+    "plots/ablations/review_20261030/03_structure_credit_interactions.svg": "de4f7c0cb707c6a34179f17e2ee550027d34838fcdecc5018689cb9bc475d23e",
+    "plots/ablations/review_20261030/03_structure_credit_interactions.pdf": "cff265032acd1a51f073396832cd2d266efadabcabc6d7246a40fef792fe4caf",
+    "plots/ablations/review_20261030/04_per_scene_differences.png": "5b7b222b9f81849535f4abfad4f60c15b27a41249d34012b8a4625996dc1b65b",
+    "plots/ablations/review_20261030/04_per_scene_differences.svg": "1e6f2fa38d912b8bee960521a8e064f7c2a8555ba422eb202b850acf86026ed4",
+    "plots/ablations/review_20261030/04_per_scene_differences.pdf": "83a64eafce8d8865a2cf2826abc6fcc2e9c8782f6b8a0f41adb84f5b38b1bffb",
+    "plots/ablations/review_20261030/05_verified_checkpoint_curves.png": "6b5dd703648bc4127609da8af583500d041fcd49e264ad852c2f8faba7fe2f26",
+    "plots/ablations/review_20261030/05_verified_checkpoint_curves.svg": "02324de6f0fefb78f22d8eb64be49c929b1161f16a4db2bb419a822eb200fa62",
+    "plots/ablations/review_20261030/05_verified_checkpoint_curves.pdf": "eff36dbb63fec90955c3fd81c9e118dbda41b8a2f74098339e6f1265886fe58a",
+    "plots/ablations/review_20261030/06_partial_and_historical.png": "28e15f7a58ef5fea9d6112749bdadd50e0e5fd33e4b486e17fcd9e6bca86e828",
+    "plots/ablations/review_20261030/06_partial_and_historical.svg": "90d6239e7d3b7718d8ab43f05461202ada4984af774502022f9dada7771ff0cd",
+    "plots/ablations/review_20261030/06_partial_and_historical.pdf": "2847b3d23f3e00026c95b92edacc552ef86a8eda095f53e45f7598a5d136506f",
+    "plots/ablations/review_20261030/07_seed_and_frozen_diagnostics.png": "ba1cc3416d9bb4d6232cd96c19507c7aa6a7224a33acab743fc8d72c91c84449",
+    "plots/ablations/review_20261030/07_seed_and_frozen_diagnostics.svg": "52403ae00950f5034cfff712728abf134ded86532d2e844c8a8f850cdf910429",
+    "plots/ablations/review_20261030/07_seed_and_frozen_diagnostics.pdf": "d743027fc4990e55ff10198cbcd9d812d40f32472e9a0163d4e27f065fa32a2e"
+  },
+  "source_script_sha256": "2f8fe475af41e6e2a0aa22d20a7539fc4151f6553449d22b206febbdbfc0f039",
+  "data_reconciliation_sha256": "357f2b09522acbfd94aebed75426f3646e19eee58448072ff1d77948ab44361b",
+  "training_seed": 42,
+  "evaluation_scenes": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "smoothing": "none",
+  "error_bars": "none; one training seed per ablation",
+  "missing_data": "Shared responsibility-off only at40k; zero-completion metrics stay undefined",
+  "font": "Microsoft YaHei; repository-compatible established palette",
+  "unavailable_style_references": "didgm shared style bank not present; current repository style retained",
+  "lifecycle": "Research/conversation review; not automatically a manuscript include target",
+  "qa_contact_sheet": "plots/ablations/review_20261030/qa/figure_contact_sheet.png",
+  "regeneration": "D:/Miniconda/python.exe -B -X utf8 src/analysis/ablation_review_20261030_figures.py"
+}

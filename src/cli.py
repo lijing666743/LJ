@@ -114,6 +114,8 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--seed", type=int, help=f"master seed (default: {DEFAULT_SEED})")
     parser.add_argument("--warm-start-from", help="E16 pretrained initialization; fresh optimizers, not resume")
     parser.add_argument("--pause-at-periodic", action="store_true", help="E16 stop at first periodic boundary; optional continuation needs explicit resume")
+    parser.add_argument("--pause-at-step", type=int, metavar="ENVIRONMENT_STEPS",
+                        help="C shared-backbone ablation: pause at an exact periodic boundary, retaining the pending PPO rollout")
     parser.add_argument(
         "--set",
         dest="overrides",
@@ -194,6 +196,15 @@ def build_execution_context_from_args(args: argparse.Namespace) -> ExecutionCont
         raise ConfigError('warm-start cannot be combined with resume/evaluation')
     if getattr(args, 'pause_at_periodic', False) and not getattr(args, 'warm_start_from', None):
         raise ConfigError('checkpoint pause requires explicit warm-start')
+    pause_at_step = getattr(args, "pause_at_step", None)
+    if pause_at_step is not None and any((
+            getattr(args, "pause_at_periodic", False),
+            getattr(args, "warm_start_from", None),
+            getattr(args, "evaluate_from", None),
+            getattr(args, "check_resume", False),
+            getattr(args, "extend_training_budget", False),
+            getattr(args, "verify_replay_against", None))):
+        raise ConfigError("--pause-at-step requires a fresh or same-config C shared run")
     oracle_probe = bool(getattr(args, "oracle_probe", False))
     requested_mode = getattr(args, "oracle_probe_mode", None)
     requested_states = getattr(args, "oracle_probe_states", None)
@@ -222,13 +233,15 @@ def build_execution_context_from_args(args: argparse.Namespace) -> ExecutionCont
             extend_training_budget=bool(getattr(args, "extend_training_budget", False)),
             verify_replay_against=getattr(args, "verify_replay_against", None),
             check_resume=bool(getattr(args, "check_resume", False)),
+            pause_at_step=pause_at_step,
         )
     return ExecutionContext(resume_from=getattr(args, "resume_from", None),
                             warm_start_from=getattr(args, "warm_start_from", None),
                             pause_at_periodic=bool(getattr(args, "pause_at_periodic", False)),
                             extend_training_budget=bool(getattr(args, "extend_training_budget", False)),
                             verify_replay_against=getattr(args, "verify_replay_against", None),
-                            check_resume=bool(getattr(args, "check_resume", False)))
+                            check_resume=bool(getattr(args, "check_resume", False)),
+                            pause_at_step=pause_at_step)
 
 
 def main(

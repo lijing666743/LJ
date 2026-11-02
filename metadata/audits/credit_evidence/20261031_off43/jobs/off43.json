@@ -1,0 +1,39 @@
+{
+  "schema": "credit_frozen_job.v1",
+  "label": "off43",
+  "checkpoint": "D:\\My_project_li\\logs\\credit_evidence\\20261031_off43\\off\\seed43\\40k\\c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a\\checkpoints\\final.pt",
+  "checkpoint_sha256": "f117226894c9c3c3d9d533d6ec56d29c91e7812d68b1723484a99d0da115bfe1",
+  "runtime": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_off43_20261101",
+  "runtime_manifest_sha256": "e02c6a5fd8bfcc1e502cc35a136bcf22c76724c99bdac9245f5e259659c67732",
+  "scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "horizon": 500,
+  "expected_steps": 40000,
+  "output": "D:\\My_project_li\\logs\\credit_evidence\\20261031_off43\\final_validation\\off43",
+  "method_suite": [
+    "c_feature_credit_qmix"
+  ],
+  "worker_sha256": "8f01164dd5ac450a46589bd470d8eec2e330df8c5e4485457806adf39102279d",
+  "purpose": "independent_validation_not_final_test",
+  "job_path": "D:\\My_project_li\\metadata\\audits\\credit_evidence\\20261031_off43\\jobs\\off43.json"
+}

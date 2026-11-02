@@ -1,5 +1,8 @@
 # 实验日志与模型索引
 
+<!-- navigation-refresh-20261102 -->
+当前完整入口见[实验总目录](../sections/experiments/README.md)，包含全部消融和最新两seed责任信用证据。以下C/D索引保留作原运行路径说明。
+
 当前结论见[实验状态](../docs/results/CURRENT_EXPERIMENT_STATUS.md)，报告见[结果索引](../docs/results/README.md)。本轮保留C/D真实模型、日志、评估和来源路径。
 
 A/B独立日志与模型已按用户范围调整删除，不再作为活动实验。C/D全部来源模型保留，退役身份、文件哈希及最小真实历史指标见[回执](../metadata/cleanup/20261020_retire_ab/receipt.json)；不能将退役解释为算法失败。

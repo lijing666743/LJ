@@ -1,0 +1,3306 @@
+{
+  "schema": "d_shared_fixed_replay_gradients.v1",
+  "status": "PASS",
+  "model_variant": "D",
+  "checkpoint": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+  "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+  "snapshot_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+  "config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+  "strict_loader": "frozen load_continuation_checkpoint including ancestor hashes and source/contract checks",
+  "all_imported_src_modules_under_own_frozen_root": true,
+  "diagnostic_script_sha256": "b8317436a6cb6b7197fe20832b0d73149185d4482f9b5224cac3bcdd411d4c1a",
+  "probe_count": 16,
+  "probes": [
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 0,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 0.38934966921806335,
+        "responsibility": 0.22383132576942444,
+        "route_event": 0.08581168949604034,
+        "task_value": 0.07071264088153839,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 17,
+        "task_value_samples": 367,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 17,
+        "mean": -0.4778804851110805,
+        "min": -0.8775210229989678,
+        "max": 0.7471720943315961
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 6.009470630177467,
+            "responsibility": 4.421680385424529,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 6.009470630177467,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.421680385424529,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 8.762722182746485,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 2.6671524378877196,
+            "responsibility": 1.1333583712563597,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 2.6671524378877196,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 1.1333583712563597,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 3.376826367826698,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.8622582073279871,
+            "responsibility": 0.4252340736124539,
+            "route_event": 0.7149015019939109,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.7149015019939109,
+            "second_norm": 0.8622582073279871,
+            "dot": 0.07182297399161408,
+            "cosine": 0.11651446295512796
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.7149015019939109,
+            "second_norm": 0.4252340736124539,
+            "dot": 0.07029748877277422,
+            "cosine": 0.23124137584489396
+          },
+          "route_vs_base": {
+            "first_norm": 0.7149015019939109,
+            "second_norm": 1.2586932415802623,
+            "dot": 0.1421204634355214,
+            "cosine": 0.15793940776462412
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 0.8186145225826298,
+            "responsibility": 0.30526053971206973,
+            "route_event": 0.9607158909355651,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.9607158909355651,
+            "second_norm": 0.8186145225826298,
+            "dot": -0.13809520501654018,
+            "cosine": -0.1755917793988258
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.9607158909355651,
+            "second_norm": 0.30526053971206973,
+            "dot": 0.0038497942668480247,
+            "cosine": 0.013127193270649635
+          },
+          "route_vs_base": {
+            "first_norm": 0.9607158909355651,
+            "second_norm": 1.0528766411971595,
+            "dot": -0.13424541047378574,
+            "cosine": -0.1327171301979206
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 19.70122091483685,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 19.70122091483685,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 19.70122091483685,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.21136231950517032,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 21.92062278147032,
+      "clip_scale_if_single_chunk_update": 0.4561913976395635,
+      "norm_without_route_event": 21.887528271611018,
+      "norm_without_route_package": 21.886507711612843,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 0,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 0.2735839784145355,
+        "responsibility": 0.5052352547645569,
+        "route_event": 0.07947968691587448,
+        "task_value": 0.05997192859649658,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 11,
+        "task_value_samples": 391,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 11,
+        "mean": -0.41223984038602146,
+        "min": -0.9227446944279201,
+        "max": 0.8097278682212584
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 10.473787158585314,
+            "responsibility": 8.140068384519237,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 10.473787158585314,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 8.140068384519237,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 8.98474108944686,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 2.956291813854657,
+            "responsibility": 2.4112002890887365,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 2.956291813854657,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 2.4112002890887365,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 3.249253633990536,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.38710399035525667,
+            "responsibility": 0.2014757856401816,
+            "route_event": 1.8916278212065183,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.8916278212065183,
+            "second_norm": 0.38710399035525667,
+            "dot": -0.49153801462431174,
+            "cosine": -0.671264639147383
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.8916278212065183,
+            "second_norm": 0.2014757856401816,
+            "dot": -0.009418066715557068,
+            "cosine": -0.024711733504956385
+          },
+          "route_vs_base": {
+            "first_norm": 1.8916278212065183,
+            "second_norm": 0.5334263531979869,
+            "dot": -0.5009560817824039,
+            "cosine": -0.4964659787935628
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 0.5110243660772804,
+            "responsibility": 0.2992875151029255,
+            "route_event": 1.7771125574149782,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.7771125574149782,
+            "second_norm": 0.5110243660772804,
+            "dot": -0.3561123785339152,
+            "cosine": -0.39213041251212283
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.7771125574149782,
+            "second_norm": 0.2992875151029255,
+            "dot": 0.049539748729794324,
+            "cosine": 0.09314300890385875
+          },
+          "route_vs_base": {
+            "first_norm": 1.7771125574149782,
+            "second_norm": 0.736213617456002,
+            "dot": -0.3065726293709451,
+            "cosine": -0.23432282622256928
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 21.675613667075996,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 21.675613667075996,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 21.675613667075996,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.6171411113588217,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 23.821087175195537,
+      "clip_scale_if_single_chunk_update": 0.4197961036227059,
+      "norm_without_route_event": 23.713347861168046,
+      "norm_without_route_package": 23.705315936167295,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 26,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 3.2439842224121094,
+        "responsibility": 0.9817346930503845,
+        "route_event": 0.022466503083705902,
+        "task_value": 0.11317405849695206,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 12,
+        "task_value_samples": 444,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 12,
+        "mean": -0.3156345666717265,
+        "min": -0.9135172474836408,
+        "max": 0.9135172474836408
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 222.61228364517441,
+            "responsibility": 31.62920251377443,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 222.61228364517441,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 31.62920251377443,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 253.66587358670003,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 26.875615941259266,
+            "responsibility": 5.314438098063997,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 26.875615941259266,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 5.314438098063997,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 31.460360645040062,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 1.5030664667287266,
+            "responsibility": 0.21488384953749107,
+            "route_event": 1.0584435207033924,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.0584435207033924,
+            "second_norm": 1.5030664667287266,
+            "dot": 1.2824598135089376,
+            "cosine": 0.8061166485236716
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.0584435207033924,
+            "second_norm": 0.21488384953749107,
+            "dot": 0.14631633016545653,
+            "cosine": 0.643311530423111
+          },
+          "route_vs_base": {
+            "first_norm": 1.0584435207033924,
+            "second_norm": 1.6709291033212825,
+            "dot": 1.428776141908675,
+            "cosine": 0.8078644129337879
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 1.4465670543684312,
+            "responsibility": 0.24611947487596067,
+            "route_event": 0.8789100109804026,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.8789100109804026,
+            "second_norm": 1.4465670543684312,
+            "dot": 0.5546097585151331,
+            "cosine": 0.4362189477745316
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.8789100109804026,
+            "second_norm": 0.24611947487596067,
+            "dot": 0.04164928286923225,
+            "cosine": 0.19253830179225898
+          },
+          "route_vs_base": {
+            "first_norm": 0.8789100109804026,
+            "second_norm": 1.6107243650261163,
+            "dot": 0.596259040971406,
+            "cosine": 0.42118154932837754
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 180.5432672195318,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 180.5432672195318,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 180.5432672195318,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 2.0956610472010704,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 312.9660079638707,
+      "clip_scale_if_single_chunk_update": 0.03195235173655685,
+      "norm_without_route_event": 312.95651340877055,
+      "norm_without_route_package": 312.9494967079412,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 26,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 2.583930730819702,
+        "responsibility": 0.34176862239837646,
+        "route_event": 0.20508696138858795,
+        "task_value": 0.15760588645935059,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 15,
+        "task_value_samples": 251,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 15,
+        "mean": -0.35331414954946344,
+        "min": -0.8097278682212584,
+        "max": 0.9043820750088044
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 453.26141707974074,
+            "responsibility": 34.67448427830963,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 453.26141707974074,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 34.67448427830963,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 487.68672799648783,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 32.167800931037064,
+            "responsibility": 2.4293698884834134,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 32.167800931037064,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 2.4293698884834134,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 34.42304328829215,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 5.741366601078968,
+            "responsibility": 0.4403256188750567,
+            "route_event": 2.035875208781076,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 2.035875208781076,
+            "second_norm": 5.741366601078968,
+            "dot": 8.474774677818715,
+            "cosine": 0.7250396006425205
+          },
+          "route_vs_responsibility": {
+            "first_norm": 2.035875208781076,
+            "second_norm": 0.4403256188750567,
+            "dot": 0.6512063843563605,
+            "cosine": 0.7264296157474309
+          },
+          "route_vs_base": {
+            "first_norm": 2.035875208781076,
+            "second_norm": 6.155541429434037,
+            "dot": 9.125981054951293,
+            "cosine": 0.7282192420522232
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 5.094093003010365,
+            "responsibility": 0.34716012332914864,
+            "route_event": 2.7001076686072687,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 2.7001076686072687,
+            "second_norm": 5.094093003010365,
+            "dot": 2.392417381603553,
+            "cosine": 0.17393580724296154
+          },
+          "route_vs_responsibility": {
+            "first_norm": 2.7001076686072687,
+            "second_norm": 0.34716012332914864,
+            "dot": 0.4232665828686776,
+            "cosine": 0.4515471086757328
+          },
+          "route_vs_base": {
+            "first_norm": 2.7001076686072687,
+            "second_norm": 5.367654035174009,
+            "dot": 2.815683970940639,
+            "cosine": 0.1942756228602433
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 155.76275217753414,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 155.76275217753414,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 155.76275217753414,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 2.6039627855443697,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 513.2193753756031,
+      "clip_scale_if_single_chunk_update": 0.019484845000632696,
+      "norm_without_route_event": 513.1849652526521,
+      "norm_without_route_package": 513.1783587985598,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 53,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 0.5517798662185669,
+        "responsibility": 0.627919614315033,
+        "route_event": 0.07344610244035721,
+        "task_value": 0.13733252882957458,
+        "tx_pair": 0.035052161663770676
+      },
+      "sample_counts": {
+        "route_credit_samples": 36,
+        "task_value_samples": 224,
+        "tx_pair_samples": 1
+      },
+      "route_event_labels": {
+        "count": 36,
+        "mean": -0.14562568117750738,
+        "min": -0.96059601,
+        "max": 0.9043820750088044
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 12.003522524424083,
+            "responsibility": 5.170473168187319,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 12.003522524424083,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 5.170473168187319,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 16.222408723759038,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 4.9828054413265095,
+            "responsibility": 4.104492128534686,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 1.0156207998181237
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 4.9828054413265095,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.104492128534686,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 5.513613981793214,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 1.1432882331405427,
+            "responsibility": 1.8156870823160938,
+            "route_event": 1.4711388651701633,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.4711388651701633,
+            "second_norm": 1.1432882331405427,
+            "dot": 1.3699692821167688,
+            "cosine": 0.8145193887274417
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.4711388651701633,
+            "second_norm": 1.8156870823160938,
+            "dot": -2.0935087097395657,
+            "cosine": -0.783754593569907
+          },
+          "route_vs_base": {
+            "first_norm": 1.4711388651701633,
+            "second_norm": 1.1633708968477705,
+            "dot": -0.7235394280716919,
+            "cosine": -0.4227565431554361
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 1.7689565295248306,
+            "responsibility": 2.5891358017473136,
+            "route_event": 2.179407309684793,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 2.179407309684793,
+            "second_norm": 1.7689565295248306,
+            "dot": 3.627307965728273,
+            "cosine": 0.9408683636497195
+          },
+          "route_vs_responsibility": {
+            "first_norm": 2.179407309684793,
+            "second_norm": 2.5891358017473136,
+            "dot": -5.1354463623967135,
+            "cosine": -0.9100913033033914
+          },
+          "route_vs_base": {
+            "first_norm": 2.179407309684793,
+            "second_norm": 1.2578201908320121,
+            "dot": -1.5081383942744873,
+            "cosine": -0.5501539448050938
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 23.16305960438127,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 23.16305960438127,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 23.16305960438127,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 1.9315041899761383,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 28.976935107635395,
+      "clip_scale_if_single_chunk_update": 0.34510204815494655,
+      "norm_without_route_event": 28.934616950724667,
+      "norm_without_route_package": 28.87007706344519,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 53,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 0.5013279318809509,
+        "responsibility": 0.6357370615005493,
+        "route_event": 0.1286589801311493,
+        "task_value": 0.18177945911884308,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 35,
+        "task_value_samples": 271,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 35,
+        "mean": -0.5476098938838109,
+        "min": -1.0,
+        "max": 0.8953382542587164
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 14.16483724548323,
+            "responsibility": 7.542846553536534,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 14.16483724548323,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 7.542846553536534,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 20.157589591966673,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 1.9876726575663206,
+            "responsibility": 3.917190223197857,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 1.9876726575663206,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 3.917190223197857,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 4.191911695259401,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.6337000149868139,
+            "responsibility": 1.5514549743074169,
+            "route_event": 0.5777652713743436,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.5777652713743436,
+            "second_norm": 0.6337000149868139,
+            "dot": 0.025226055905908533,
+            "cosine": 0.06889920376375841
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.5777652713743436,
+            "second_norm": 1.5514549743074169,
+            "dot": 0.4595254335091051,
+            "cosine": 0.5126476179742485
+          },
+          "route_vs_base": {
+            "first_norm": 0.5777652713743436,
+            "second_norm": 1.7156446587038743,
+            "dot": 0.48475149126059264,
+            "cosine": 0.4890354901689616
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 0.7634145195337184,
+            "responsibility": 2.3078585344268596,
+            "route_event": 0.7089361776031441,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.7089361776031441,
+            "second_norm": 0.7634145195337184,
+            "dot": -0.11644102058830576,
+            "cosine": -0.2151485623208129
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.7089361776031441,
+            "second_norm": 2.3078585344268596,
+            "dot": 0.8550199792152606,
+            "cosine": 0.5225886094696458
+          },
+          "route_vs_base": {
+            "first_norm": 0.7089361776031441,
+            "second_norm": 2.14013839530048,
+            "dot": 0.7385789577445634,
+            "cosine": 0.48679704409271674
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 10.722729282001263,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 10.722729282001263,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 10.722729282001263,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.05786353140309621,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 23.445415465303483,
+      "clip_scale_if_single_chunk_update": 0.42652260047497337,
+      "norm_without_route_event": 23.375295553021836,
+      "norm_without_route_package": 23.375223934817463,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 79,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 1.0622018575668335,
+        "responsibility": 0.23810267448425293,
+        "route_event": 0.19197998940944672,
+        "task_value": 0.3028933107852936,
+        "tx_pair": 0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 4,
+        "task_value_samples": 164,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 4,
+        "mean": 0.8629301639420707,
+        "min": 0.8261686238355866,
+        "max": 0.9135172474836408
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 26.818860571826022,
+            "responsibility": 3.6202503772073373,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 26.818860571826022,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 3.6202503772073373,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 30.186999219749932,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 16.59929494844504,
+            "responsibility": 1.8487507885730659,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 16.59929494844504,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 1.8487507885730659,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 18.341415770004037,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.9027705099156673,
+            "responsibility": 0.1255051990715822,
+            "route_event": 4.660391226354066,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 4.660391226354066,
+            "second_norm": 0.9027705099156673,
+            "dot": 2.637899973901066,
+            "cosine": 0.6269870685513237
+          },
+          "route_vs_responsibility": {
+            "first_norm": 4.660391226354066,
+            "second_norm": 0.1255051990715822,
+            "dot": 0.5665808798928409,
+            "cosine": 0.9686743982709647
+          },
+          "route_vs_base": {
+            "first_norm": 4.660391226354066,
+            "second_norm": 1.0044519065234332,
+            "dot": 3.204480854396544,
+            "cosine": 0.6845515493980693
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 1.0110783426874932,
+            "responsibility": 0.12292679381814202,
+            "route_event": 4.376677326032237,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 4.376677326032237,
+            "second_norm": 1.0110783426874932,
+            "dot": 2.7086458890215352,
+            "cosine": 0.6121007263909548
+          },
+          "route_vs_responsibility": {
+            "first_norm": 4.376677326032237,
+            "second_norm": 0.12292679381814202,
+            "dot": 0.5146980193725867,
+            "cosine": 0.9566683660034511
+          },
+          "route_vs_base": {
+            "first_norm": 4.376677326032237,
+            "second_norm": 1.1115773350740283,
+            "dot": 3.223343912501659,
+            "cosine": 0.6625557580900839
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 122.56622325672468,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 122.56622325672468,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 122.56622325672468,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 6.794197525838594,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 127.95420034522444,
+      "clip_scale_if_single_chunk_update": 0.078152963285822,
+      "norm_without_route_event": 127.74406908184919,
+      "norm_without_route_package": 127.56326299357829,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "D",
+      "episode": 79,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 1.600553274154663,
+        "responsibility": 0.18995116651058197,
+        "route_event": 0.21040721237659454,
+        "task_value": 0.18225952982902527,
+        "tx_pair": 0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 9,
+        "task_value_samples": 286,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 9,
+        "mean": 0.05045310205719083,
+        "min": -0.7856781408072188,
+        "max": 0.8600583546412884
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 52.58157955326978,
+            "responsibility": 2.9485994282983508,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 52.58157955326978,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 2.9485994282983508,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 53.055513994680766,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 26.10250271746218,
+            "responsibility": 0.9100224380953601,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 26.10250271746218,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.9100224380953601,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 26.46085360885027,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 6.044134476838713,
+            "responsibility": 0.15789507052036209,
+            "route_event": 2.670083474299906,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 2.670083474299906,
+            "second_norm": 6.044134476838713,
+            "dot": 1.3439162450926432,
+            "cosine": 0.08327473251368067
+          },
+          "route_vs_responsibility": {
+            "first_norm": 2.670083474299906,
+            "second_norm": 0.15789507052036209,
+            "dot": 0.09596408664721104,
+            "cosine": 0.22762257068561206
+          },
+          "route_vs_base": {
+            "first_norm": 2.670083474299906,
+            "second_norm": 6.177056738727112,
+            "dot": 1.4398803331895875,
+            "cosine": 0.08730115118547038
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 5.365561551754345,
+            "responsibility": 0.1644715355335152,
+            "route_event": 3.110375164920135,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 3.110375164920135,
+            "second_norm": 5.365561551754345,
+            "dot": -1.9484528324963881,
+            "cosine": -0.11675135781572006
+          },
+          "route_vs_responsibility": {
+            "first_norm": 3.110375164920135,
+            "second_norm": 0.1644715355335152,
+            "dot": 0.13086878972496752,
+            "cosine": 0.25581886243038027
+          },
+          "route_vs_base": {
+            "first_norm": 3.110375164920135,
+            "second_norm": 5.485183087427671,
+            "dot": -1.8175840517132573,
+            "cosine": -0.10653458035029124
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 160.8012377774256,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 160.8012377774256,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 160.8012377774256,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 2.162333198449513,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 171.64227256141496,
+      "clip_scale_if_single_chunk_update": 0.058260705783659536,
+      "norm_without_route_event": 171.59551671899493,
+      "norm_without_route_package": 171.5818920317602,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 0,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 0.38934966921806335,
+        "responsibility": 0.22383132576942444,
+        "route_event": 0.08581168949604034,
+        "task_value": 0.07071264088153839,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 17,
+        "task_value_samples": 367,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 17,
+        "mean": -0.4778804851110805,
+        "min": -0.8775210229989678,
+        "max": 0.7471720943315961
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 6.009470630177467,
+            "responsibility": 4.421680385424529,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 6.009470630177467,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.421680385424529,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 8.762722182746485,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 2.6671524378877196,
+            "responsibility": 1.1333583712563597,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 2.6671524378877196,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 1.1333583712563597,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 3.376826367826698,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.8622582073279871,
+            "responsibility": 0.4252340736124539,
+            "route_event": 0.7149015019939109,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.7149015019939109,
+            "second_norm": 0.8622582073279871,
+            "dot": 0.07182297399161408,
+            "cosine": 0.11651446295512796
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.7149015019939109,
+            "second_norm": 0.4252340736124539,
+            "dot": 0.07029748877277422,
+            "cosine": 0.23124137584489396
+          },
+          "route_vs_base": {
+            "first_norm": 0.7149015019939109,
+            "second_norm": 1.2586932415802623,
+            "dot": 0.1421204634355214,
+            "cosine": 0.15793940776462412
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 0.8186145225826298,
+            "responsibility": 0.30526053971206973,
+            "route_event": 0.9607158909355651,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.9607158909355651,
+            "second_norm": 0.8186145225826298,
+            "dot": -0.13809520501654018,
+            "cosine": -0.1755917793988258
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.9607158909355651,
+            "second_norm": 0.30526053971206973,
+            "dot": 0.0038497942668480247,
+            "cosine": 0.013127193270649635
+          },
+          "route_vs_base": {
+            "first_norm": 0.9607158909355651,
+            "second_norm": 1.0528766411971595,
+            "dot": -0.13424541047378574,
+            "cosine": -0.1327171301979206
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 19.70122091483685,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 19.70122091483685,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 19.70122091483685,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.21136231950517032,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 21.92062278147032,
+      "clip_scale_if_single_chunk_update": 0.4561913976395635,
+      "norm_without_route_event": 21.887528271611018,
+      "norm_without_route_package": 21.886507711612843,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 0,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 0.2735839784145355,
+        "responsibility": 0.5052352547645569,
+        "route_event": 0.07947968691587448,
+        "task_value": 0.05997192859649658,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 11,
+        "task_value_samples": 391,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 11,
+        "mean": -0.41223984038602146,
+        "min": -0.9227446944279201,
+        "max": 0.8097278682212584
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 10.473787158585314,
+            "responsibility": 8.140068384519237,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 10.473787158585314,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 8.140068384519237,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 8.98474108944686,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 2.956291813854657,
+            "responsibility": 2.4112002890887365,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 2.956291813854657,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 2.4112002890887365,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 3.249253633990536,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.38710399035525667,
+            "responsibility": 0.2014757856401816,
+            "route_event": 1.8916278212065183,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.8916278212065183,
+            "second_norm": 0.38710399035525667,
+            "dot": -0.49153801462431174,
+            "cosine": -0.671264639147383
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.8916278212065183,
+            "second_norm": 0.2014757856401816,
+            "dot": -0.009418066715557068,
+            "cosine": -0.024711733504956385
+          },
+          "route_vs_base": {
+            "first_norm": 1.8916278212065183,
+            "second_norm": 0.5334263531979869,
+            "dot": -0.5009560817824039,
+            "cosine": -0.4964659787935628
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 0.5110243660772804,
+            "responsibility": 0.2992875151029255,
+            "route_event": 1.7771125574149782,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.7771125574149782,
+            "second_norm": 0.5110243660772804,
+            "dot": -0.3561123785339152,
+            "cosine": -0.39213041251212283
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.7771125574149782,
+            "second_norm": 0.2992875151029255,
+            "dot": 0.049539748729794324,
+            "cosine": 0.09314300890385875
+          },
+          "route_vs_base": {
+            "first_norm": 1.7771125574149782,
+            "second_norm": 0.736213617456002,
+            "dot": -0.3065726293709451,
+            "cosine": -0.23432282622256928
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 21.675613667075996,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 21.675613667075996,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 21.675613667075996,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.6171411113588217,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 23.821087175195537,
+      "clip_scale_if_single_chunk_update": 0.4197961036227059,
+      "norm_without_route_event": 23.713347861168046,
+      "norm_without_route_package": 23.705315936167295,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 26,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 2.756955146789551,
+        "responsibility": 0.7986917495727539,
+        "route_event": 0.10548782348632812,
+        "task_value": 0.15406252443790436,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 19,
+        "task_value_samples": 433,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 19,
+        "mean": -0.1288482928305025,
+        "min": -0.9320653479069899,
+        "max": 0.941480149401
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 229.12195103082917,
+            "responsibility": 36.34352862647842,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 229.12195103082917,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 36.34352862647842,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 264.6690268960316,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 32.62340105048554,
+            "responsibility": 3.8713869088455564,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 32.62340105048554,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 3.8713869088455564,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 35.74152818470832,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 2.272123376308521,
+            "responsibility": 0.33437248505248096,
+            "route_event": 0.84329125360496,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.84329125360496,
+            "second_norm": 2.272123376308521,
+            "dot": -0.8893723260978041,
+            "cosine": -0.46416683421132937
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.84329125360496,
+            "second_norm": 0.33437248505248096,
+            "dot": -0.056824133426522316,
+            "cosine": -0.20152303380526546
+          },
+          "route_vs_base": {
+            "first_norm": 0.84329125360496,
+            "second_norm": 2.557684632070998,
+            "dot": -0.9461964603985804,
+            "cosine": -0.4386889842066485
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 3.53224508213511,
+            "responsibility": 0.5724387734635599,
+            "route_event": 1.0973095268569213,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.0973095268569213,
+            "second_norm": 3.53224508213511,
+            "dot": -1.3038054917135407,
+            "cosine": -0.33638206094305156
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.0973095268569213,
+            "second_norm": 0.5724387734635599,
+            "dot": -0.15237105854203759,
+            "cosine": -0.24257402384347038
+          },
+          "route_vs_base": {
+            "first_norm": 1.0973095268569213,
+            "second_norm": 4.044564421756282,
+            "dot": -1.4561765481869888,
+            "cosine": -0.3281052090910327
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 151.5932966415806,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 151.5932966415806,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 151.5932966415806,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 1.7674557681166623,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 307.13321679022533,
+      "clip_scale_if_single_chunk_update": 0.03255916136961157,
+      "norm_without_route_event": 307.13792076790816,
+      "norm_without_route_package": 307.13283522564853,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 26,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 1.4655325412750244,
+        "responsibility": 0.2628069818019867,
+        "route_event": 0.2008116990327835,
+        "task_value": 0.15842409431934357,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 15,
+        "task_value_samples": 265,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 15,
+        "mean": -0.19181359810503343,
+        "min": -0.8097278682212584,
+        "max": 0.9043820750088044
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 221.4697017430968,
+            "responsibility": 7.574337275681089,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 221.4697017430968,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 7.574337275681089,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 227.30986021386752,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 21.236095691219862,
+            "responsibility": 1.58279410226424,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 21.236095691219862,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 1.58279410226424,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 22.651033668737508,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 1.9610112635065204,
+            "responsibility": 0.20205513856569712,
+            "route_event": 1.2726672583904688,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.2726672583904688,
+            "second_norm": 1.9610112635065204,
+            "dot": -0.2942058173112529,
+            "cosine": -0.11788438885860471
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.2726672583904688,
+            "second_norm": 0.20205513856569712,
+            "dot": 0.03108155254129119,
+            "cosine": 0.12086983603937959
+          },
+          "route_vs_base": {
+            "first_norm": 1.2726672583904688,
+            "second_norm": 2.079941787404366,
+            "dot": -0.2631242622049072,
+            "cosine": -0.09940193620345139
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 2.387797373776042,
+            "responsibility": 0.3053007778445933,
+            "route_event": 1.8903068989530487,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.8903068989530487,
+            "second_norm": 2.387797373776042,
+            "dot": -0.34255673343389154,
+            "cosine": -0.07589317448938293
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.8903068989530487,
+            "second_norm": 0.3053007778445933,
+            "dot": -0.0715214948526964,
+            "cosine": -0.12392997235208868
+          },
+          "route_vs_base": {
+            "first_norm": 1.8903068989530487,
+            "second_norm": 2.624462926538259,
+            "dot": -0.4140782312907334,
+            "cosine": -0.08346600710751959
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 80.36439111964872,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 80.36439111964872,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 80.36439111964872,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 1.8534469469310335,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 242.19778075569084,
+      "clip_scale_if_single_chunk_update": 0.041288569728054635,
+      "norm_without_route_event": 242.18985624060036,
+      "norm_without_route_package": 242.1827640445523,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 53,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 0.4814222455024719,
+        "responsibility": 0.7797355651855469,
+        "route_event": 0.04732019826769829,
+        "task_value": 0.11845699697732925,
+        "tx_pair": 0.000370304798707366
+      },
+      "sample_counts": {
+        "route_credit_samples": 35,
+        "task_value_samples": 220,
+        "tx_pair_samples": 1
+      },
+      "route_event_labels": {
+        "count": 35,
+        "mean": -0.21965297511772044,
+        "min": -0.9320653479069899,
+        "max": 0.9509900498999999
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 7.148006440341799,
+            "responsibility": 5.932328294560343,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 7.148006440341799,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 5.932328294560343,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 12.320918823389784,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 3.3694944049671753,
+            "responsibility": 4.506127091743487,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.10022221526950172
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 3.3694944049671753,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.506127091743487,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 6.513431686477333,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 0.47887732510990866,
+            "responsibility": 1.8761306693088096,
+            "route_event": 1.1051416095270894,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.1051416095270894,
+            "second_norm": 0.47887732510990866,
+            "dot": 0.2436356428423473,
+            "cosine": 0.46036110051786033
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.1051416095270894,
+            "second_norm": 1.8761306693088096,
+            "dot": -1.285335542593614,
+            "cosine": -0.6199197935313315
+          },
+          "route_vs_base": {
+            "first_norm": 1.1051416095270894,
+            "second_norm": 2.0211740432535112,
+            "dot": -1.0416998970151883,
+            "cosine": -0.46635966131941375
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 1.2786885505385297,
+            "responsibility": 2.3899180825345154,
+            "route_event": 1.6387097187638686,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.6387097187638686,
+            "second_norm": 1.2786885505385297,
+            "dot": 0.7856362657784597,
+            "cosine": 0.3749339064598607
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.6387097187638686,
+            "second_norm": 2.3899180825345154,
+            "dot": -3.3247533094741804,
+            "cosine": -0.848934889114075
+          },
+          "route_vs_base": {
+            "first_norm": 1.6387097187638686,
+            "second_norm": 2.3881907168820224,
+            "dot": -2.5391170437215416,
+            "cosine": -0.6488012611605652
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 8.169731888166345,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 8.169731888166345,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 8.169731888166345,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 1.4636003571375231,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 16.419757043763777,
+      "clip_scale_if_single_chunk_update": 0.6090223725189421,
+      "norm_without_route_event": 16.518575838172385,
+      "norm_without_route_package": 16.453608167087385,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 53,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 4.6597747802734375,
+        "responsibility": 0.8741155862808228,
+        "route_event": 0.06735297292470932,
+        "task_value": 0.19398589432239532,
+        "tx_pair": -0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 35,
+        "task_value_samples": 274,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 35,
+        "mean": -0.6018856749200522,
+        "min": -1.0,
+        "max": 0.9135172474836408
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 194.4619862614568,
+            "responsibility": 20.8210641651193,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 194.4619862614568,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 20.8210641651193,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 214.79146271760632,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 54.4987850951307,
+            "responsibility": 4.3699407597244715,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 54.4987850951307,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.3699407597244715,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 57.46101155470614,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 7.497251701987476,
+            "responsibility": 1.1675724220286658,
+            "route_event": 0.9274279215560626,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.9274279215560626,
+            "second_norm": 7.497251701987476,
+            "dot": -5.628766243508185,
+            "cosine": -0.8095262855242751
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.9274279215560626,
+            "second_norm": 1.1675724220286658,
+            "dot": 1.024671291376032,
+            "cosine": 0.9462819874082028
+          },
+          "route_vs_base": {
+            "first_norm": 0.9274279215560626,
+            "second_norm": 6.441115616486816,
+            "dot": -4.604094948243739,
+            "cosine": -0.7707313237928202
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 10.93877060744666,
+            "responsibility": 1.6033984430299673,
+            "route_event": 1.263888388592813,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.263888388592813,
+            "second_norm": 10.93877060744666,
+            "dot": -10.984231891165052,
+            "cosine": -0.7944973515774783
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.263888388592813,
+            "second_norm": 1.6033984430299673,
+            "dot": 1.9017990664944262,
+            "cosine": 0.938457151864385
+          },
+          "route_vs_base": {
+            "first_norm": 1.263888388592813,
+            "second_norm": 9.4851531527536,
+            "dot": -9.0824328173581,
+            "cosine": -0.7576159730334279
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 313.76700099137406,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 313.76700099137406,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 313.76700099137406,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 1.4893593770032911,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 384.70200154026503,
+      "clip_scale_if_single_chunk_update": 0.025994145946649564,
+      "norm_without_route_event": 384.7343830598815,
+      "norm_without_route_package": 384.7315002922391,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 79,
+      "first_slot": 128,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 128,
+      "weighted_losses": {
+        "team": 4.079675674438477,
+        "responsibility": 0.3634741008281708,
+        "route_event": 0.18390852212905884,
+        "task_value": 0.21805204451084137,
+        "tx_pair": 0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 4,
+        "task_value_samples": 195,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 4,
+        "mean": 0.8394063875725617,
+        "min": 0.7936142836436554,
+        "max": 0.8863848717161292
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 56.21752643362913,
+            "responsibility": 4.321594322609411,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 56.21752643362913,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.321594322609411,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 60.45420740636467,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 47.915737792749646,
+            "responsibility": 3.859150904922857,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 47.915737792749646,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 3.859150904922857,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 51.7301749710827,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 3.1102099698469576,
+            "responsibility": 0.17208583902920999,
+            "route_event": 4.520382570717774,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 4.520382570717774,
+            "second_norm": 3.1102099698469576,
+            "dot": 13.775260515393654,
+            "cosine": 0.9797943256928109
+          },
+          "route_vs_responsibility": {
+            "first_norm": 4.520382570717774,
+            "second_norm": 0.17208583902920999,
+            "dot": 0.7536933232313128,
+            "cosine": 0.9688897079128485
+          },
+          "route_vs_base": {
+            "first_norm": 4.520382570717774,
+            "second_norm": 3.2763818279789163,
+            "dot": 14.52895383855946,
+            "cosine": 0.980990143157514
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 2.864714888273724,
+            "responsibility": 0.14882428350528631,
+            "route_event": 4.180187070210302,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 4.180187070210302,
+            "second_norm": 2.864714888273724,
+            "dot": 11.53336224527915,
+            "cosine": 0.9631164707609585
+          },
+          "route_vs_responsibility": {
+            "first_norm": 4.180187070210302,
+            "second_norm": 0.14882428350528631,
+            "dot": 0.59299945630011,
+            "cosine": 0.9532016319117051
+          },
+          "route_vs_base": {
+            "first_norm": 4.180187070210302,
+            "second_norm": 3.004831607445684,
+            "dot": 12.126361707114253,
+            "cosine": 0.965416377068122
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 201.67126135012455,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 201.67126135012455,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 201.67126135012455,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 5.613767730040213,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 217.1278802527193,
+      "clip_scale_if_single_chunk_update": 0.046055807952000455,
+      "norm_without_route_event": 216.91772156579566,
+      "norm_without_route_package": 216.845068058211,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    },
+    {
+      "model_variant": "D",
+      "replay_source": "Shared",
+      "episode": 79,
+      "first_slot": 384,
+      "real_chunk_length": 32,
+      "rebuilt_hidden_dimension": 256,
+      "prefix_context_slots": 384,
+      "weighted_losses": {
+        "team": 0.9280041456222534,
+        "responsibility": 0.3348764181137085,
+        "route_event": 0.15974052250385284,
+        "task_value": 0.16025853157043457,
+        "tx_pair": 0.0
+      },
+      "sample_counts": {
+        "route_credit_samples": 11,
+        "task_value_samples": 301,
+        "tx_pair_samples": 0
+      },
+      "route_event_labels": {
+        "count": 11,
+        "mean": 0.07905519547946725,
+        "min": -0.7856781408072188,
+        "max": 0.8953382542587164
+      },
+      "groups": {
+        "main_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 34.316676083017164,
+            "responsibility": 4.649474069219518,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 34.316676083017164,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 4.649474069219518,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 36.30513424298561,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "other_agent": {
+          "parameter_count": 45907,
+          "weighted_loss_gradient_norms": {
+            "team": 18.5773458101758,
+            "responsibility": 2.3371636824005138,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 18.5773458101758,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 2.3371636824005138,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 18.41148212294737,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "route_head": {
+          "parameter_count": 35543,
+          "weighted_loss_gradient_norms": {
+            "team": 2.1123638763858414,
+            "responsibility": 0.18534270704240718,
+            "route_event": 1.752466619399834,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 1.752466619399834,
+            "second_norm": 2.1123638763858414,
+            "dot": -1.3765075763655028,
+            "cosine": -0.3718434362403403
+          },
+          "route_vs_responsibility": {
+            "first_norm": 1.752466619399834,
+            "second_norm": 0.18534270704240718,
+            "dot": -0.10684147560259945,
+            "cosine": -0.32893843456142496
+          },
+          "route_vs_base": {
+            "first_norm": 1.752466619399834,
+            "second_norm": 2.2099347973238017,
+            "dot": -1.4833490422975855,
+            "cosine": -0.38301355216632244
+          }
+        },
+        "route_encoder": {
+          "parameter_count": 211456,
+          "weighted_loss_gradient_norms": {
+            "team": 2.0524282900844355,
+            "responsibility": 0.2610184943246668,
+            "route_event": 2.193121583422119,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 2.193121583422119,
+            "second_norm": 2.0524282900844355,
+            "dot": -1.8139045735506012,
+            "cosine": -0.4029802246361636
+          },
+          "route_vs_responsibility": {
+            "first_norm": 2.193121583422119,
+            "second_norm": 0.2610184943246668,
+            "dot": -0.09896709953706875,
+            "cosine": -0.17288481650162987
+          },
+          "route_vs_base": {
+            "first_norm": 2.193121583422119,
+            "second_norm": 2.20036611645896,
+            "dot": -1.9128716695798902,
+            "cosine": -0.3963950088846574
+          }
+        },
+        "mixer": {
+          "parameter_count": 811073,
+          "weighted_loss_gradient_norms": {
+            "team": 126.31101689930641,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.0,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 126.31101689930641,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 126.31101689930641,
+            "dot": 0.0,
+            "cosine": null
+          }
+        },
+        "task_value": {
+          "parameter_count": 318849,
+          "weighted_loss_gradient_norms": {
+            "team": 0.0,
+            "responsibility": 0.0,
+            "route_event": 0.0,
+            "task_value": 0.15047865066360436,
+            "tx_pair": 0.0
+          },
+          "route_vs_team": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_responsibility": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          },
+          "route_vs_base": {
+            "first_norm": 0.0,
+            "second_norm": 0.0,
+            "dot": 0.0,
+            "cosine": null
+          }
+        }
+      },
+      "all_parameter_gradient_norm": 132.7492183905336,
+      "clip_scale_if_single_chunk_update": 0.07533000981784382,
+      "norm_without_route_event": 132.74511856629894,
+      "norm_without_route_package": 132.7450332756621,
+      "gradient_sum_matches_full_backward": true,
+      "clip_boundary": "single diagnostic chunk; actual training averages 32 replay chunks before clipping"
+    }
+  ],
+  "learning_rate_groups": {
+    "main_encoder": {
+      "parameter_count": 211456,
+      "learning_rates": [
+        0.0003
+      ]
+    },
+    "other_agent": {
+      "parameter_count": 45907,
+      "learning_rates": [
+        0.0003
+      ]
+    },
+    "route_head": {
+      "parameter_count": 35543,
+      "learning_rates": [
+        2.9999999999999997e-05
+      ]
+    },
+    "route_encoder": {
+      "parameter_count": 211456,
+      "learning_rates": [
+        2.9999999999999997e-05
+      ]
+    },
+    "mixer": {
+      "parameter_count": 811073,
+      "learning_rates": [
+        0.0003
+      ]
+    },
+    "task_value": {
+      "parameter_count": 318849,
+      "learning_rates": [
+        0.0003
+      ]
+    }
+  },
+  "optimizer_created": false,
+  "optimizer_updates": 0,
+  "environment_steps": 0,
+  "weights_optimizer_checkpoint_replay_rng_unchanged": true,
+  "claim_boundary": "Local gradients at final weights on predetermined old factual chunks, both replay distributions. Own frozen targets differ by model. Single-chunk norms are not real 32-chunk update norms. Off-policy probes and gradient signs do not establish causal training benefit or task-level performance."
+}

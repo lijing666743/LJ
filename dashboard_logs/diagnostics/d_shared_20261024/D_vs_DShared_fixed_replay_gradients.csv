@@ -1,0 +1,5 @@
+﻿model_variant,replay_source,encoder_group,chunks,valid_cosines,route_vs_team_and_responsibility_cosine_mean,negative_cosine_chunks,route_event_encoder_gradient_norm_median,base_encoder_gradient_norm_median,event_over_base_norm_ratio_median,nonzero_route_event_chunks
+D,D,route_encoder,8,8,0.09263518659944332,4,1.9782599335498854,1.4342722779290642,0.7397590237760959,8
+D,Shared,route_encoder,8,8,-0.20200087982869633,7,1.7079111380894234,2.5063268217101404,0.8163659725575697,8
+Shared,D,main_encoder,8,8,0.058666186245579635,3,1.1969035762687614,80.00374300564988,0.015199457871364725,8
+Shared,Shared,main_encoder,8,8,0.05218848049521519,4,1.314640484377236,43.291807719940394,0.027085507923046547,8

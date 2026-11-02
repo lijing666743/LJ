@@ -1,6 +1,80 @@
 # 当前实验状态
 
-更新日期：2026-10-21。只维护当前状态，报告从[结果索引](README.md)进入；完整历史进展见[原文快照](../../metadata/reference/repository_snapshots/20261018_before_organization/snapshot_manifest.json)。
+<!-- navigation-refresh-20261102 -->
+2026-11-02当前状态：已授权训练全部结束。最新六模型结果与全部消融见[综合报告](../../sections/results/20261102_ALL_ABLATIONS_REVIEW_AND_DECISIONS.md)，按实验查找看[总入口](../../sections/experiments/README.md)。以下记录按原日期阅读。
+
+<!-- responsibility-four-cell-complete-20261030 -->
+2026-10-30北京时间09:10，Shared−Responsibility已完成有效40000步、80回合、1249次更新及最终单点20条方法×场景冻结评估，训练/评估/比较均PASS。原D、D−Responsibility、D-Shared、Shared−Responsibility固定40k完成数分别为425、422、430、415（同605任务）；当前四格验收与完整消融导航见[最新索引](../../sections/results/20261030_EXPERIMENT_NAVIGATION.md)和[最终比较](../../metadata/audits/ablations/20261029_shared_responsibility/shared-responsibility-off/stage_040000/04_comparison.json)。本轮已结束，小时通知已删除，没有自动开启Physical、Route整包或其他seed。下方历史运行说明按其日期阅读。
+
+
+<!-- d-event-four-cell-seed42-complete:e6ec5b593c6ac7dd7631959836389c74fa85d2e8287e627b4f40f0a582b2b72b -->
+2026-10-26，D−Event及Shared−Event两版seed42从零各40k已完成训练、完整状态恢复、共400条冻结评估与四格比较验收。原D/Shared-on成绩只读复用；固定40k主报告，本轮80000真实步预算结束，不增加seed或续训；[四格结果](../../metadata/audits/ablations/20261025_d_route_event/shared-event-off/stage_040000/04_comparison.json)。以下启动描述按历史时点阅读。
+
+
+<!-- d-lr-seed42-40k-complete:f6083a14365b36ce8a118b3b2e9b9ebf400defa66ce66b4e743fc7f3ba178ece -->
+2026-10-25，D双路径Route编码器学习率匹配对照seed42累计40k训练、完整状态分段恢复、十检查点200条冻结开发评估及D/D-Shared同预算比较已完成验收。固定40k主报告，本轮不增加seed或预算；[验收比较](../../metadata/audits/ablations/20261024_d_route_encoder_lr/stage_040000/04_comparison.json)。以下启动说明按历史时点阅读。
+
+
+2026-10-24北京时间15:05，D-LR双路径Route编码器学习率匹配对照已从零启动唯一seed42执行器，首段8k、累计上限40k，按五段依次验收与CPU冻结评估。79个不同测试及5个子测试、真实CPU/CUDA工程与恢复核验已通过；当前没有新的D-LR开发评估成绩。半小时进度和10分钟完成检查已启用，C共享维持取消。详见[运行状态](../../metadata/audits/ablations/20261024_d_route_encoder_lr/run_state.json)和[方法与教师意见边界](../../sections/methods/d_route_encoder_lr_ablation.md)。下方“尚未实现或启动”属于此前时点记录。
+
+2026-10-24，已完成D双路径/共享结构的五场景离线复核与32组固定回放梯度诊断，36项测试和真实执行核验通过，无环境或训练更新。现有局部梯度提示Route子网信号配比与学习率分工值得优先排查，尚不能证明Task-Event导致末点差异；下一项建议为保持信用和结构的双路径编码器学习率匹配对照，目前未实现或启动新训练。见[诊断结果](../../sections/results/20261024_D_SHARED_DIAGNOSTIC_RESULTS.md)。
+
+<!-- c-shared-cancelled-d-analysis:20261024 -->
+2026-10-24，用户取消C共享单路径消融，已停止对应监督器和训练进程、删除定时启动任务，原产物保留。停止前控制台确认15000步/30回合；冻结评估已验收到8k，最近观察到12k检查点。当前没有活动C训练，不自动恢复或启动后续实验。现阶段先核查D结构消融结果与Task-Event Credit的交互，不能预设双路径必须更好；固定40k完整D为425/605，共享版430/605，仍是单seed开发证据。以下C启动安排和旧阶段状态按历史时点阅读，见[取消回执](../../metadata/audits/ablations/20261024_c_shared_backbone/user_cancellation_20261024.json)。
+
+已完成[对D结构消融及Task-Event交互的源码与结果分析](../../sections/results/20261024_D_SHARED_TASK_EVENT_ANALYSIS.md)。现有两组均开启信用，仅凭末点成绩无法识别信用交互；下一步建议先诊断既有行为/梯度，再决定学习率匹配及两结构×信用包开关的实验，不自动执行新训练。
+
+<!-- c-shared-scheduled-start:20261024T053000+0800 -->
+2026-10-23，D-Shared seed42累计40k训练、冻结评估及比较均已验收，固定40k完整D完成425/605、共享版430/605，真实JSONL与CSV独立核对通过；当前无活动训练，D阶段定时跟进已结束。用户最新授权在北京时间2026-10-24 05:30开始C共享单路径消融的代码实现和测试，工程验收通过后按seed42、累计40k预算分阶段训练/评估。单次定时启动已创建并核对本地时间，当前尚未实现C共享版或启动训练，不增加其他seed。C的PPO尾部与periodic恢复协议需专门验证；详见[定时任务与实施边界](../../sections/planning/20261024_C_SHARED_BACKBONE_SCHEDULE.md)。以下D阶段说明按历史时点阅读。
+
+
+<!-- d-shared-seed42-40k-complete:0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74 -->
+2026-10-23，D-Shared seed42累计40k训练、冻结评估及原D同预算比较已完成核验：80回合、1249次更新，十检查点200条记录，原4k/8k/12k/16k/20k/24k/28k/32k继承，新增36k/40k。固定40k为主报告点，本轮不自动追加预算或seed；单seed开发结果见[40k比较](../../metadata/audits/ablations/20261023_shared_backbone/seed42_40k/04_comparison.json)。以下启动/运行状态按历史时点阅读。
+
+
+最新授权为D-Shared seed42的32k→累计40k，续训已启动。11项针对性测试及真实CUDA完整状态恢复检查通过，起点32000步/64回合/993次更新，目标40000步/80回合/1249次更新，旧步重放0。结束后继承4k至32k八点160条记录，只新增36k/40k40条冻结记录，并生成完整D同预算对照；固定40k为主报告点，36k用于观察过程。当前没有40k新成绩，本轮不自动追加预算或seed；本聊天半小时汇报已恢复。动态状态见[40k执行记录](../../metadata/audits/ablations/20261023_shared_backbone/seed42_40k/run_state.json)及[预检](../../metadata/audits/ablations/20261023_shared_backbone/seed42_40k/01_preflight.json)。以下32k及更早说明按历史时点阅读。
+
+<!-- d-shared-seed42-32k-complete:bfc54f561ff310f5abd307ac83538cdaaaf3c743044b8e30478edac4796d33e4 -->
+2026-10-23，D-Shared seed42累计32k训练、冻结评估及原D同预算比较已完成核验：64回合、993次更新，八检查点160条记录，原4k/8k/12k/16k/20k/24k继承，新增28k/32k。当前无自动续训到40k；单seed开发结果见[32k比较](../../metadata/audits/ablations/20261023_shared_backbone/seed42_32k/04_comparison.json)。以下启动/运行状态按历史时点阅读。
+
+
+最新授权为共享版seed42的24k→32k，续训已启动。11项针对性测试及真实CUDA完整状态恢复通过，起点24000步/737次更新，目标32000步/64回合/993次更新，旧步重放0。结束后继承4k至24k六点120条记录，只新增28k/32k40条冻结记录和完整D同预算对照；当前无32k新结果，不自动超过32k。半小时汇报已恢复，动态状态见[32k执行记录](../../metadata/audits/ablations/20261023_shared_backbone/seed42_32k/run_state.json)及[预检](../../metadata/audits/ablations/20261023_shared_backbone/seed42_32k/01_preflight.json)。以下24k及更早说明按历史时点阅读。
+
+<!-- d-shared-seed42-24k-complete:9582faaaa5a0f7f5e6b0d3d51aabbc21e911054dfe2830b81d2175b4eb851216 -->
+2026-10-23，D-Shared seed42累计24k训练、冻结评估及原D同预算比较已完成核验：48回合、737次更新，六检查点120条记录，原4k/8k/12k/16k继承，新增20k/24k。当前无自动续训到32k；单seed开发结果见[../../24k比较](../../metadata/audits/ablations/20261023_shared_backbone/seed42_24k/04_comparison.json)。以下启动/运行状态按历史时点阅读。
+
+
+<!-- d-shared-seed42-8k:85686000a6e8653f11fec09e5a8da7c0c37cc99f2236c169eec18c9d28d0025d -->
+2026-10-23，D共享单路径seed42的8k训练及4k/8k冻结开发评估已完成核验，真实/额外shadow成本分列，与原D逐场景对齐核验通过；本轮仍为早期单seed开发，未形成最终消融结论。详见[开发结果](../../sections/results/20261023_D_SHARED_SEED42_8K.md)。
+
+
+更新日期：2026-10-23。只维护当前状态，报告从[结果索引](README.md)进入；完整历史进展见[原文快照](../../metadata/reference/repository_snapshots/20261018_before_organization/snapshot_manifest.json)。
+
+## 当前用户安排：实现D共享单路径消融（2026-10-23）
+
+最新授权为16k→累计24k，续训进程已启动：11项针对性测试及真实16k检查点CUDA恢复通过，起点16000步/481次更新，目标24000步/48回合/737次更新，旧步重放0。20k/24k将在结束后冻结评估并与原D同预算核对，原四检查点80条记录原地继承，本阶段新增40条。当前无24k成绩，不自动超过24k；半小时汇报已更新为本阶段。见[24k执行状态](../../metadata/audits/ablations/20261023_shared_backbone/seed42_24k/run_state.json)与[预检](../../metadata/audits/ablations/20261023_shared_backbone/seed42_24k/01_preflight.json)。下文“未启动24k”等按历史时点阅读。
+
+2026-10-23北京时间14:42，累计16k训练和冻结评估已结束，32回合、481次更新，训练/评估验收均PASS。四检查点80条记录包含原4k/8k和新增12k/16k，参数更新0；12k共享版368/605、完整D329/605，16k共享版378/605、完整D384/605。16k共享版单位完成能耗0.445412 J，完整D为0.459576 J；这仍是单seed开发结果，不能沿用8k共享版领先作为当前结论。当前没有活动训练、未启动24k；已按用户要求启用当前聊天每半小时进展汇报。实际状态见[运行记录](../../metadata/audits/ablations/20261023_shared_backbone/seed42_16k/run_state.json)及[评估核验](../../metadata/audits/ablations/20261023_shared_backbone/seed42_16k/03_evaluation_validation.json)。以下续训启动叙述按历史时点阅读。
+
+D-Shared seed42首段8k训练和4k/8k冻结评估均已完成，真实产物及独立原始记录复核通过。8k共享版完成374/605，完整D为352/605；共享版单位完成能耗0.455267 J、完整D为0.454913 J，属于单seed早期开发结果。已先向用户展示，再按新授权启动8k→累计16k完整状态续训；10项针对性测试和真实CUDA恢复检查通过，原步数/优化器/回放/随机状态延续，旧环境步重放为0。12k/16k会在结束后冻结评估，原4k/8k原地继承；不自动超过16k。动态进度见[续训状态](../../metadata/audits/ablations/20261023_shared_backbone/seed42_16k/run_state.json)，首段证据见[验收评估状态](../../metadata/audits/ablations/20261023_shared_backbone/seed42_8k/completion_state.json)。下方“8k尚未启动”为此前实现验收时点记录。
+
+最新授权已从分析推进到实现。当前以完整D为主方法、C作学习对照；D-Shared结构已实现，161个不同测试用例覆盖通过，完成256步/63次更新的CPU工程运行、两个检查点40条冻结记录及CUDA前向/反向检查。原配置、旧成绩和模型保留；旧源码有固定清单验证的冻结入口，默认D64步科学状态前后对照通过。seed42 8k配置已准备但未启动，当前没有正式结构优劣结论；见[实现与验收](../../sections/methods/d_shared_backbone_ablation.md)。以下同日“尚未实现”描述属于本次实现前的讨论记录。
+
+按用户要求将设计核查进一步落实到实际代码和原40k训练模型：D入口、前向与更新调用链已读；三个seed的模型源码指纹/合同与严格加载通过，两路编码参数均有真实训练变化；真实seed42权重的分支梯度核查通过。详见[补核证据](../../sections/planning/20261023_D_ABLATION_STARTING_PLAN.md#104-用户要求的源码调用与真实训练模型补核)。本次没有新优化更新、环境性能复评或原模型写入。
+
+随后用户提供《10.22组会汇报》，明确导师建议以D为主方法并优先检验Route/Main独立GATv2+GRU。已确认D实际保留该结构和35维关系，责任/任务信用在D中用于Q目标而非GAE/PPO；实际参数/隐状态/梯度及扰动单元核查通过。当前建议优先比较完整双路径D与共享单路径D，原信用消融顺序后置，详细定义见[最新双路径补充](../../sections/planning/20261023_D_ABLATION_STARTING_PLAN.md#10-对1022组会汇报的核查与双路径消融优先级补充)。这仍是研究方案讨论，没有实施新结构、启动训练或改写原C/D成绩。
+
+用户现根据老师意见要求深入读取项目、判断消融从何做起，替代下方10月21日暂缓讨论消融的安排。已完成源码/配置/协议及原始数据核对，建议以完整D为参照，依次检验责任TD、TX成对信用、Route信用包和显式物理关系增强；详见[消融起点建议](../../sections/planning/20261023_D_ABLATION_STARTING_PLAN.md)。本轮只完成分析与既有回归检查（40项测试、5项子测试通过），尚未实现新开关、启动消融训练、执行新性能评估或改变C/D主方法定位。下文保留的10月21日结果和安排按历史时点阅读。
+
+## 当前用户安排：先整理阶段评估图（2026-10-21）
+
+用户最新要求先整理现有C/D实验给老师看，暂不讨论或开展消融，也未决定把D更换为主方法。当前只由已有冻结记录出图，没有训练、重跑评估、修改学习代码/reward/配置或清除模型证据。
+
+最新版为[13张趋势版完整图集](../../plots/C_D/stage_report_20261021/trend_revision/)：9张主图、4张辅助图，优先展示[六指标核心总览](../../plots/C_D/stage_report_20261021/trend_revision/00_core_performance_overview.png)。粗线为三训练seed汇总，浅线为实际单seed结果；分类场景采用点图。全部使用原4k—40k冻结开发评估及已有CPU诊断记录，无平滑、补点或新评估。1200条原始记录、2746个实际折线坐标和96个比较点独立核对，164项来源、旧CSV和旧图字节不变；11项数据测试通过，13张PNG已逐图查看。见[完整PNG包](../../plots/C_D/stage_report_20261021/trend_revision/C_D_完整评估图_趋势版_20261021.zip)与[新版核验](../../metadata/audits/figures/20261021_cd_trend_revision/01_independent_plot_check.json)。
+
+此前已整理[五张主图和图片包](../../plots/C_D/stage_report_20261021/)：4k—40k完成率/总能耗进展、固定40k效果与能耗、五场景完成率、任务结局/完成任务时延/积压、环境回报/积压进展。CPU规则[补充诊断](../../plots/C_D/stage_report_20261021/supplementary/04_cpu_idle_diagnostic.png)单列，不与原C/D成绩混用。保留三训练seed 42/43/44，五场景1042—1046、每模型605任务；没有平滑或选最好检查点。
+
+数据已独立重读1200条原始记录（60个检查点评估集），核对60行汇总、80个曲线点的均值/样本SD、900条基线重复与30行D原累计汇总；164项来源指纹不变。6项数据汇总测试通过，实际图片已查看。完成任务时延按完成数加权，积压按相同500时隙场景平均，链路中断率按实际传输尝试数合并，Local没有传输时为NA。横轴40k只指真实主轨迹交互，不含额外shadow/标签成本。见[独立核验](../../metadata/audits/figures/20261021_cd_stage/01_independent_data_check.json)。
 
 ## 当前研究重点
 
@@ -16,6 +90,49 @@
 | D（CFC-QMIX）seed42 | 累计 40k | 每4k，共十个检查点、200条方法/场景记录已核验 |
 | D（CFC-QMIX）seed43 | 累计 40k，最终模型与完整来源链已核验 | 每4k，共十检查点、200条记录已核验；对比工作簿已生成 |
 | D（CFC-QMIX）seed44 | 累计40k，最终模型与来源链已核验 | 十检查点、200条记录已核验，三seed开发比较已整理 |
+
+## C/D匹配CPU Idle冻结对照（保留的诊断结果）
+
+C三seed各五场景已完成，新增15回合、7500个环境步，12项适配测试通过；参数更新、优化器构造及shadow步均为0。C使用原生联合策略logit，D使用原生Q，物理触发与可行性筛选结构一致。C原412/391/370→干预412/393/370，仅C43的1044场景触发25次替换（85→87）；14回合动作、隐藏状态和指标与原结果精确一致。
+
+复用已有D40k规则结果439/434/441，没有重跑D。C完成率均值64.63%→64.74%，D为69.04%→72.40%；同规则两边平均总能耗183.9610/184.1154J。三个训练seed及重复开发场景仅支持限定诊断，不能作为最终泛化或显著性结论。原C/D正式成绩、模型、reward、活动配置与学习源码保留，全部来源和守恒已独立核对。
+
+下一步先明确“D＋CPU规则”独立推理候选及消融定义，不因这条规则立刻重训C、不直接续训旧D；若后续修改训练规则，另按预登记协议独立训练。本轮没有新增训练、held-out或清理。见[详细结果](../../sections/results/20261018_C_FEATURE_CREDIT_QMIX.md#2026-10-21c三seed匹配cpu-idle冻结对照)和[独立汇总](../../metadata/audits/qmix_c_matched/20261021/c_cpu_idle_matched_40k/03_independent_analysis.json)。
+
+## CPU Idle规则的D三训练seed冻结复验（保留的阶段结果）
+
+固定此前已通过检查的规则及选择器，不改阈值；本轮只新增seed42/43各五场景，共10回合、5000个诊断环境步。seed44的40k五回合按原始身份复用，三seed汇总15个干预回合。参数更新、优化器构造和额外shadow步均为0，未修改C/D学习实现、reward、活动配置、模型或正式结果。
+
+| 训练seed | 原完成→干预（各605任务） | 总能耗变化 | J/完成变化 |
+| --- | ---: | ---: | ---: |
+| 42 | 425→439 | +1.19% | −2.04% |
+| 43 | 419→434 | +2.12% | −1.41% |
+| 44（复用） | 409→441 | +4.51% | −3.07% |
+
+完成率均值69.04%→72.40%，平均多20.33个任务；平均总能耗增加2.59%，汇总J/完成下降2.17%。15组场景×seed中13组提高、2组持平，没有场景净下降，不等于每个任务受益。seed42/43新978次干预均获得正CPU服务，规则/动作合法性、轨迹和首次干预前隐藏状态前缀、守恒、原模型与记录身份均核对通过。三个开发seed只能支持限定复验，不宣称统计显著、收敛或最终泛化；原D正式完成数仍为425/419/409。
+
+下一步建议先登记CPU规则候选与匹配比较方案，核对C原生CPU联合打分接口，明确独立“D＋CPU规则”或C/D共同规则的对照，避免把额外规则收益归为QMIX学习收益。暂不追加旧模型训练或改reward；推理规则可先冻结评价，若修改训练时支持或目标，再按预登记协议独立训练。详见[三seed报告](../../sections/results/20261018_C_FEATURE_CREDIT_QMIX.md#2026-10-21固定cpu-idle规则的d三训练seed冻结复验)和[独立汇总](../../metadata/audits/qmix_c_matched/20261021/cpu_idle_cross_seed_40k/03_independent_analysis.json)。
+
+## D seed44冻结CPU Idle干预（保留的阶段结果）
+
+同一seed44的36k/40k模型各五场景，10回合、5000个新增诊断环境步已完成；参数更新0、没有构造优化器，27项针对性测试通过。仅在原选择Idle且有通过既有乐观容量检查的合法计算动作时，替换为Q最高者。Route/TX网络在各自反馈状态正常决策，没有冻结其整段动作。C/D学习实现、活动配置、reward、模型及正式比较结果保留。
+
+| 检查点 | 原完成/605 | 干预完成/605 | 原/干预总能耗J | 原/干预J/完成 |
+| --- | ---: | ---: | ---: | ---: |
+| 36k | 423 | 435 | 179.5763 / 182.6770 | 0.424530 / 0.419947 |
+| 40k | 409 | 441 | 177.5441 / 185.5491 | 0.434093 / 0.420746 |
+
+40k净增32个，来自新增完成53个、丢失21个；原后期丢失59个任务中恢复33个。总能耗增加4.51%，单位完成能耗下降3.07%。这些支持CPU Idle决策存在可改进空间，但不是每次Idle都错误，也未确定唯一学习目标根因。1802次替换均获得实际正CPU服务，任务/能耗/reward与工作量、共享外部轨迹、首次干预前隐藏状态前缀、原模型与对照文件身份均核验通过。
+
+以上为seed44阶段记录。随后seed42/43的同规则冻结复验已完成，最新三seed汇总见上方；没有启动训练。D44正式40k仍为409，不能将441写入原C/D成绩。详细结果见[干预报告](../../sections/results/20261018_C_FEATURE_CREDIT_QMIX.md#2026-10-21d-seed44冻结cpu-idle干预对照)和[独立分析](../../metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/07_cpu_idle_intervention_independent_analysis.json)。
+
+## D seed44后期限定诊断（2026-10-21）
+
+已用原36k/40k模型完成10回合、5000个诊断环境步，指标、动作、外部与隐藏状态轨迹和不变量精确复现，网络更新0、没有构造优化器。净少14个任务由59个丢失与45个新增完成构成；丢失任务全部停在CPU等待/服务阶段。未分配过期9→4、Defer决策416→342；存在乐观期限容量可行队首时Idle比例5.55%→10.56%，尚不能据此认定每次Idle有害。
+
+固定16个真实回放片段的同状态对照中，双合法CPU位置的贪心Idle为77/1116→167/1116；共有历史片段CPU团队/辅助梯度方向相反的片段0/8→4/8。两组加权TD误差均下降，探查Q/target/梯度有限，没有发现本轮数值崩溃或非法解码证据。线索优先级为CPU Idle价值偏好及目标协调，尚无单一根因。
+
+上述被动/回放诊断阶段没有改学习源码、reward、配置或模型，也没有训练、参数更新或CPU反事实干预。随后已完成上方的限定冻结CPU干预；当前C/D及固定40k报告点保留。详见[详细诊断](../../sections/results/20261018_C_FEATURE_CREDIT_QMIX.md#2026-10-21d-seed44后期回落的限定诊断)和[真实核验](../../metadata/audits/qmix_c_matched/20261021/seed44_late_diagnostic/04_diagnostic_validation_and_conclusions.json)。
 
 ## D seed44与三训练seed固定40k：最新结果
 

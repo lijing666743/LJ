@@ -1,0 +1,191 @@
+
+
+
+专业学位硕士研究生学位论文
+开题报告
+
+
+
+
+
+目  录
+1 课题来源及选题依据	1
+1.1 课题的背景及意义	1
+1.2 当前研究现状	2
+2 研究内容和研究方法	3
+2.1 主要的研究内容	3
+2.1.1 ETSI流量模型	3
+2.1.2 DRX机制流程	4
+2.2 拟采用研究方法	8
+2.2.1 MDP方法	8
+2.2.2 MDP在DRX中应用	10
+3 实验环境与条件	12
+4 研究最终目标及创新点	14
+4.1 最终研究目标	14
+4.2 研究创新点	14
+5 预计问题及解决措施	15
+5.1 可能遇到的问题	15
+5.2 解决的方法和措施	15
+5.3 课题工作计划	16
+参考文献	17
+1 课题来源及选题依据
+1.1 课题的背景及意义
+由于科技的发展，移动通信在不断进化的同时，不停地改善优化人们的生产生活，成为了无论是社会沟通或是生产开发中不可或缺的通信方式。随着第五代移动通信技术(the Fifth Generation Mobile Communication Technology,5G)已经步入商用阶段。5G 给未来带来无限可能的同时，也面临着许多的难关，技术方面的支持就必不可少。5G面向的是丰富复杂的业务类型，因此用户设备(User Equipment, UE)的能耗将非常巨大且远超之前，而移动通信发明的主要目的是可移动性和便携性，所配备电池容量较为有限，因此5G通信网络中对于能耗的降低至关重要[1]。
+为了降低设备能耗，延长终端使用的时间，LTE(Long Term Evolution)系统引入了非连续传输作为终端节能机制并广泛使用[2-4]。其基本思想是利用了传输过程中数据包间歇性到达的特点,使用户设备周期性或系统机制干预的进入半休眠或休眠状态，关闭无线收发电路，即无法收发数据包，待唤醒时再继续工作，如此则可避免过多的能量损耗，进而达到节省功率的目的[5]。根据终端处于发射或是接收状态，非连续传输机制可以分为非连续接收机制(Discontinuous Reception System, DRX)和非连续发射机制(Discontinuous Transmission System, DTX)这两种。其中非连续接收机制的表现尤为突出，被作为重点的研究对象。由于此机制在节省能耗方面表现优异，不仅在LTE 系统中，在5G NR系统中也得以继承并改进使用。在对于能耗较为敏感的通信应用场景中，例如增强机器类通信(enhanced Machine Type Communications, eMTC)及窄带物联网(Narrow Band Internet of Things, NB-IoT)中，都采用了此节能机制[6-8]。
+虽然非连续传输机制带来了节能的大优势，但是此机制同时可能会导致数据包在缓存中的长期滞留，并无法及时传输给接收端，即带来较大的时延问题，从而无法保证用户的服务质量(Quality of Service, QoS)需求。5G会支撑更加丰富复杂的业务需求，面对的业务数量和用户数量也会急剧增加，如果不看重时延带来的影响，用户的服务体验感也会受到严重影响。而且5G中超可靠低时延(ultra Reliable & Low Latency Communication, uRLLC)的场景中，端到端的时延保证则更为重要,如远程医疗和智能交通等[9]。因此，在5G非连续传输机制的背景下，不断优化其性能，同时提高能效并降低时延具有重要的研究意义。
+1.2 当前研究现状
+到目前为止，有很多专家和学者对DRX机制进行了细致的研究。这方面的研究根据业务模型的不同大体上可以分成两类，一类关注于具体的实际业务，如FTP业务、VoIP业务和HTTP业务等，在这些研究中，业务的到达率以及相关参数往往是给定的，研究者主要是对DRX机制的参数进行调整，以找到DRX机制在功耗和性能方面的平衡[10];另外一类则侧重于DRX机制的分析和优化[11][12]，在这一类研究中，研究者往往更加关注DRX机制的分析模型，根据分析模型给出性能指标的解析解，并利用数学工具进行性能指标的优化。这两类研究都有着各自的优劣，前者更加适应于实际的部署，但是适用范围较窄，有较强的局限性，这类方法往往被工业界和标准化方向的研究所采用;后者有着更广的适用范围，并且对以后的研究有着更深的指导意义，但是会在部署方面遇到比较大的阻力，这类方法往往被学术界的研究所采用。
+S.Yang等人较早地给出了UMTS标准下DRX机制的分析模型，利用半马尔可夫链等数学工具对这一机制的性能进行了分析[13]。对该领域的研究产生了较大的影响，后续的研究也往往使用类似的研究方法和数学工具来对DRX机制进行研究分析。K.Wang等人提出了DRX机制的优化策略，这种策略主要是使用一种在线算法来对终端的业务进行预测，并根据预测的结果来调整DRX的相关参数[14][15]。A.T.Koc等人提出了一种使用功率偏好指示信息(PPI power preference indication)来对DRX的配置进行控制的方案，这项方案对激活业务和背景业务的能耗和时延进行了平衡，在保障了节能性能的基础上降低了业务的时延[16]。H.Ramazanali等人在A.T.Koc的基础上进行了进一步研究，将其研究内容推广至周期性业务和稀疏业务[17][18]。L.Zhou等人研究了突发型数据包业务，并研究了DRX周期长度对机制性能的影响[19]。B.Cai等人建立了Nakagami-m信道条件下的DRX分析模型，并提出了一种有较高能量效率的DRX配置[20]。
+
+
+2 研究内容和研究方法
+2.1 主要的研究内容
+2.1.1 ETSI流量模型
+ETSI流量模型是最常用的数据包传入模型。如图2-1所示，假设数据包到达序列由多个分组服务会话(packet service session)组成。每次会话分为一个或多个数据分组呼叫(packet call)。其中，数据分组呼叫的个数设为，服从平均值为的几何分布。在一个数据分组呼叫阶段内，存在个数据包，其中服从平均值为的几何分布。会话间空闲时间，分组呼叫间的空闲时间和数据包间到达时间均遵循指数分布，其均值分别为, 和。为了更直观地说明，表2-1总结展示了上述的ETSI数据包流量模型的主要参数。
+
+图2-1 ESTI数据包到达模型
+
+
+
+
+表2-1 ESTI数据包流量模型参数
+相邻两个数据分组呼叫之间的时间间隔有可能是数据分组间呼叫间空闲时间，也有可能是会话间空闲时间，其概率分别是，。
+2.1.2 DRX机制流程
+在现有的通信系统中，终端的非连续接收流程被RRC(Radio Resource Control)层的相关实体进行管理。终端的RRC状态根据目前是否有活动的会话分成空闲态(RRC-IDLE)、非激活态(RRC- INACTIVE)和连接态(RRC-CONNECTED)。处于这三种RRC状态下时，终端的DRX的流程机制存在一定的区别。空闲态或非激活态下的DRX机制可以认为是连接态下DRX机制的一种特殊情况。
+1、空闲和非激活态下的DRX机制
+如果终端长时间没有数据需要传输时，基站可能会主动释放和终端之间的RRC连接，此时，终端将处于RRC空闲态或非激活态下。此时，终端无法和基站进行正常的上下行数据传输。为了能对基站的寻呼进行响应，终端将会对PDCCH信道进行监听。当终端监听由寻呼无线网络临时标识(P-RNTI)加扰的控制信息时，终端会根据控制信息指示的资源分配以及调制编码格式来获得下行共享信道(PDSCH)中的寻呼消息，如果寻呼消息中包含有自己的终端编号，则终端反馈寻呼响应，并准备进行相关的随机接入流程。空闲态下的DRX机制也常常被称为寻呼过程[22]。
+作为一种非连续接收机制，终端并不会一直对PDCCH信道进行监听。终端会周期性的PDCCH信道进行监听，而监听的具体时间点由寻呼帧(PF)和寻呼机会(PO)决定[24]。其中，PF对应的是无线通信系统中10ms的无线帧。终端的寻呼帧PF可以由以下公式确定：
+
+满足以上公式的SFN所对应的无线帧即为寻呼帧PF。其中，SFN为系统帧号，其由10个比特进行表示，范围从0到1023。在协议中SFN由主系统消息块(MIB Master Information Block)承载并在物理广播信道(PBCH)上进行传输。PBCH信道在时域上占用每个无线帧中子帧0第二个时隙的前4个OFDM 符号，频域上占用6个资源块。MIB使用一种固定的40ms周期的调度，在一个调度周期内，其会重复发送4次，在重复发送的时候，基站会使用固定顺序的4种扰码对信息进行加扰，从而使得终端可以根据PBCH的盲检结果获得本次广播在调度周期内的时间窗口。终端可以从MIB中获得SFN的高8位，并根据本次PBCH在40ms调度周期内的位置来确定后2位的取值，如在第一个无线帧内，则后两位为00，第二个为01，以此类推。表示的是终端的DRX周期或寻呼周期，其单位为无线帧，这一项的值会对这一状态下的能耗和时延产生比较大的影响，该值越大，终端的能耗越低，同时对寻呼消息的反馈越慢。为用于计算PF位置的偏置变量，该变量由终端从接收到的相应的参数中获取。表示一个DRX周期内寻呼帧的个数。为终端的用户识别号，该编号的取值同5G临时移动签名标识(5G-S-TMSI)有关，其计算方式如下式所示：
+					
+当终端根据式2-1确定了寻呼帧PF之后，还需要进行寻呼机会PO的确定。寻呼机会PO可以通过以下公式确定：
+
+其中，为寻呼帧PF对应的寻呼机会的个数。当完成了PF以及PO的确定后，终端会根据PF 和 PO的取值，以及其他相关的系统参数来最终确定进行PDCCH监听的时机。
+2、连接态下的DRX机制
+在DRX机制的流程中，终端会在4种状态间不断进行切换，这4种状态分别为:唤醒状态、激活状态、重传状态以及睡眠状态。终端在这4种状态间的切换将由一系列计时器进行控制。DRX机制中的参数配置和信令会对计时器的启动以及结束产生影响。其中涉及到的参数包括DRX周期时长、唤醒状态时长、激活状态时长、启动延时、重传最小等待时间、启动时隙偏置等。
+在目前的DRX机制中，还涉及到一个短周期的机制，这一机制的应用是可以自由选择的。在配置了短周期的情况下，终端在激活状态结束之后会将自己的DRX周期时长配置为短周期对应的数值，并在短周期循环次数这一参数的控制下保持一定的时间。其流程如图2-2所示。
+
+图2-2 短周期循环次数为３的非连续接收机制流程图
+在终端使用DRX机制的情况下，终端会周期性的被唤醒。在这样的情况下，假设终端一开始处于睡眠状态，此时，终端不会对下行控制信道和下行共享信道进行监听，当终端到达某一时刻后，终端将准备进入唤醒状态，该时刻可以由公式(2-4)进行表述。
+              
+当设备正在使用短周期配置时，其时刻将改为由公式(2-5)表述。
+      
+其中，SFN 为系统帧号， 和分别指是DRX长短周期的周期长度，指的是上文中提到的启动延时，则是数学运算中的取余操作。
+5G系统中引入了多起多结的概念， 时间粒度更细， 且唤醒状态的开始位置不再需要对齐到子帧的开始位置。此时， 在终端到公式所描述的时刻后， 终端还会继续保持睡眠状态， 等待一段时间后才会真正被唤醒， 这段等待时间的长度就是由启动时隙偏置这一参数进行描述。
+当终端处于唤醒状态时，终端会对PDCCH信道进行监听，判断自身是否需要进行业务数据的传输。如果在唤醒状态时长内终端没有接收到相关调度，终端会重新切换至睡眠状态，并等待下一次的唤醒。如果终端在此期间接收到了相关调度，终端将转入激活状态。当终端处于激活状态时，终端一方面会对PDCCH信道进行监听，另一方面也会根据 PDCCH上的调度信息，在PDSCH信道上接收相应的业务数据。终端在激活状态中将维护一个激活状态计时器，当这一计时器的值等同于激活状态时长时，终端将切换至睡眠状态。如果终端在激活状态中接收到了调度信息，这一计时器将会被重置并重新计时。
+短周期是DRX机制中的一个可选配置，终端会在激活状态结束之后使用预先设置好的短周期配置。需要注意的是，如果终端在短周期配置期间接收到调度信息时，终端会重置短周期循环次数相关的计数器，重新进行计数。
+在完成了业务数据的接收并进行了重传指示的反馈后，终端会进行重传计时，这一部分的时长由重传最小等待时长这一参数进行控制。在计时结束后，如果终端没有收到延迟知识，终端将会被唤醒并切换至重传状态。当终端处于重传状态时，终端会对相关的调度信息和数据进行接收。这一状态的持续时间由重传最大持续时间这一参数进行控制。在重传状态结束后，终端将重新进入睡眠状态。
+当终端处于重传状态时，如果没有接收到新传达的业务调度，就算终端接收到了对重传业务的调度，终端也不会进入激活状态。反之，只要终端接收到了新传达的业务调度，终端将切换至激活状态并进行相关流程。
+从数学的角度上来说，DRX机制可以认为是终端不同状态之间的相互转换。可以使用半马尔可夫链这一数学工具来对这一机制进行理论分析。图2-3给出了一种终端的状态转移模型。需要说明的是，这一状态转移模型并非唯一，下图中给出的状态转移模型主要是依照协议中终端的实际状态进行划分，在实际的理论分析过程中，还可以根据终端的周期状态情况如长周期，短周期等进行划分。
+
+图2-3 DRX机制下的终端状态转移
+当确定了终端的状态转移后，可以根据状态之间的转移矩阵求出终端在处于稳态时候，各个状态的概率，此时，各个状态的保持时间并不相同，还需要根据业务的相关特性得到不同状态的平均保持时间。根据这两项数据，可以得到不同状态的时间占比，从而得到如功率节省因子等指标。
+2.2 拟采用研究方法
+2.2.1 MDP方法 
+MDP，马尔科夫决策过程是一个随机过程，该随机过程中每个状态的转移都满足马尔科夫性，并且状态转移概率包含动作和上一个状态。主要由有限状态集合，有限动作集合，状态转移概率，折扣因子γ以及回报（奖励）函数组成。
+（1）马尔科夫链（Markov Chain）即马尔可夫过程，是一种特殊的随机过程——具备马尔可夫性的随机过程。如果满足，即具备了马尔可夫性。简单来说，和之间存在关系，和以前的时刻的没有关系，即只和“最近的状态” 有关系。
+（2）状态空间模型（State Space Model）使指马尔可夫链+观测变量，如图2-4所示为马尔可夫链，， 观测变量，以为例，只和有关和，无关。
+
+图2-4 MDP下的状态空间模型
+（3）马尔可夫奖励过程（Markov Reward Process），如图2-5所示，马尔可夫链+奖励有可能是正的，也有可能是负的，有可能多，有可能少，总之从状态到状态，会有一个奖励。
+
+图2-5 MDP下的马尔可夫奖励过程
+（4）马尔可夫决策过程（Markov Decision Process），即马尔可夫奖励过程的基础上加上 动作，用来表示某一个时刻的状态。表示在某一个状态时候的行为，这个行为一定是基于某个状态而言的，假设在时刻的状态为此时的动作记作。如2-6所示，从状态经过到状态，获得的奖励一般记作。
+
+图2-6 MDP下的马尔可夫决策过程
+（5）MDP是一个动态的过程，由此，引出动态函数。如图2-7所示，状态到状态的过程，用户从发出动作，使得状态转移到状态，并从状态得到一个的奖励。
+
+图2-7 MDP的动态过程
+2.2.2 MDP在DRX中应用 
+终端的状态可划分为四种，即RRC_Idle状态下的寻呼休眠以及 RRC_Connected 状态下的长、短周期休眠和监听状态。其中只有监听状态处于高能耗状态，其余状态则为低能耗省电状态。经多数学者和商用公司研究，非连续接收机制的研究一般采用MDP方法。如图2-8所示，为半马尔科夫状态切换。
+
+图2-8 半马尔科夫状态切换
+其中，处于监听状态的用户终端，还可以分为有数据包传输和虽然被唤醒但无数据包传输的两个状态。分别用，，，表示终端处于监听并有数据传输状态、DRX监听但无数据传输仅被唤醒状态、短周期休眠状态、长周期休眠状态这四种，用表示从到的状态转移概率。状态转移主要发生以下四种场景中:
+1)当缓存器为空且没有新的数据包到达接收端时，由转移至 ;
+2)当没有数据包到达接收端且超时，由转移至;
+3)当没有数据包到达接收端且超时，由转移至;
+4)当终端接收到数据包到达信号的指示时,无论处于任何状态都由转移至 。
+对于进入长周期状态的用户终端，若在长周期的唤醒状态并无数据包到达需要处理,那么就会一直处于长周期的状态,直至监听到数据包才转为短周期状态。用P表示状态转移矩阵，则为:
+                          
+在传统非连续接收系统的周期中，On duration timer唤醒状态在每一个DRX周期的开始阶段运行。此时便是UE周期性监听下行物理控制信道子帧的时间，在这段时间里，UE处理之前滞留的数据包或接收新数据包。Inactivity timer定时器为接收到子帧则触发，开始计时延长UE 唤醒时间，每当接收到子帧则重新触发计时，若失效则进入睡眠状态。DRX同时是长周期短周期配合应用的，UE首先会进入短周期并开始计时短周期时长,短周期的应用可以避免过长的发包延时问题，在每个周期开始阶段都为On duration timer唤醒状态，UE开始监听下行物理控制信道，如果UE成功接收到控制信道单元译码，则通过下行物理共享信道接收数据，并开启Inactivity timer定时器延长UE唤醒时间。当周期个短周期都无数据接收时，DRX转换进入长周期的计时，若长周期收到发包则下一个周期转换回短周期状态。如果发包到达UE却处于睡眠间隙状态，那么数据包会存储在基站的栈中，继而造成接收延时的情况。
+3 实验环境与条件
+（1）实验环境配置
+本课题所使用的软件基于MATLAB和python平台，其软件平台分别为MATLAB R2020a版本，基于PyCharm环境的Python版本3.10。
+（2）评估标准设置
+①设备功耗：设备的平均功率由设备在仿真过程中消耗的总能量除以仿真总时间得到。总能量的计算涉及到三个部分，即终端处于不同状态下的能量消耗、终端状态转换所带来的额外能量消耗以及监听信令时带来的额外能量消耗。平均功率的计算可由如下公式进行表示。
+                                                                                      
+其中，不同的功率等级对应着不同的相对瞬时功率。用表示终端处于不同功率等级下的总时长，代表终端处于不同功率等级时的相对瞬时功率，下标表示不同的终端功率等级。则终端因状态持续所导致的能量消耗可以用式 3-2 进行表示。
+
+	当终端从睡眠状态中被唤醒时，终端需要额外的能量来对相关的接收解调模块进行加电激活。从不同等级的睡眠状态中唤醒时，终端所需要的额外能量也有所不同。当不引入信令的时候，因状态转换所带来的额外能量消耗可以由如下公式进行表示。其中，为在仿真过程中，终端从睡眠状态中被唤醒的总次数。
+
+如上文所述，信令的引入会使得终端需要在背景业务窗期间进行节能信令的监听并完成相关的背景业务。考虑到目前节能信令是基于PDCCH来实现的，信令监听额外能量将可以由式3-4进行表示。
+                            
+其中，表示终端在背景业务窗期间的瞬时功耗，表示终端在仿真中处于背景业务窗内的总时长。
+②平均时延：
+在仿真中，业务包时延是从业务包需要被传输开始，一直到用户成功接收该业务包的时间长度。如果用指代平均业务包时延，则可以用下式进行表示。其中，为仿真中业务包的总个数，代表第个业务包因终端睡眠而产生的等待时延。代表第个业务包的传输时延。
+
+就FTP业务而言，会有4000个左右的业务包参与进计算过程中，认为得到的结果可以反映这一机制的一般时延性能。
+
+
+4 研究最终目标及创新点
+4.1 最终研究目标
+5G系统提出了三大应用场景：增强移动宽带场景、高可靠低时延场景和大规模机器类通信场景。这三种场景分别为不同的业务和需求提供支持，增强移动宽带场景主要针对的是如超高清视频、虚拟现实等有着较高速率传输需求的业务；高可靠低时延场景主要针对的是如自动驾驶、远程医疗等一些有着较高时延敏感性或会起到关键作用的业务；而大规模机器类通信场景则主要面对的是未来工业物联网乃至工业互联网中会涉及到高密度机器设备之间的通信业务。为了满足用户的性能需求，这些应用场景中引入了大量的新方案和机制, 如更大的带宽、更细的时间调度粒度等。这些新方案和机制的引入确实能为系统带来更好的性能，但同时也使得终端的能耗大幅度上涨。DRX机制是一种重要解决方案，通过此机制在保证用户时延需求的情况下，降低终端的功耗，使电池保持更长的待机时间。
+在5G NR系统中，DRX机制也会延续使用并不断改进，而功耗和时延则是最大难题。应用MDP的思想，考虑将欧洲电信标准协会（ETSI）提出的数据包流量模型作为网络流量数据包传入模型，对DRX机制下状态和状态转移关系建立状态转移模型，并建立状态转移功耗与延迟的模型，通过模型分析终端优化的可能性。提出确切的终端优化方法，分析仿真结果中功耗、延迟、电池寿命等性能指标，并与传统DRX系统进行对比。
+4.2 研究创新点
+（1）考虑将空闲和非激活态下的DRX机制与连接态下的DRX机制结合一起，创建出状态更多的马尔科夫链，使得DRX模型更加完善。
+（2）目前大多数学者对DRX研究，应用MDP方法时，只涉及到转移矩阵与平衡方程稳态分布，并未涉及到后面的策略与奖励。考虑对DRX模型进行更好的算法优化，使得终端优化效果最优。
+
+5 预计问题及解决措施
+5.1 可能遇到的问题
+（1）MDP中状态与动作设置
+MDP中第一步是建立不同的状态与动作，选择不同状态、动作，对下面的结果会造成不同的影响。DRX根据唤醒与休眠两种情况，可以更加细分出不同状态，在不同的状态上可以加上不同的动作，状态与动作设置过少，对终端节能作用不大，而状态与动作过多，会造成资源不必要浪费。
+（2）平衡方程的建立
+由于平衡方程中涉及到大量定时器参数，不同状态运用到不同的定时器，平衡方程中对定时器运用错误，会造成DRX机制出现功耗过大与延迟时间变长等性能问题，从而不利于设备终端的节能优化。
+（3）MDP中策略与奖励的优化
+奖励是针对每一个状态，环境会在下一个状态直接给予一个数值回馈，表示奖励函数。策略是给定一个状态，经过处理，总能产生唯一操作。设计出最佳的奖励与策略，会使MDP发挥最大的作用，进而DRX模型得到更好的优化，使终端节能有更好的效果。
+5.2 解决的方法和措施
+（1）合理设置MDP中的状态和动作
+参考大量文献，根据DRX的活跃与休眠情况，一般设置MDP中的状态为4-8种较为合理，并为每一个状态加上相应的动作。将活跃情况设置为单独一种，对休眠情况进行更加详细的划分与设置，从而使终端的节能达到最佳。
+（2）建立正确的平衡方程
+定时器涉及drx-Inactivity Timer定时器，drx ShortCycle Timer定时器，drxlongCycle Timer定时器等，通过阅读大量文献，在建立平衡方程时，准确使用各类定时器的参数，创建性能更好的DRX模型，对终端节能进行优化。
+（3）设计最佳的MDP中策略与奖励
+对状态中的时延和功耗，进行策略优化函数。算法进行多次迭代，生成决策，使得策略更新，得到奖励。多次进行参数测试，进行性能分析，从而选择最佳的策略与奖励。使得终端省电效果最好，保持更长时间的待机。
+5.3 课题工作计划
+2023.05～2023.11     查阅国内外文献资料，了解并掌握课题的国内外研究现状和发展动态，学习非连续接收和马尔可夫决策过程的基本理论知识，了解其实际应用，并撰写开题报告。
+2023.12～2024.03     结合ETSI流量模型，完成DRX机制模型的构建。
+2024.04～2024.06     在已有的DRX机制模型上，结合信令的作用，高效的使DRX系统增加睡眠时间或是及时监听数据包，实现更优的系统，对终端节能进一步优化。
+2024.07～2024.12     通过对比不同数据，对设备终端的功耗与延迟等性能进行分析，完成一篇期刊论文的撰写。
+2025.01～2025.04     撰写毕业论文，准备毕业答辩。
+参考文献
+A. Karmokar and A. Anpalagan,“Green Computing and Communication Techniques for Future Wireless Systems and Networks,”in IEEE Potentials, vol.32,no. 4, pp.38-42, July- Aug.2013. 
+Han C, Harrould T, Armour S, Krikidis I, Videv S, Grant P M, Haas H, Thompson J S, Ku I,Wang CX.Green Radio: Radio Techniques to Enable Energy-Efficient Wireless Networks [J]. IEEE Transactions on Vehicular Technology, 2000, 49(3):1029-1040..
+Cheng W,ZhangX,Zhang H. Statistical-QoS Driven Energy-Efficiency Optimization Over Green 5G Mobile Wireless Networks[J]. IEEE Journal on Selected Areas in Communications,2016,34(12):3092-3107.
+Wang K, Li X, Ji H and DuX. Modeling and Optimizing the LTE Discontinuous Reception Mechanism Under Self-Similar Traffic[J]. IEEE Transactions on Vehicular Technology,2016,65(7):5595-5610.
+Salkintzis A K, Chamzas C . Performance analysis of a downlink MAC protocol with power-saving support[J]. IEEE Transactions on Vehicular Technology, 2000, 49(3):1029-1040.
+Koc, Ali T, Jha, et al. Device Power Saving and Latency Optimization in LTE-A Networks Through DRX Configuration[J]. Wireless Communications, 2014.
+Polignano M ，Vinella D,Laselva D, et al. Power Savings and QoS Impact for VoIP Application with DRX/DTX Feature in LTE[C]// 2011 IEEE 73dVehicular Technology Conference (VTC Spring).IEEE, 2011.
+S. C. Jha,A.T. Koç and R.Vannithamby,“Optimization of Discontinuous Reception (DRX) for Mobile Internet Applications over LTE,”2012 IEEE Vehicular Technology Conference(VTC Fall), Quebec City, QC, Canada, 2012,pp.1-5. 
+Series M. Framework and overall objectives of the future development of IMT-2000 and systems beyond IMT-2000[J]. Recommendation ITU-R M. 1645, 2003. 
+Samsung, Evaluation Methodology for UE power saving:R1-1813010[R], 3GPP,2018.
+S. C. Jha,A. T. Koç and R. Vannithamby, Optimization of Discontinuous Reception (DRX) for Mobile Internet Applications over LTE[A]，//2012IEEEVehicular Technology Conference (VTC Fall)[C], Piscataway: IEEE Press, 2012: 1-5.
+S. Jin and D. Qiao, Numerical Analysis of the Power Saving in 3GPP LTE Advanced Wireless Networks[J], IEEE Transactions on Vehicular Technology, 2012, 61(4): 1779-1785.
+S.Yang, S.Yan and H.Hung, Modeling UMTS Power Saving with Bursty Packet Data Traffic, IEEE Transactions on Mobile Computing[J], 2007, 6(12): 1398-1409.
+K.Wang,X. Li,H. Ji and X. Du, Optimizing the LTE Discontinuous Reception Mechanism Under Self-Similar Traffic[J], IEEE Transactions on Vehicular Technology, 2015, 64(12):5904-5918.
+K. Wang, X. Li, H. Ji and X. Du, Modeling and Optimizing the LTE Discontinuous Reception Mechanism Under Self-Similar Traffic[J], IEEE Transactions on Vehicular Technology, 2016, 65(7): 5595-5610.
+A. T. Koc, S. C. Jha, R. Vannithamby and M. Torlak, Device Power Saving and Latency Optimization in LTE-A Networks Through DRX Configuration[J], IEEE Transactions on Wireless Communications, 2014, 13(5): 2614-2625. 
+H. Ramazanali and A. Vinel, Tuning of LTE/LTE-A DRXparameters[A], //IEEE 21st International Workshop on Computer Aided Modelling and Design of Communication Links and Networks (CAMAD)[C], Piscataway: IEEE Press, 2016:95-100. 
+H. Ramazanali and A. Vinel, Performance Evaluation of LTE/LTE-A DRX: A Markovian Approach[J], IEEE Internet of Things Journal,2015, 3(3): 386-397. 
+L. Zhou, H.Xu, H. Tian, Y. Gao, L. Du and L. Chen, Performance Analysis of Power Saving Mechanism with Adjustable DRX Cycles in 3GPP LTE[A], //IEEE 68th Vehicular Technology Conference[C], Piscataway: IEEE Press, 2008: 1-5. 
+B. Cai, Y. Chen and I. Darwazeh, Analyzing Energy Efficiency for IoT Devices with DRX Capability and Poisson Arrivals[A]， //26th International Conference on Telecommunications (ICT)[C], Piscataway: IEEE Press, 2019: 254-259. 
+陈发堂,吴峰.5G毫米波通信中基于波束赋形的节能机制[J].光通信研究,2021(05):73-78.DOI:10.13756/j.gtxyj.2021.05.012. 
+3GPP. User Equipment(UE) procedures in Idle mode and RRC Inactive state (Release 16):TS 38.304 V16.3.0[S],2020..
+王华华,李鹏飞,杨夏等.基于5G通信的混合非连续接收算法[J].南京邮电大学学报(自然科学版),2022,42(06):19-26.DOI:10.14132/j.cnki.1673-5439.2022.06.003.
+王理惠,靳浩,李勇,彭木根.LTE系统中的功率节省机制一一非连续接收[J].数据通信，2013(05):35-40. 
+ROSTAMIS，HEISKAK，PUCHKOO，etal．Novel wake-up scheme for energy-efficient low-latency mobile devices in 5G networks [J]. IEEE Transactions on Mobile Computing,2021，20(4):1511-1528.
+MAHESHWARI M K, AGIWAL M， SAXENA N，	et al. Directional discontinuous reception ( DDRX) for mmWave enabled 5G communications [J]. IEEE Transac- tions on Mobile Computing,2019，18(10):2330-2343.
+WU J Y， YANG B， WANG L，et al. Adaptive DRX method for MTC device energy saving by using a machine learning algorithm in an MEC framework [J] . IEEE Ac- cess，2021，9:10548-10560.
+高岭,陈艳,王海等.基于马尔科夫链的自适应DRX优化机制[J].东南大学学报(自然科学版),2017,47(05):873-878.
+ZHOU J H， FENG G， YUM T S P，et al. Online	learning-based discontinuous reception (DRX) for ma- chine-type comm17unications [J] . IEEE Internet of Things Journal，2019，6(3):5550-5561.
+ MORADI F, FITZGERALD E，LANDFELDT B.Modeling DRX for D2D communication[J] . IEEE Internet of Things Journal，2021，8(4):2574-2584.
+NAFEA H B，SALLAM M M，ZAKI F W.Study of DRX	 sleep mode performance on virtual base station energy saving in 5G networks [J]. Wireless Personal Communica- tions，2021，118(4):3251-3270.
+沈爱国,郑新旺,叶秋波等.基于波束标记的M2M业务建模及性能优化[J].集美大学学报(自然科学版),2020,25(06):475-480.DOI:10.19715/j.jmuzr.2020.06.11.

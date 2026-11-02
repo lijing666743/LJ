@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-11-01T02:41:19.615886+00:00",
+  "automation_id": "automation",
+  "kind": "heartbeat",
+  "rrule": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=0;BYSECOND=0",
+  "target_thread_id": "01a1663e-179d-7fa0-a52f-9789fb04f5c6",
+  "prompt_sha256": "cc22c7d242afb5b129dec69c1d6e46eeb5c3f177519e567a48a3e4b69ae1fa30",
+  "recovery_native_session_id": 68717,
+  "off43_conditions_preserved": true
+}

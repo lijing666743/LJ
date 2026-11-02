@@ -1,0 +1,27 @@
+{
+  "schema": "shared_development_independent_audit.v1",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-10-23T04:45:21.796104+00:00",
+  "original_and_shared_raw_record_count": 80,
+  "fixed_baseline_exact_matches": 30,
+  "shared_completed": {
+    "4000": 81,
+    "8000": 374
+  },
+  "original_D_completed": {
+    "4000": 43,
+    "8000": 352
+  },
+  "checks": [
+    "raw metrics pooled recomputation",
+    "task/energy/reward conservation",
+    "per-scene external traces",
+    "fixed baseline metrics/actions/invariants",
+    "original9 source fingerprints",
+    "shared5 training artifact fingerprints",
+    "evaluation source fingerprints",
+    "shared checkpoint byte hashes",
+    "comparison CSV cells"
+  ],
+  "claim_boundary": "Single-training-seed early development evidence; no final architecture superiority claim"
+}

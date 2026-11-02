@@ -17,14 +17,16 @@ import numpy as np
 import torch
 
 from ..artifacts import atomic_write_bytes_group
-from ..config import RunConfig, require_formal_rl_enabled
+from ..config import RunConfig, _construct_run_config, require_formal_rl_enabled
 from ..env.environment import U2UMECEnvironment
 from ..env.randomness import derive_training_episode_seed, make_rng
 from .ca_gat_mappo import ActorObservationTensorizer, CentralizedStateTensorizer, stack_actor_time
 from .factorized_gat_qmix import (
     ACTOR_EDGE_TRANSFORM, CPU_UTILITY_CONTRACT, EXPLORATION_CONTRACT, METHOD_ID, QMIX_METHOD_IDS, validate_qmix_config,
 )
-from .qmix_replay import QMIXLearner, ReplaySequence, SequenceReplay
+from .qmix_replay import (QMIXLearner, ReplaySequence, SequenceReplay, optimizer_contract,
+                          optimizer_parameter_groups, validate_optimizer_checkpoint,
+                          LEGACY_OPTIMIZER_MODE)
 from .qmix_targets import LEARNING_TARGET_CONTRACT, TD_LAMBDA
 from .qmix_recurrent import RECURRENT_CONTEXT_CONTRACT
 
@@ -38,6 +40,7 @@ def implementation_fingerprints():
     sources += [root / "src/models" / name for name in (
         "factorized_gat_qmix.py", "qmix_replay.py", "qmix_targets.py", "qmix_recurrent.py", "qmix_trainer.py", "ca_gat_mappo.py",
         "c_feature_qmix_agent.py", "c_feature_qmix_credit.py", "c_feature_qmix_collection.py",
+        "c_feature_qmix_shared.py",
         "route_physical_relations.py", "route_candidates.py", "unified_route.py", "integrated_scheduler.py",
         "route_task_credit.py", "tx_paired_shadow.py")]
     sources += [root / "src/evaluation/tx_paired_shadow_pilot.py", root / "src/evaluation/route_oracle.py"]
@@ -63,11 +66,20 @@ def checkpoint_bytes(payload):
     return stream.getvalue()
 
 
-def matched_contract(method_id):
+def matched_contract(method_id, backbone_mode="dual_private_v1", route_event_mode="event_q_on_v1",
+                     tx_pair_mode="paired_q_on_v1", responsibility_mode="responsibility_td_on_v1"):
     if method_id!="c_feature_credit_qmix":return {}
     from .c_feature_qmix_agent import ARCHITECTURE_CONTRACT
-    from .c_feature_qmix_credit import CREDIT_CONTRACT
-    return {"architecture":copy.deepcopy(ARCHITECTURE_CONTRACT),"credit":copy.deepcopy(CREDIT_CONTRACT),
+    from .c_feature_qmix_credit import credit_contract
+    architecture = ARCHITECTURE_CONTRACT
+    if backbone_mode == "shared_single_v1":
+        from .c_feature_qmix_shared import SHARED_ARCHITECTURE_CONTRACT
+        architecture = SHARED_ARCHITECTURE_CONTRACT
+    elif backbone_mode != "dual_private_v1":
+        raise ValueError("unsupported C-feature QMIX backbone contract")
+    if tx_pair_mode == "paired_q_off_v1" and backbone_mode != "dual_private_v1":
+        raise ValueError("TX pair supervision-only treatment requires dual-private architecture")
+    return {"architecture":copy.deepcopy(architecture),"credit":credit_contract(route_event_mode, tx_pair_mode, responsibility_mode),
             "cpu_utility":{"kind":"C_joint_atom_scores_positive_frequency_last_chance_gate_v1"},
             "actor_edge_transform":"C_raw_graph_edges_v1",
             "learning_target":"double_q_responsibility_task_paired_aux_context128_lambda095_v1",
@@ -79,7 +91,39 @@ def matched_contract(method_id):
 def validate_checkpoint_contract(data):
     expected={"actor_edge_transform":ACTOR_EDGE_TRANSFORM,"learning_target":LEARNING_TARGET_CONTRACT,
               "recurrent_context":RECURRENT_CONTEXT_CONTRACT,"exploration":EXPLORATION_CONTRACT,"cpu_utility":CPU_UTILITY_CONTRACT}
-    expected.update(matched_contract(data.get("method_id")))
+    backbone_mode = data.get("config_snapshot", {}).get("training", {}).get("qmix", {}).get(
+        "c_feature_backbone_mode", "dual_private_v1")
+    route_event_mode = data.get("config_snapshot", {}).get("training", {}).get("qmix", {}).get(
+        "route_event_supervision_mode", "event_q_on_v1")
+    if data.get("route_event_supervision_mode", "event_q_on_v1") != route_event_mode:
+        raise ValueError("QMIX checkpoint Route event supervision marker differs from its source configuration")
+    tx_pair_mode = data.get("config_snapshot", {}).get("training", {}).get("qmix", {}).get(
+        "tx_pair_supervision_mode", "paired_q_on_v1")
+    if data.get("tx_pair_supervision_mode", "paired_q_on_v1") != tx_pair_mode:
+        raise ValueError("QMIX checkpoint TX pair supervision marker differs from its source configuration")
+    responsibility_mode = data.get("config_snapshot", {}).get("training", {}).get("qmix", {}).get(
+        "responsibility_td_supervision_mode", "responsibility_td_on_v1")
+    if data.get("responsibility_td_supervision_mode", "responsibility_td_on_v1") != responsibility_mode:
+        raise ValueError("QMIX checkpoint responsibility TD supervision marker differs from its source configuration")
+    expected.update(matched_contract(data.get("method_id"), backbone_mode, route_event_mode, tx_pair_mode, responsibility_mode))
+    optimizer_mode = data.get("config_snapshot", {}).get("training", {}).get("qmix", {}).get(
+        "c_feature_optimizer_mode", LEGACY_OPTIMIZER_MODE)
+    if responsibility_mode == "responsibility_td_off_v1" and (
+            data.get("method_id") != "c_feature_credit_qmix" or optimizer_mode != LEGACY_OPTIMIZER_MODE):
+        raise ValueError("responsibility TD-only treatment requires C-feature QMIX and legacy LR")
+    if responsibility_mode == "uniform_td_on_v1" and (
+            data.get("method_id") != "c_feature_credit_qmix" or backbone_mode != "shared_single_v1"
+            or optimizer_mode != LEGACY_OPTIMIZER_MODE):
+        raise ValueError("uniform auxiliary TD requires Shared C-feature QMIX and legacy LR")
+    if tx_pair_mode == "paired_q_off_v1" and (
+            data.get("method_id") != "c_feature_credit_qmix" or optimizer_mode != LEGACY_OPTIMIZER_MODE):
+        raise ValueError("TX pair supervision-only treatment requires C-feature QMIX and legacy LR")
+    if optimizer_mode != LEGACY_OPTIMIZER_MODE:
+        config = _construct_run_config({key: value for key, value in data["config_snapshot"].items()
+                                        if key != "_metadata"})
+        expected["optimizer_partition"] = optimizer_contract(config)
+    elif "optimizer_partition" in data.get("implementation_contract", {}):
+        raise ValueError("QMIX checkpoint optimizer mode differs from its source configuration")
     labels={"actor_edge_transform":"actor edge transform","learning_target":"learning target",
             "recurrent_context":"recurrent context","cpu_utility":"CPU utility"}
     for key,value in expected.items():
@@ -123,7 +167,7 @@ class QMIXTrainer:
         self.credit_collection_state={"window":-1,"selected":[],"spent":0,"total_shadow_steps":0,"pair_count":0}
 
     def payload(self, kind):
-        return {
+        result = {
             "schema": CHECKPOINT_SCHEMA, "method_id": self.config.method_id,
             "kind": kind, "config_hash": self.config.config_hash,
             "implementation_source_sha256": implementation_fingerprints(),
@@ -146,7 +190,10 @@ class QMIXTrainer:
                 "mixer_state_transform": "signed_log1p_then_stateless_layer_norm",
                 "actor_edge_transform": ACTOR_EDGE_TRANSFORM,
                 "exploration": copy.deepcopy(EXPLORATION_CONTRACT),
-                **matched_contract(self.config.method_id),
+                **matched_contract(self.config.method_id, self.config.training.qmix.c_feature_backbone_mode,
+                                   self.config.training.qmix.route_event_supervision_mode,
+                                   self.config.training.qmix.tx_pair_supervision_mode,
+                                   self.config.training.qmix.responsibility_td_supervision_mode),
             },
             "runtime": {"torch": str(torch.__version__), "device": str(self.device)},
             "online": self.learner.online.state_dict(),
@@ -159,6 +206,20 @@ class QMIXTrainer:
             "update_count": self.learner.updates,
             "episodes": copy.deepcopy(self.episodes), "updates": copy.deepcopy(self.updates),
         }
+        partition = optimizer_contract(self.config)
+        if partition is not None:
+            result["implementation_contract"]["optimizer_partition"] = partition
+            result["optimizer_parameter_groups"] = optimizer_parameter_groups(self.learner)
+        if self.config.training.qmix.route_event_supervision_mode == "event_q_off_v1":
+            result["route_event_supervision_mode"] = "event_q_off_v1"
+            result["optimizer_parameter_groups"] = optimizer_parameter_groups(self.learner)
+        if self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+            result["tx_pair_supervision_mode"] = "paired_q_off_v1"
+            result["optimizer_parameter_groups"] = optimizer_parameter_groups(self.learner)
+        if self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+            result["responsibility_td_supervision_mode"] = self.config.training.qmix.responsibility_td_supervision_mode
+            result["optimizer_parameter_groups"] = optimizer_parameter_groups(self.learner)
+        return result
 
     def restore(self, path):
         data = load_checkpoint(path)
@@ -168,6 +229,7 @@ class QMIXTrainer:
             raise ValueError("exact resume requires matching device and torch runtime")
         if data["steps"] != data["next_episode"] * self.config.environment.episode_horizon:
             raise ValueError("checkpoint is not at a complete episode boundary")
+        validate_optimizer_checkpoint(self.learner, data)
         self.learner.online.load_state_dict(data["online"], strict=True)
         self.learner.target.load_state_dict(data["target"], strict=True)
         self.learner.optimizer.load_state_dict(data["optimizer"])
@@ -183,6 +245,12 @@ class QMIXTrainer:
         limit = q.max_training_episodes if stop_after_episodes is None else stop_after_episodes
         if not self.next_episode < limit <= q.max_training_episodes:
             raise ValueError("training episode limit must advance within the configured budget")
+        partition = optimizer_contract(self.config)
+        if partition is not None:
+            compact = [{key: value for key, value in group.items() if key != "parameter_names"}
+                       for group in optimizer_parameter_groups(self.learner)]
+            print("QMIX optimizer " + json.dumps({"mode": q.c_feature_optimizer_mode,
+                                                  "groups": compact}), flush=True)
         checkpoint_dir = Path(self.config.artifact_paths()["checkpoint_directory"])
         if write_checkpoints:
             targets = [checkpoint_dir / ("final.pt" if step == q.max_training_environment_steps else f"step_{step:06d}.pt")
@@ -282,10 +350,40 @@ class QMIXTrainer:
                    "exploration_agent_decisions": exploration_agent_decisions,
                    "greedy_agent_decisions": greedy_agent_decisions}
             if credit_collector is not None:
-                row.update(shadow_steps=self.credit_collection_state["total_shadow_steps"],
+                row.update(c_feature_backbone_mode=self.config.training.qmix.c_feature_backbone_mode,
+                           shadow_steps=self.credit_collection_state["total_shadow_steps"],
                            paired_labels=self.credit_collection_state["pair_count"])
                 for key in ("team_td_loss","responsibility_loss","route_event_loss","task_value_loss","tx_pair_loss"):
                     row[key]=None if not episode_updates else sum(update[key] for update in episode_updates)/len(episode_updates)
+            if partition is not None:
+                row.update(c_feature_optimizer_mode=q.c_feature_optimizer_mode,
+                           route_encoder_learning_rate=self.learner.optimizer.param_groups[0]["lr"],
+                           route_head_learning_rate=self.learner.optimizer.param_groups[1]["lr"])
+            if q.route_event_supervision_mode == "event_q_off_v1":
+                row.update(route_event_supervision_mode=q.route_event_supervision_mode,
+                    route_event_supervision_coefficient=0.,
+                    route_event_optimized_loss=None if not episode_updates else sum(
+                        update["route_event_optimized_loss"] for update in episode_updates)/len(episode_updates),
+                    route_event_label_samples=sum(update["route_credit_samples"] for update in episode_updates),
+                    route_event_applied_samples=sum(update["route_event_applied_samples"] for update in episode_updates))
+            if q.tx_pair_supervision_mode == "paired_q_off_v1":
+                row.update(tx_pair_supervision_mode=q.tx_pair_supervision_mode,
+                    tx_pair_supervision_coefficient=0.,
+                    tx_pair_optimized_loss=0.,
+                    tx_pair_label_samples=sum(update["tx_pair_samples"] for update in episode_updates),
+                    tx_pair_applied_samples=sum(update["tx_pair_applied_samples"] for update in episode_updates))
+            if q.responsibility_td_supervision_mode == "responsibility_td_off_v1":
+                row.update(responsibility_td_supervision_mode=q.responsibility_td_supervision_mode,
+                    responsibility_supervision_coefficient=0., responsibility_optimized_loss=0.,
+                    responsibility_label_samples=sum(update["responsibility_label_samples"] for update in episode_updates),
+                    responsibility_applied_samples=sum(update["responsibility_applied_samples"] for update in episode_updates))
+            if q.responsibility_td_supervision_mode == "uniform_td_on_v1":
+                row.update(responsibility_td_supervision_mode=q.responsibility_td_supervision_mode,
+                    responsibility_supervision_coefficient=1.,
+                    responsibility_optimized_loss=None if not episode_updates else sum(
+                        update["responsibility_optimized_loss"] for update in episode_updates)/len(episode_updates),
+                    responsibility_label_samples=sum(update["responsibility_label_samples"] for update in episode_updates),
+                    responsibility_applied_samples=sum(update["responsibility_applied_samples"] for update in episode_updates))
             self.episodes.append(row)
             self.next_episode = episode+1
             print(f"epoch={episode+1}/{q.max_training_episodes} steps={self.steps} lr={q.learning_rate:g} eps={row['epsilon']:.4f} loss={loss} reward={total_reward:.5g} done={row['completed']}/{row['generated']}", flush=True)
@@ -308,6 +406,28 @@ def write_training_artifacts(trainer: QMIXTrainer):
         (Path(paths["config_snapshot"]), json.dumps(config.snapshot_dict(), ensure_ascii=False, indent=2).encode("utf-8")),
         (Path(paths["raw_metrics"]), ("\n".join(json.dumps(row, ensure_ascii=False) for row in trainer.episodes)+"\n").encode("utf-8")),
         (Path(paths["aggregate_metrics"]), json.dumps({"schema": "qmix_training.v1", "method_id": config.method_id,
+            "c_feature_backbone_mode": config.training.qmix.c_feature_backbone_mode,
+            **({"c_feature_optimizer_mode": config.training.qmix.c_feature_optimizer_mode,
+                "optimizer_partition": optimizer_contract(config),
+                "optimizer_parameter_groups": optimizer_parameter_groups(trainer.learner)}
+               if optimizer_contract(config) is not None else {}),
+            **({"route_event_supervision_mode": config.training.qmix.route_event_supervision_mode,
+                "credit_contract": matched_contract(config.method_id, config.training.qmix.c_feature_backbone_mode,
+                    config.training.qmix.route_event_supervision_mode)["credit"],
+                "optimizer_parameter_groups": optimizer_parameter_groups(trainer.learner)}
+               if config.training.qmix.route_event_supervision_mode == "event_q_off_v1" else {}),
+            **({"tx_pair_supervision_mode": config.training.qmix.tx_pair_supervision_mode,
+                "credit_contract": matched_contract(config.method_id, config.training.qmix.c_feature_backbone_mode,
+                    config.training.qmix.route_event_supervision_mode,
+                    config.training.qmix.tx_pair_supervision_mode)["credit"],
+                "optimizer_parameter_groups": optimizer_parameter_groups(trainer.learner)}
+               if config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1" else {}),
+            **({"responsibility_td_supervision_mode": config.training.qmix.responsibility_td_supervision_mode,
+                "credit_contract": matched_contract(config.method_id, config.training.qmix.c_feature_backbone_mode,
+                    config.training.qmix.route_event_supervision_mode, config.training.qmix.tx_pair_supervision_mode,
+                    config.training.qmix.responsibility_td_supervision_mode)["credit"],
+                "optimizer_parameter_groups": optimizer_parameter_groups(trainer.learner)}
+               if config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1" else {}),
             "environment_steps": trainer.steps, "optimizer_updates": trainer.learner.updates,
             "episodes": trainer.episodes, "updates": trainer.updates,
             "signal_gate_status": trainer.episodes[-1]["signal_gate_status"],

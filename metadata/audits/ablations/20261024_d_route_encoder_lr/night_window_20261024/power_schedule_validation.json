@@ -1,0 +1,13 @@
+{
+  "schema": "d_lr_night_window_power_schedule.v1",
+  "status": "PASS_WITH_AC_POWER_REQUIRED",
+  "source_command": "powercfg /query SCHEME_CURRENT SUB_SLEEP STANDBYIDLE",
+  "ac_standby_idle_seconds": 0,
+  "dc_standby_idle_seconds": 7200,
+  "battery_status_observed": 2,
+  "battery_percentage_observed": 100,
+  "requires_staying_on_ac_and_awake": true,
+  "global_power_settings_modified": false,
+  "power_requests_query": "UNAVAILABLE_ADMIN_REQUIRED",
+  "claim_boundary": "Read-only power-plan check, not evidence that the future night pause or morning resume has already happened."
+}

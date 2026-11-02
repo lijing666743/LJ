@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-11-01T04:09:28.564992+00:00",
+  "actual_native_engineering_session_id": 94752,
+  "actual_native_exit_code": 0,
+  "actual_tool_completion_observed": true,
+  "tests_passed": 191,
+  "subtests_passed": 5,
+  "source_modified": [
+    "src/training/credit_evidence_validation.py",
+    "src/training/shared_uniform_credit_campaign.py"
+  ],
+  "source_added": [
+    "src/diagnostics/credit_evidence_off43_parity.py",
+    "src/diagnostics/credit_evidence_off43_preflight.py",
+    "src/training/credit_evidence_off43.py",
+    "src/training/credit_evidence_off43_campaign.py"
+  ],
+  "scientific_core_unchanged": true,
+  "old_config_count": 140,
+  "old_five_results_not_re_evaluated": true,
+  "production_artifacts_absent": true,
+  "production_started": false
+}

@@ -1,5 +1,8 @@
 # 身份、审计与历史索引
 
+<!-- navigation-refresh-20261102 -->
+当前实验按[统一目录](../sections/experiments/README.md)查找；最新整理见[清单与核对](cleanup/20261102_repository_cleanup/README.md)。历史身份和科学验收保持原文。
+
 最新导航为 [CURRENT_WORKSPACE_INDEX.json](CURRENT_WORKSPACE_INDEX.json)，当前指标看[实验状态](../docs/results/CURRENT_EXPERIMENT_STATUS.md)。这里的审计不是额外实验结果。当前活动学习方法C/D及退役A/B身份见 [METHOD_CATALOG.json](METHOD_CATALOG.json)。
 
 ## 当前证据

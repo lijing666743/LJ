@@ -1,5 +1,8 @@
 # 结果报告索引
 
+<!-- navigation-refresh-20261102 -->
+最新入口：[全部消融](../../sections/experiments/ablations.md)、[两seed三组责任信用](../../sections/experiments/credit_evidence.md)、[综合比较](../../sections/results/20261102_ALL_ABLATIONS_REVIEW_AND_DECISIONS.md)。下方保留原C/D结果索引。
+
 先看[当前实验状态](CURRENT_EXPERIMENT_STATUS.md)。报告保留原址，原始指标、模型和审计仍沿用原目录。
 
 ## 当前强基线

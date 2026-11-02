@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "retired_files": 72,
+  "retired_logical_bytes": 39062971956,
+  "required_ancestor_finals_preserved": 32,
+  "drive_after": {
+    "total": 242334298112,
+    "used": 160030605312,
+    "free": 82303692800
+  }
+}

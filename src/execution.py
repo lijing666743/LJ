@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from .config import ConfigError
+from .config import CHECKPOINT_KIND_PERIODIC_RESUME, ConfigError, mappo_checkpoint_kind_at
 
 if TYPE_CHECKING:
     from .config import RunConfig
@@ -26,6 +26,7 @@ class ExecutionContext:
     extend_training_budget: bool = False
     verify_replay_against: Path | None = None
     check_resume: bool = False
+    pause_at_step: int | None = None
 
     def __post_init__(self) -> None:
         if self.verify_replay_against is not None:
@@ -84,6 +85,16 @@ def validate_execution_context(
     """Fail fast on incompatible training/evaluation launch instructions."""
 
     resolved = context or ExecutionContext()
+    if resolved.pause_at_step is not None:
+        validate_c_shared_pause_step(config, resolved.pause_at_step)
+        if config.mode != "rl" or config.launch_profile != "rl-formal":
+            raise ConfigError("--pause-at-step requires a formal C shared RL run")
+        if any((resolved.pause_at_periodic, resolved.warm_start_from,
+                resolved.evaluate_from, resolved.evaluation_device,
+                resolved.oracle_probe_states, resolved.oracle_probe_mode,
+                resolved.extend_training_budget, resolved.verify_replay_against,
+                resolved.check_resume)):
+            raise ConfigError("--pause-at-step requires a fresh or same-config C shared run")
     if config.method_id in {"factorized_action_gat_qmix", "c_feature_credit_qmix"} and any((
             resolved.verify_replay_against is not None, resolved.warm_start_from is not None,
             resolved.pause_at_periodic, resolved.oracle_probe_states is not None,
@@ -180,4 +191,17 @@ def validate_execution_context(
     return resolved
 
 
-__all__ = ["ExecutionContext", "validate_execution_context"]
+def validate_c_shared_pause_step(config: "RunConfig", environment_steps: int) -> None:
+    """Permit exact phase stops only for the explicit matched C ablation."""
+
+    if (config.method_id != "ca_gat_mappo"
+            or config.training.mappo.c_feature_backbone_mode != "shared_single_v1"):
+        raise ConfigError("an exact periodic pause requires the C shared-backbone ablation")
+    if (type(environment_steps) is not int or environment_steps <= 0
+            or environment_steps >= config.training.mappo.max_environment_transitions):
+        raise ConfigError("pause step must be a positive integer before final completion")
+    if mappo_checkpoint_kind_at(config, environment_steps) != CHECKPOINT_KIND_PERIODIC_RESUME:
+        raise ConfigError("pause step must be an episode-aligned periodic checkpoint")
+
+
+__all__ = ["ExecutionContext", "validate_execution_context", "validate_c_shared_pause_step"]

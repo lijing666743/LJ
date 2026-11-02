@@ -1,0 +1,294 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-02T02:15:39.015348+00:00",
+  "complete_training_configurations": 10,
+  "complete_training_instances": 17,
+  "accepted_total_factual_steps": 680000,
+  "accepted_training_episodes": 1360,
+  "counts_by_variant": {
+    "C": 3,
+    "D−Responsibility": 1,
+    "D-LR": 1,
+    "D−Event": 1,
+    "Shared−Event": 1,
+    "D-Shared": 2,
+    "D−TX-Pair": 1,
+    "Shared−Responsibility": 2,
+    "Shared+Uniform-TD": 2,
+    "D": 3
+  },
+  "complete_final_models": [
+    {
+      "variant": "C",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 156,
+      "final_path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "db51f0ecfbfdd7f78229c40200320e418cc77a241a9702d351169c1600a6ecba"
+    },
+    {
+      "variant": "C",
+      "training_seed": 43,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 156,
+      "final_path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "01be219ae8e9a190249127aa8d4e6214a712df7cc3189229a5cbf599291b23e1"
+    },
+    {
+      "variant": "C",
+      "training_seed": 44,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 156,
+      "final_path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "b540ac873b2092cc5a23cfd999912eb032694429884e90f6498d34d25fd01269"
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "7adcc87192dce34919ceaefa979be6e464b55c410dd90343a55a6e9786e23f4a"
+    },
+    {
+      "variant": "D-LR",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "0ec59a462ea3dab4b1b695d6e7e1dc4c7269d88d933694e320788d936f4d28b6"
+    },
+    {
+      "variant": "D−Event",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "943a94c8189e88eae39ba59ac533a98fe999d1d4f2f73839f50dd4478f8cd1d8"
+    },
+    {
+      "variant": "Shared−Event",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "763e8e81b07a840779e5ccd22db0a2346b4f473515be7a3482a3e2a092c03f06"
+    },
+    {
+      "variant": "D-Shared",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "41f80d1ffd3bde7988df28e1e1792501aacf69e46d0da484e6a5733b8da4e314"
+    },
+    {
+      "variant": "D−TX-Pair",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "3a789599bfe69880901f194731229dbdb7c6ecbaf85696a8f25c656b6b957480"
+    },
+    {
+      "variant": "Shared−Responsibility",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "aa9e6f4ab8b5f6f73c5d69dbdd9a7a37cb306610df25a3101a15f1f069121243"
+    },
+    {
+      "variant": "Shared+Uniform-TD",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "5962ea253702513c3bb49fdf3e5ff4fd1a3b0358d13849d5e62e19fe45655138"
+    },
+    {
+      "variant": "D-Shared",
+      "training_seed": 43,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "7fc31349d90bf4fb9e7efd1a17db283995507846f98b14d0d210cb8746f07000"
+    },
+    {
+      "variant": "Shared+Uniform-TD",
+      "training_seed": 43,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "7056eda022c7d6564b592db0f6ba6a9823783a574bc852274482e083a81f57d8"
+    },
+    {
+      "variant": "Shared−Responsibility",
+      "training_seed": 43,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "211a5918a560a57f2931df5b593ef1b0d02430c51a38bb388bc232c0ef7ce79b"
+    },
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "7873f2a54acc6f01a058c56aca4f8c39155d34d9fabf83989d79939cb13513f9"
+    },
+    {
+      "variant": "D",
+      "training_seed": 43,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "568aa32910a3dc6d7a99940d9388f28a6c73972d6e309de9764871e70d0e393a"
+    },
+    {
+      "variant": "D",
+      "training_seed": 44,
+      "steps": 40000,
+      "episodes": 80,
+      "optimizer_updates": 1249,
+      "final_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/final.pt",
+      "final_exists": true,
+      "aggregate_path": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/aggregate_metrics.json",
+      "aggregate_sha256": "c04d25cda951df5b86753224b2f4f770114d2147b9e808744efffdbdfb87f4a5"
+    }
+  ],
+  "baseline_checkpoint_rows": 60,
+  "development_ablation_checkpoint_rows": 76,
+  "credit_final_model_rows": 6,
+  "credit_actual_tasks_per_model": 2373,
+  "completed_states": [
+    {
+      "path": "metadata/audits/ablations/20261023_shared_backbone/seed42_40k/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/ablations/20261024_d_route_encoder_lr/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/ablations/20261025_d_route_event/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/ablations/20261026_d_tx_pair/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/ablations/20261027_d_responsibility/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/ablations/20261029_shared_responsibility/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/ablations/20261030_shared_uniform_credit/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/credit_evidence/20261031/run_state.json",
+      "status": "completed"
+    },
+    {
+      "path": "metadata/audits/credit_evidence/20261031_off43/run_state.json",
+      "status": "completed"
+    }
+  ],
+  "partial_C_shared_actual_steps": 15000,
+  "partial_C_shared_last_validated_evaluation_step": 8000,
+  "existing_scientific_hashes_verified": 470,
+  "scientific_hash_mismatches": [],
+  "input_sha256": {
+    "metadata/cleanup/20261102_repository_cleanup/checkpoint_retention_proposal.json": "c3c5055704c876efdfabae7e34fb960ae44652201575a1f7b8a8ec39af0d46e1",
+    "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/aggregate_metrics.json": "db51f0ecfbfdd7f78229c40200320e418cc77a241a9702d351169c1600a6ecba",
+    "logs/C/seed43/40k/ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a/aggregate_metrics.json": "01be219ae8e9a190249127aa8d4e6214a712df7cc3189229a5cbf599291b23e1",
+    "logs/C/seed44/40k/ca_gat_mappo__remote_stress_v2__seed-44__cfg-4e86aa1bef24__git-eb1140cefc4a/aggregate_metrics.json": "b540ac873b2092cc5a23cfd999912eb032694429884e90f6498d34d25fd01269",
+    "logs/ablations/d_responsibility/seed42/d-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a/aggregate_metrics.json": "7adcc87192dce34919ceaefa979be6e464b55c410dd90343a55a6e9786e23f4a",
+    "logs/ablations/d_route_encoder_lr/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a/aggregate_metrics.json": "0ec59a462ea3dab4b1b695d6e7e1dc4c7269d88d933694e320788d936f4d28b6",
+    "logs/ablations/d_route_event/seed42/d-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-2df772193b84__git-eb1140cefc4a/aggregate_metrics.json": "943a94c8189e88eae39ba59ac533a98fe999d1d4f2f73839f50dd4478f8cd1d8",
+    "logs/ablations/d_route_event/seed42/shared-event-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-e6ec5b593c6a__git-eb1140cefc4a/aggregate_metrics.json": "763e8e81b07a840779e5ccd22db0a2346b4f473515be7a3482a3e2a092c03f06",
+    "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/aggregate_metrics.json": "41f80d1ffd3bde7988df28e1e1792501aacf69e46d0da484e6a5733b8da4e314",
+    "logs/ablations/d_tx_pair/seed42/d-tx-pair-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-197c246c656e__git-eb1140cefc4a/aggregate_metrics.json": "3a789599bfe69880901f194731229dbdb7c6ecbaf85696a8f25c656b6b957480",
+    "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/aggregate_metrics.json": "aa9e6f4ab8b5f6f73c5d69dbdd9a7a37cb306610df25a3101a15f1f069121243",
+    "logs/ablations/shared_uniform_credit/seed42/shared-uniform-credit/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-302a3c5d178b__git-eb1140cefc4a/aggregate_metrics.json": "5962ea253702513c3bb49fdf3e5ff4fd1a3b0358d13849d5e62e19fe45655138",
+    "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/aggregate_metrics.json": "7fc31349d90bf4fb9e7efd1a17db283995507846f98b14d0d210cb8746f07000",
+    "logs/credit_evidence/20261031/uniform/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-41702abee0c8__git-eb1140cefc4a/aggregate_metrics.json": "7056eda022c7d6564b592db0f6ba6a9823783a574bc852274482e083a81f57d8",
+    "logs/credit_evidence/20261031_off43/off/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-99f3a284c31f__git-eb1140cefc4a/aggregate_metrics.json": "211a5918a560a57f2931df5b593ef1b0d02430c51a38bb388bc232c0ef7ce79b",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/aggregate_metrics.json": "7873f2a54acc6f01a058c56aca4f8c39155d34d9fabf83989d79939cb13513f9",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/aggregate_metrics.json": "568aa32910a3dc6d7a99940d9388f28a6c73972d6e309de9764871e70d0e393a",
+    "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/aggregate_metrics.json": "c04d25cda951df5b86753224b2f4f770114d2147b9e808744efffdbdfb87f4a5",
+    "dashboard_logs/C_D/stage_report_20261021/progress.csv": "b793ccb16567295021af35a0bf9419bccb8d5276e3adc73d7fa4ce9519e28842",
+    "dashboard_logs/C_D/stage_report_20261021/fixed_40k.csv": "acdabb5459c6aa20ffb5198990c50f71d383d6f0d99d0321b2b4b9a89fff5b74",
+    "dashboard_logs/ablations/review_20261102/development_final40k.csv": "bfb802364287709202bc2d150ab7c8f2a4c985ffe8f54a8514fc36a421cca2f4",
+    "dashboard_logs/ablations/review_20261102/verified_development_checkpoints.csv": "e5a19145d8dbf70f35e2898109d4bd47b236205b01f84d0719af15fd23e8095c",
+    "dashboard_logs/credit_evidence/20261031_off43/Shared_ON_OFF_Uniform_seed42_43_final_40000.csv": "4ffdb7a3b15a058d5142bc396c90cd4e17d91f20303f22a4e69e0f3ea7df608d",
+    "metadata/audits/ablations/20261023_shared_backbone/seed42_40k/run_state.json": "23c026ec0bd964bed6a93bda7f3fa6ef617613a3de9bdee8d0bfdfc33e82037c",
+    "metadata/audits/ablations/20261024_d_route_encoder_lr/run_state.json": "2934a07d10206a865efe3fc866948e5e592979ceca2d0335b604d7c571ce81a9",
+    "metadata/audits/ablations/20261025_d_route_event/run_state.json": "3360267ed312a22c8d7c091c5fa1735e5137208fad15c06e962ac1cd0b1e3951",
+    "metadata/audits/ablations/20261026_d_tx_pair/run_state.json": "c420ea218f68673f6dfecaad4f6a2b3248127b8163ab5bc4e96380cbf13d8606",
+    "metadata/audits/ablations/20261027_d_responsibility/run_state.json": "1ebac8bfd2819df4d255519e49b4c7711e0eab4ccfeb124c05883e74905614c9",
+    "metadata/audits/ablations/20261029_shared_responsibility/run_state.json": "c4901687437297bbb394f4ee44fe8ac9f8462df8d746fa18396d5bf3ac3268d6",
+    "metadata/audits/ablations/20261030_shared_uniform_credit/run_state.json": "43299a60518776c8a7dddec358cdea34bd102950dd173bd4eaf7776329172faf",
+    "metadata/audits/credit_evidence/20261031/run_state.json": "02e7de0254339a4be5278a567f07932dacac1897b51b4933c029386ace671857",
+    "metadata/audits/credit_evidence/20261031_off43/run_state.json": "9f658518b36e73c4d09c2d905d667a3f6876b10fde7b746f5d7bf3222b7f693c",
+    "metadata/audits/ablations/20261024_c_shared_backbone/run_state.json": "b6ddfb0440a20265564463cd2bbf9e0f57566fb116036b85e82896a274ec3ee1",
+    "logs/analysis/ablation_review_20261102/data_validation.json": "d8a5f5b5d8ef081ea1a68aecee36f5872e955b6451c5a9b0695c2bdfac387649"
+  },
+  "document": "sections/results/20261102_EXPERIMENT_INVENTORY_VERIFIED.md",
+  "document_sha256": "6132a64549cd0484f444c5970211a2d7d374b3b012c54caf4ed11ae3eca74566",
+  "scope": "Read saved JSON/CSV and check final-file presence only. No checkpoint loading, training, evaluation, plotting or deletion."
+}

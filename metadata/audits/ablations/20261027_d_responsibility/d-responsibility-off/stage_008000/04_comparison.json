@@ -1,0 +1,104 @@
+{
+  "schema": "d_responsibility_comparison.v1",
+  "status": "PASS",
+  "variant": "d-responsibility-off",
+  "stage_report_step": 8000,
+  "primary_report_step": 40000,
+  "training_seed": 42,
+  "rows": [
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 4000,
+      "generated": 605,
+      "completed": 43,
+      "expired": 512,
+      "truncated": 50,
+      "completion_ratio": 0.07107438016528926,
+      "total_energy_j": 20.283440037015332,
+      "cpu_energy_j": 20.071101651152325,
+      "tx_energy_j": 0.2123383858630023,
+      "energy_per_completed_task_j": 0.47170790783756583,
+      "completed_task_weighted_e2e_delay_s": 0.6283720930232559,
+      "total_reward": -583.9266727306334
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 4000,
+      "generated": 605,
+      "completed": 11,
+      "expired": 542,
+      "truncated": 52,
+      "completion_ratio": 0.01818181818181818,
+      "total_energy_j": 3.487678954398621,
+      "cpu_energy_j": 3.3451029720341827,
+      "tx_energy_j": 0.14257598236443822,
+      "energy_per_completed_task_j": 0.31706172312714737,
+      "completed_task_weighted_e2e_delay_s": 0.6872727272727271,
+      "total_reward": -656.0239679795233
+    },
+    {
+      "variant": "D",
+      "training_seed": 42,
+      "training_steps": 8000,
+      "generated": 605,
+      "completed": 352,
+      "expired": 210,
+      "truncated": 43,
+      "completion_ratio": 0.5818181818181818,
+      "total_energy_j": 160.12935341114445,
+      "cpu_energy_j": 157.52729174066133,
+      "tx_energy_j": 2.602061670483139,
+      "energy_per_completed_task_j": 0.4549129358271149,
+      "completed_task_weighted_e2e_delay_s": 0.4439772727272727,
+      "total_reward": 84.64711586408971
+    },
+    {
+      "variant": "D−Responsibility",
+      "training_seed": 42,
+      "training_steps": 8000,
+      "generated": 605,
+      "completed": 317,
+      "expired": 245,
+      "truncated": 43,
+      "completion_ratio": 0.5239669421487604,
+      "total_energy_j": 143.77151976564025,
+      "cpu_energy_j": 140.54833025610355,
+      "tx_energy_j": 3.2231895095366774,
+      "energy_per_completed_task_j": 0.45353791724176734,
+      "completed_task_weighted_e2e_delay_s": 0.5176656151419559,
+      "total_reward": 7.42811891378099
+    }
+  ],
+  "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\8k\\comparison\\D_DResponsibility_seed42_through_8000.csv",
+  "missing_variants": [],
+  "paired_differences": [
+    {
+      "training_steps": 4000,
+      "direction": "D−Responsibility minus D",
+      "off_minus_on": {
+        "completed": -32,
+        "completion_ratio": -0.05289256198347108,
+        "total_energy_j": -16.79576108261671,
+        "energy_per_completed_task_j": -0.15464618471041847,
+        "completed_task_weighted_e2e_delay_s": 0.05890063424947123
+      },
+      "claim_boundary": "Single training seed; descriptive comparison, no significance claim"
+    },
+    {
+      "training_steps": 8000,
+      "direction": "D−Responsibility minus D",
+      "off_minus_on": {
+        "completed": -35,
+        "completion_ratio": -0.057851239669421406,
+        "total_energy_j": -16.3578336455042,
+        "energy_per_completed_task_j": -0.0013750185853475538,
+        "completed_task_weighted_e2e_delay_s": 0.07368834241468314
+      },
+      "claim_boundary": "Single training seed; descriptive comparison, no significance claim"
+    }
+  ],
+  "reference_sha256": "6534d381eadc20e2fc2a0b743d20dbce9b936f7c48eb7274e74af3b79fd36b56",
+  "claim_boundary": "Single training seed; descriptive off-minus-on differences; fixed40k primary; shadow collection retained; new off-only telemetry cannot recover old on behavior"
+}

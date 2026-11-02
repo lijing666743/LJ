@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "superseded_images_removed": 50,
+  "superseded_image_bytes": 6823971,
+  "old_figure_contracts_moved_unchanged": 3,
+  "empty_directories_removed": 17,
+  "existing_documents_updated": 8,
+  "current_figures": 17,
+  "exports": 51,
+  "original_run_dashboards_and_scientific_paths": "retained at source to preserve receipts/configuration identity"
+}

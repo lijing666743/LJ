@@ -1,0 +1,21 @@
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 107, "seconds": 15.762384899993776}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 9.987250799997128}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 9.999389599994174}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 10.437976400004118}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 82, "seconds": 20.881889399999636}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 9.593969999987166}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 10.40341250000347}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 10.636779199994635}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 94, "seconds": 20.550439800004824}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 10.21566950000124}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 11.296382500004256}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 11.229934899994987}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 64, "seconds": 21.20340370001213}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 10.17603030000464}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 10.260348099996918}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 10.75791559999925}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 68, "seconds": 23.2676930000016}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 11.049833600001875}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 11.371096500006388}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 11.543883000005735}
+{"status": "completed", "records": 20, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\shared_responsibility\\seed42\\shared-responsibility-off\\40k\\comparison\\D_Shared_Responsibility_seed42_final_40000.csv"}

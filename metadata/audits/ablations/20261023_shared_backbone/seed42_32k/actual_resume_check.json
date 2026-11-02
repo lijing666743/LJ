@@ -1,0 +1,18 @@
+{
+  "schema": "shared_actual_CUDA_resume_check.v1",
+  "exit_code": 0,
+  "messages": [
+    "Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a",
+    "Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8",
+    "status=completed: QMIX resume_check_passed: {\"environment_steps_executed\": 0, \"full_state_sha256\": \"4ee09ce60d91dbac7c967b6991a1345df73d7e30da0e0e7dd73b4c68422f9b6d\", \"optimizer_updates_executed\": 0, \"replayed_environment_steps\": 0, \"source_optimizer_updates\": 737, \"source_steps\": 24000, \"target_steps\": 32000}"
+  ],
+  "restore_verification": {
+    "environment_steps_executed": 0,
+    "full_state_sha256": "4ee09ce60d91dbac7c967b6991a1345df73d7e30da0e0e7dd73b4c68422f9b6d",
+    "optimizer_updates_executed": 0,
+    "replayed_environment_steps": 0,
+    "source_optimizer_updates": 737,
+    "source_steps": 24000,
+    "target_steps": 32000
+  }
+}

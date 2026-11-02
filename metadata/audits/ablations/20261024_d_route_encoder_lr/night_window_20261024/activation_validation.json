@@ -1,0 +1,21 @@
+{
+  "schema": "d_lr_night_window_activation_validation.v1",
+  "status": "PASS",
+  "validated_at_utc": "2026-10-24T14:09:34.7074302+00:00",
+  "active_receipt": "launch_receipt_v2.json",
+  "controller_pid": 25976,
+  "controller_identity_matches": true,
+  "controller_source_matches": true,
+  "plan_matches": true,
+  "original_campaign_identity_matches": true,
+  "exclusive_controller_lock_held": true,
+  "controller_heartbeat_age_seconds": 1.8534286,
+  "phase": "watch_waiting",
+  "python_source_validation": "PASS",
+  "cpu_control_checks": 33,
+  "cuda_control_validation": "PASS",
+  "pause_at": "2026-10-24T22:59:30+08:00",
+  "resume_at": "2026-10-25T05:30:00+08:00",
+  "actual_night_pause_pending": true,
+  "actual_morning_resume_pending": true
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "junit_path": "logs/engineering/shared_responsibility_recovery_20261029/tests_full_current.xml",
+  "junit_sha256": "dfd0283793f7cfb70bc0dc9db6159f17dd65f62793a87644ce39e707d8030d33",
+  "recovery_source_sha256": "f61576d2e62eee3a4f6ded1219b3681a0bdb59daab67a2d15a399bc94ac9eebe",
+  "test_source_sha256": "7ed3fd105b399f28f66bf897f53e112a1dec05c6c1054c3eb0804bc5129ff564",
+  "boundary": "Actual short CPU continuity and explicit unit orchestration; not production performance"
+}

@@ -1,5 +1,8 @@
 # 项目目录指南
 
+<!-- navigation-refresh-20261102 -->
+2026-11-02完整导航见[实验总入口](../sections/experiments/README.md)及[文件查找规则](../sections/experiments/storage.md)。原始运行目录保持不变；下方2026-10-21说明按历史时点阅读，PPT专属文件已按本次授权退役。
+
 本页对应2026-10-21清理后的实际目录。先看[当前状态](results/CURRENT_EXPERIMENT_STATUS.md)和[结果索引](results/README.md)。本页说明文件位置，运行命令只在聊天提供。
 
 ## 实现、配置和测试

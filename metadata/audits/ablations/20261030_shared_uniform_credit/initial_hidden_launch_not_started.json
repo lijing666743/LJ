@@ -1,0 +1,13 @@
+{
+  "status": "verified_not_started",
+  "checked_at_utc": "2026-10-30T09:28:50.776971+00:00",
+  "registered_pid": 25672,
+  "OpenProcess_error": 87,
+  "CIM_unavailable": true,
+  "run_state_ready": true,
+  "development_training_started": false,
+  "campaign_lock_exists": false,
+  "no_production_artifacts": true,
+  "original_launch_request_sha256": "b8e5df751963541338fd837d720a5c68ca976ada2c58ded371c66b1e5eb94e78",
+  "boundary": "The short sandboxed launcher did not enter supervision/training. Preserve request and logs; use a native long session. No training restart or recomputation."
+}

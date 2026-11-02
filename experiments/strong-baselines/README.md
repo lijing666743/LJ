@@ -2,7 +2,7 @@
 
 当前方法固定命名为 **D（CFC-QMIX，共同特征与信用增强 QMIX）**；英文全称为 Common Feature and Credit Augmented QMIX，内部方法标识保留 `c_feature_credit_qmix`，结果与比较边界见[报告](../../sections/results/20261018_C_FEATURE_CREDIT_QMIX.md)。运行命令仅在聊天提供。
 
-D 是完整学习基线的比较编号，不是 A/B/C 结构消融中的第四个单因素分支。原版 QMIX 与旧 `fa-gat-qmix-*` 候选不统称为 D。
+2026-10-23起以完整D作为当前主方法，C作为学习对照；目录名`strong-baselines`沿用历史路径以保护原配置和模型身份。D不是A/B/C结构消融中的第四个单因素分支，原版QMIX与旧`fa-gat-qmix-*`候选不统称为D。新共享结构配置单列于[消融目录](../ablations/d-shared-backbone/configs/)，实际验收见[方法说明](../../sections/methods/d_shared_backbone_ablation.md)。
 
 ## 当前配置
 

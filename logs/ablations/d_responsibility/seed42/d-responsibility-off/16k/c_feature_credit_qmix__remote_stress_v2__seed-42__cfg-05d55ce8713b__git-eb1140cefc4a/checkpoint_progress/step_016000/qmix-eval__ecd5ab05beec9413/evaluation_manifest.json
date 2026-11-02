@@ -1,0 +1,89 @@
+{
+  "schema": "qmix_frozen_evaluation.v1",
+  "evaluation_run_id": "qmix-eval__ecd5ab05beec9413",
+  "method_suite": [
+    "c_feature_credit_qmix",
+    "local_only",
+    "heuristic",
+    "random"
+  ],
+  "training_seed": 42,
+  "training_steps": 16000,
+  "evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "checkpoint_sha256": "4fcf0604cb7b6d777b6964c85add9bf4af9c4fb9a25f3c7ece3b31271678fab9",
+  "config_hash": "f138643b8cbee50c0f4e86449ca8c18af6ece15ba0b5fab32102203ba4e5d483",
+  "device": "cpu",
+  "dtype": "float32",
+  "network_updates": 0,
+  "checkpoint_kind": "final",
+  "evaluation_purpose": "development_checkpoint",
+  "source_training_budget_steps": 16000,
+  "source_training_config_hash": "05d55ce8713b79a86051ae614ed0c46a308a500c38f2e4b663e13c114e3dcc74",
+  "c_feature_backbone_mode": "dual_private_v1",
+  "evaluation_source_sha256": {
+    "src/evaluation/metrics.py": "0d52b4174f1983ca6f856b8bd152fa636ff3c6ef69479238644cd5f7d7c669b9",
+    "src/evaluation/qmix_checkpoint_progress.py": "e462de9aefa3e55ef8147e20c4e80767024fff8906912881edbaf3a091d16d45",
+    "src/evaluation/qmix_runner.py": "f4dc99ef42aac0d60a58f30273bf5968d8e7a7d8d8760108b80d0f819e85bfd8",
+    "src/evaluation/runner.py": "8ee3f99fb380c3e17fd34131c14fcf746afae5340304edf09a5d6769c670d54d",
+    "src/policies/__init__.py": "0c5aaac6c8db7166e2d60328f4c7e4e37527dcf882f0ab7cbf34282336a72ff0",
+    "src/policies/base.py": "679768c62a43f209141da545ae53a2cb4d7b1986fc0c56909fefb9c1e57f482d",
+    "src/policies/heuristic_policy.py": "9f909b19c8f2e3fd9e5f756caf56ff8c4651e40a03c5627c3d8064afb13fd9c5",
+    "src/policies/local_only_policy.py": "738d1d05d4c8f5d36a92b5d3bc586e9fdaf93f3b4107e162fb82ced7d841d713",
+    "src/policies/random_policy.py": "813627b0de07f2769e0bfd4a6cf1bd52a5515b60c178a06a20ee7e17e619364e"
+  },
+  "exploration": false,
+  "actor_inputs": "existing ActorObservation only",
+  "source_manifest": "Checkpoint config and independent QMIX architecture",
+  "shared_external_trace_by_seed": {
+    "1042": {
+      "c_feature_credit_qmix": "0b9f421b7672bbdddb2eba95fc9730106975ac1ea1d3eb714f537ba9cf2f0889",
+      "local_only": "0b9f421b7672bbdddb2eba95fc9730106975ac1ea1d3eb714f537ba9cf2f0889",
+      "heuristic": "0b9f421b7672bbdddb2eba95fc9730106975ac1ea1d3eb714f537ba9cf2f0889",
+      "random": "0b9f421b7672bbdddb2eba95fc9730106975ac1ea1d3eb714f537ba9cf2f0889"
+    },
+    "1043": {
+      "c_feature_credit_qmix": "3d52c983249ca048a4c05e262a9196d81aa67273835b373ad79c947dfe7d3a1c",
+      "local_only": "3d52c983249ca048a4c05e262a9196d81aa67273835b373ad79c947dfe7d3a1c",
+      "heuristic": "3d52c983249ca048a4c05e262a9196d81aa67273835b373ad79c947dfe7d3a1c",
+      "random": "3d52c983249ca048a4c05e262a9196d81aa67273835b373ad79c947dfe7d3a1c"
+    },
+    "1044": {
+      "c_feature_credit_qmix": "11423f92499e671a3e7da9126bbbff9e7030eb4af260b02c86ab07b5bf3da28c",
+      "local_only": "11423f92499e671a3e7da9126bbbff9e7030eb4af260b02c86ab07b5bf3da28c",
+      "heuristic": "11423f92499e671a3e7da9126bbbff9e7030eb4af260b02c86ab07b5bf3da28c",
+      "random": "11423f92499e671a3e7da9126bbbff9e7030eb4af260b02c86ab07b5bf3da28c"
+    },
+    "1045": {
+      "c_feature_credit_qmix": "9674fd1e3aad1926ae38adbbe09b3b7e0aff31d4332518f66e48f91faa55fe04",
+      "local_only": "9674fd1e3aad1926ae38adbbe09b3b7e0aff31d4332518f66e48f91faa55fe04",
+      "heuristic": "9674fd1e3aad1926ae38adbbe09b3b7e0aff31d4332518f66e48f91faa55fe04",
+      "random": "9674fd1e3aad1926ae38adbbe09b3b7e0aff31d4332518f66e48f91faa55fe04"
+    },
+    "1046": {
+      "c_feature_credit_qmix": "9e3663178ffc8b32878a066686043e622c8b8befa9267f31e993e6b43ec34800",
+      "local_only": "9e3663178ffc8b32878a066686043e622c8b8befa9267f31e993e6b43ec34800",
+      "heuristic": "9e3663178ffc8b32878a066686043e622c8b8befa9267f31e993e6b43ec34800",
+      "random": "9e3663178ffc8b32878a066686043e622c8b8befa9267f31e993e6b43ec34800"
+    }
+  },
+  "responsibility_td_supervision_mode": "responsibility_td_off_v1",
+  "route_event_supervision_mode": "event_q_on_v1",
+  "tx_pair_supervision_mode": "paired_q_on_v1",
+  "responsibility_telemetry": {
+    "path": "D:\\My_project_li\\logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\16k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a\\checkpoint_progress\\step_016000\\qmix-eval__ecd5ab05beec9413\\responsibility_telemetry.jsonl",
+    "sha256": "ddded1735197c456b902563f63e033b7a251d998a54f20eaa7c9914e841786ef",
+    "episode_count": 5,
+    "scope": "learned_policy_only_passive_existing_forward_and_environment_state",
+    "source_sha256": {
+      "qmix_responsibility_telemetry.py": "533336e204ff79774e6d0d0cf5facc2de526e36a464e91508ff7271da67318f5",
+      "qmix_event_telemetry.py": "12b13511556f234605aaecedab897056505ee2fb746deaaaf756a3d18d4367ed",
+      "service_telemetry.py": "0cd1a0cb57aa8dd1e02f4eef0bb6483c096dbd8ce7bdd1eeb44bf5f934a5886c"
+    }
+  }
+}

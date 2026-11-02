@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "intentional_document_updates": [
+    {
+      "path": "README.md",
+      "action": "prepend current navigation/macro status; all prior text preserved",
+      "before_sha256": "a3c304dcc0de9b86e2e0f0e8fd1f6eb05f80968c094b1ba3d408b7c3d251d1bf",
+      "after_sha256": "4a71d8f96a556e36c7774fe001979e7653bf634bd96f53064a9a1a115739de3c"
+    },
+    {
+      "path": "sections/README.md",
+      "action": "prepend current navigation/macro status; all prior text preserved",
+      "before_sha256": "e39efdf88397309b51b3f05ff1abf847ad61567a8c21d16240ced7cc311662db",
+      "after_sha256": "29341b58a4e5b9f675d8c405548e9c16a1ff32c4be17824637ef1f0997bbacd6"
+    },
+    {
+      "path": "experiments/README.md",
+      "action": "prepend current navigation/macro status; all prior text preserved",
+      "before_sha256": "37ac65fbbb724d9aecef69c88d1cffa8dfcb367012ada9c2f289f512acec7ab2",
+      "after_sha256": "c648eead00a97ea3c958cdabf21e8f3a66b2b87570028fb1f28b785ed30230ea"
+    },
+    {
+      "path": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+      "action": "prepend current navigation/macro status; all prior text preserved",
+      "before_sha256": "a72db25a16b13c755b53bd4d873a01bf0c01a6f067280ec787886b0fd8c4bc47",
+      "after_sha256": "28372bfb5df755e379013621fb4f73a39688183ee0d0ecf8464d22865ff44421"
+    }
+  ],
+  "added_navigation": "sections/results/20261030_EXPERIMENT_NAVIGATION.md",
+  "scientific_code_or_config_changes": false
+}

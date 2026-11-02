@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "records": 20,
+  "network_updates": 0,
+  "checkpoint_unchanged": true,
+  "telemetry": {
+    "status": "PASS",
+    "episodes": 5,
+    "tasks": 35,
+    "route_decisions": 210,
+    "network_updates": 0,
+    "source_task_outcome_and_energy_match": true
+  },
+  "manifest": {
+    "schema": "qmix_frozen_evaluation.v1",
+    "evaluation_run_id": "qmix-eval__d2b03d5e7257b3a5",
+    "method_suite": [
+      "c_feature_credit_qmix",
+      "local_only",
+      "heuristic",
+      "random"
+    ],
+    "training_seed": 42,
+    "training_steps": 512,
+    "evaluation_seeds": [
+      1042,
+      1043,
+      1044,
+      1045,
+      1046
+    ],
+    "checkpoint_sha256": "e5850dc0ed82a9a7fe89252db9cd9dd3c139fc7a2bf1fb061f46df3666efa6e2",
+    "config_hash": "28139a9f8e08562cfe89b651167f435d2b0882b67723d04a53da34d85bdf400a",
+    "device": "cpu",
+    "dtype": "float32",
+    "network_updates": 0,
+    "checkpoint_kind": "final",
+    "evaluation_purpose": "development_checkpoint",
+    "source_training_budget_steps": 512,
+    "source_training_config_hash": "797d434ed139cc8bef3cb16e72fbc02fc38baf34d386ebd5d6aa911e6928c040",
+    "c_feature_backbone_mode": "shared_single_v1",
+    "evaluation_source_sha256": {
+      "src/evaluation/metrics.py": "0d52b4174f1983ca6f856b8bd152fa636ff3c6ef69479238644cd5f7d7c669b9",
+      "src/evaluation/qmix_checkpoint_progress.py": "e462de9aefa3e55ef8147e20c4e80767024fff8906912881edbaf3a091d16d45",
+      "src/evaluation/qmix_runner.py": "f4dc99ef42aac0d60a58f30273bf5968d8e7a7d8d8760108b80d0f819e85bfd8",
+      "src/evaluation/runner.py": "8ee3f99fb380c3e17fd34131c14fcf746afae5340304edf09a5d6769c670d54d",
+      "src/policies/__init__.py": "0c5aaac6c8db7166e2d60328f4c7e4e37527dcf882f0ab7cbf34282336a72ff0",
+      "src/policies/base.py": "679768c62a43f209141da545ae53a2cb4d7b1986fc0c56909fefb9c1e57f482d",
+      "src/policies/heuristic_policy.py": "9f909b19c8f2e3fd9e5f756caf56ff8c4651e40a03c5627c3d8064afb13fd9c5",
+      "src/policies/local_only_policy.py": "738d1d05d4c8f5d36a92b5d3bc586e9fdaf93f3b4107e162fb82ced7d841d713",
+      "src/policies/random_policy.py": "813627b0de07f2769e0bfd4a6cf1bd52a5515b60c178a06a20ee7e17e619364e"
+    },
+    "exploration": false,
+    "actor_inputs": "existing ActorObservation only",
+    "source_manifest": "Checkpoint config and independent QMIX architecture",
+    "shared_external_trace_by_seed": {
+      "1042": {
+        "c_feature_credit_qmix": "2d0077ea99b3337ae55d2d7a7f36ba671191e583c25e2f4898b982abea01f0ab",
+        "local_only": "2d0077ea99b3337ae55d2d7a7f36ba671191e583c25e2f4898b982abea01f0ab",
+        "heuristic": "2d0077ea99b3337ae55d2d7a7f36ba671191e583c25e2f4898b982abea01f0ab",
+        "random": "2d0077ea99b3337ae55d2d7a7f36ba671191e583c25e2f4898b982abea01f0ab"
+      },
+      "1043": {
+        "c_feature_credit_qmix": "47019595d687bd93ecb592336a842aa28607f1c8b112d13ef67be6fbb59a04d7",
+        "local_only": "47019595d687bd93ecb592336a842aa28607f1c8b112d13ef67be6fbb59a04d7",
+        "heuristic": "47019595d687bd93ecb592336a842aa28607f1c8b112d13ef67be6fbb59a04d7",
+        "random": "47019595d687bd93ecb592336a842aa28607f1c8b112d13ef67be6fbb59a04d7"
+      },
+      "1044": {
+        "c_feature_credit_qmix": "2f87376dbde5b458618f2308c26ae0d00b6e48ba29cc7a87885fa94f07beb65c",
+        "local_only": "2f87376dbde5b458618f2308c26ae0d00b6e48ba29cc7a87885fa94f07beb65c",
+        "heuristic": "2f87376dbde5b458618f2308c26ae0d00b6e48ba29cc7a87885fa94f07beb65c",
+        "random": "2f87376dbde5b458618f2308c26ae0d00b6e48ba29cc7a87885fa94f07beb65c"
+      },
+      "1045": {
+        "c_feature_credit_qmix": "22a08add595c4cafc734e07eeb0c262e75529dd5f4a312cab9ad76a602329d05",
+        "local_only": "22a08add595c4cafc734e07eeb0c262e75529dd5f4a312cab9ad76a602329d05",
+        "heuristic": "22a08add595c4cafc734e07eeb0c262e75529dd5f4a312cab9ad76a602329d05",
+        "random": "22a08add595c4cafc734e07eeb0c262e75529dd5f4a312cab9ad76a602329d05"
+      },
+      "1046": {
+        "c_feature_credit_qmix": "063f746d06adde87765e14bf82cde65329eaf7e796c333ca1c4c896ef2f973d6",
+        "local_only": "063f746d06adde87765e14bf82cde65329eaf7e796c333ca1c4c896ef2f973d6",
+        "heuristic": "063f746d06adde87765e14bf82cde65329eaf7e796c333ca1c4c896ef2f973d6",
+        "random": "063f746d06adde87765e14bf82cde65329eaf7e796c333ca1c4c896ef2f973d6"
+      }
+    },
+    "responsibility_td_supervision_mode": "responsibility_td_off_v1",
+    "route_event_supervision_mode": "event_q_on_v1",
+    "tx_pair_supervision_mode": "paired_q_on_v1",
+    "responsibility_telemetry": {
+      "path": "D:\\My_project_li\\logs\\engineering\\shared_responsibility_20261029\\frozen\\shared-responsibility-off\\cpu\\qmix-eval__d2b03d5e7257b3a5\\responsibility_telemetry.jsonl",
+      "sha256": "ff314c7f452641d8782dca5023357f41cf66f2d2fea6374a770c9d6b9204b808",
+      "episode_count": 5,
+      "scope": "learned_policy_only_passive_existing_forward_and_environment_state",
+      "source_sha256": {
+        "qmix_responsibility_telemetry.py": "533336e204ff79774e6d0d0cf5facc2de526e36a464e91508ff7271da67318f5",
+        "qmix_event_telemetry.py": "12b13511556f234605aaecedab897056505ee2fb746deaaaf756a3d18d4367ed",
+        "service_telemetry.py": "0cd1a0cb57aa8dd1e02f4eef0bb6483c096dbd8ce7bdd1eeb44bf5f934a5886c"
+      }
+    }
+  },
+  "artifacts": [
+    "logs\\engineering\\shared_responsibility_20261029\\frozen\\shared-responsibility-off\\cpu\\qmix-eval__d2b03d5e7257b3a5\\evaluation_manifest.json",
+    "logs\\engineering\\shared_responsibility_20261029\\frozen\\shared-responsibility-off\\cpu\\qmix-eval__d2b03d5e7257b3a5\\aggregate_metrics.json",
+    "logs\\engineering\\shared_responsibility_20261029\\frozen\\shared-responsibility-off\\cpu\\qmix-eval__d2b03d5e7257b3a5\\episode_metrics.jsonl",
+    "logs\\engineering\\shared_responsibility_20261029\\frozen\\shared-responsibility-off\\cpu\\qmix-eval__d2b03d5e7257b3a5\\responsibility_telemetry.jsonl"
+  ],
+  "boundary": "32-slot engineering scenarios, not development605 performance"
+}

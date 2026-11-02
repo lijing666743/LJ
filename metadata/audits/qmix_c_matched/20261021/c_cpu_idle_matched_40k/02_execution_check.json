@@ -1,0 +1,90 @@
+{
+  "schema": "c_cpu_idle_execution.v1",
+  "status": "PASS",
+  "runs": [
+    {
+      "seed": 42,
+      "actor_and_checkpoint_unchanged": true,
+      "scenes": [
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed42\\step_040000_scene_1042.json",
+          "sha256": "d2a707ba99c22125dd240fbe2440f16f05793b45c2e2c8b53c212c8753efd49f"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed42\\step_040000_scene_1043.json",
+          "sha256": "106b25df3fd505d6a6e76903bf7fa37a626ac207c4aa604d78eb7a99bdc1d396"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed42\\step_040000_scene_1044.json",
+          "sha256": "6c5f17090302853594ad79d1c6175c482260e062ce729f0c257c7da677e3d1b2"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed42\\step_040000_scene_1045.json",
+          "sha256": "ab92abadebbd7da9c3ccf8f8c09d6bcba55156031852153c72b6fbd5fa6a713b"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed42\\step_040000_scene_1046.json",
+          "sha256": "1fd62efcf026e0f1badba978fe8f2ff02c524331ea610cd4507c9621212592cc"
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "actor_and_checkpoint_unchanged": true,
+      "scenes": [
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed43\\step_040000_scene_1042.json",
+          "sha256": "a0656e7476cf0ef3b6bd46b7978de7dc5fd4a36ceb08cd7e9757f6cab072a6e3"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed43\\step_040000_scene_1043.json",
+          "sha256": "4de789b859dfcb3b1a878f1fdb37446d5cde0bd2ba9cb7b4b17f72524978eb15"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed43\\step_040000_scene_1044.json",
+          "sha256": "9b1f762d364fceef589d46e703979c6eaf0cca59e22eb9b5bac7bcd033a62e07"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed43\\step_040000_scene_1045.json",
+          "sha256": "75e1e7d61f6bbcc6da2313da53418268df34069048a39a24f53d1dc92c5f525f"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed43\\step_040000_scene_1046.json",
+          "sha256": "4d27a520d1962f46a7f5c6cc9c9b5b2e44c31bbbdea60f05d7eec8b5da791b75"
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "actor_and_checkpoint_unchanged": true,
+      "scenes": [
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed44\\step_040000_scene_1042.json",
+          "sha256": "157577d9a0ab105d3b8541f6759d000306b091060a630e7f421e54e3bff3d7ac"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed44\\step_040000_scene_1043.json",
+          "sha256": "2858712f525a659a960e4cbd4c2a2e95debca48da1c1db727445c046dd01d327"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed44\\step_040000_scene_1044.json",
+          "sha256": "4914bc2d95f251848b59121d5e5d74b10fa8a175a1fa4746eb6cc118fa1bd804"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed44\\step_040000_scene_1045.json",
+          "sha256": "235f8f446d9a90a9a447a8bf4323553095180fe0f5223a5649660e6f5e129864"
+        },
+        {
+          "path": "logs\\strong_baselines\\diagnostics\\ca_gat_mappo\\cpu_idle_matched_40k_20261021\\seed44\\step_040000_scene_1046.json",
+          "sha256": "d10038f44039127331e3bb7132681102a68988e3509cd148a74d7fc566add7b3"
+        }
+      ]
+    }
+  ],
+  "new_episodes": 15,
+  "new_environment_steps": 7500,
+  "network_updates": 0,
+  "shadow_steps": 0,
+  "protected_inputs_unchanged": true,
+  "checked_at_utc": "2026-10-21T04:57:57.263020+00:00"
+}

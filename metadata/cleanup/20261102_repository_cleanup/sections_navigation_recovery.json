@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "original_bytes": 10385,
+  "original_sha256": "29341b58a4e5b9f675d8c405548e9c16a1ff32c4be17824637ef1f0997bbacd6",
+  "matched_previous_audit": "metadata/cleanup/20261030_safe_housekeeping/intentional_document_updates.json",
+  "original_git_blob": "c0c6ba4553e48d15cd2ecc5b3161d2c317f0e69d",
+  "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/sections/README.md",
+  "original_bytes_embedded_unchanged": true,
+  "scientific_inputs_changed": false
+}

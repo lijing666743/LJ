@@ -1,0 +1,98 @@
+[
+  {
+    "TimeCreated": "2026-10-29T13:01:09.4863126+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-UserModePowerService",
+    "Message": "进程 C:\\Windows\\System32\\DriverStore\\FileRepository\\dptf_cpu.inf_amd64_897ea327b3fe52f7\\esif_uf.exe (进程 ID: 4556)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb260df2e}"
+  },
+  {
+    "TimeCreated": "2026-10-29T13:01:09.4498787+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-UserModePowerService",
+    "Message": "进程 C:\\Windows\\System32\\DriverStore\\FileRepository\\dptf_cpu.inf_amd64_897ea327b3fe52f7\\esif_uf.exe (进程 ID: 4556)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb260df2e}"
+  },
+  {
+    "TimeCreated": "2026-10-29T13:01:07.7534538+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-Wininit",
+    "Message": "LSASS.exe 已作为级别为 4 的受保护进程启动。"
+  },
+  {
+    "TimeCreated": "2026-10-29T13:00:55.9368167+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎10‎-‎29T05:00:55.500000000Z 启动。"
+  },
+  {
+    "TimeCreated": "2026-10-29T13:00:47.2438532+08:00",
+    "Id": 13,
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Message": "操作系统将在系统时间 ‎2026‎-‎10‎-‎29T05:00:47.243852200Z 关闭。"
+  },
+  {
+    "TimeCreated": "2026-10-29T13:01:08.7253723+08:00",
+    "Id": 6005,
+    "ProviderName": "EventLog",
+    "Message": "事件日志服务已启动。"
+  },
+  {
+    "TimeCreated": "2026-10-29T13:00:40.8089791+08:00",
+    "Id": 1074,
+    "ProviderName": "User32",
+    "Message": "进程 C:\\WINDOWS\\servicing\\TrustedInstaller.exe (DESKTOP-4RBUISE) 由于以下原因已代表用户 NT AUTHORITY\\SYSTEM 启动计算机 DESKTOP-4RBUISE 的 重启: 操作系统: 升级(计划内)\r\n 原因代码: 0x80020003\r\n 关机类型: 重启\r\n 注释: "
+  },
+  {
+    "TimeCreated": "2026-10-29T13:00:41.3288576+08:00",
+    "Id": 6006,
+    "ProviderName": "EventLog",
+    "Message": "事件日志服务已停止。"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:55.4225493+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-UserModePowerService",
+    "Message": "进程 C:\\Windows\\System32\\DriverStore\\FileRepository\\dptf_cpu.inf_amd64_897ea327b3fe52f7\\esif_uf.exe (进程 ID: 4276)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb260df2e}"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:55.389758+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-UserModePowerService",
+    "Message": "进程 C:\\Windows\\System32\\DriverStore\\FileRepository\\dptf_cpu.inf_amd64_897ea327b3fe52f7\\esif_uf.exe (进程 ID: 4276)将策略方案从 {381b4222-f694-41f0-9685-ff5bb260df2e} 重置为 {381b4222-f694-41f0-9685-ff5bb260df2e}"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:42.4270253+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-Wininit",
+    "Message": "LSASS.exe 已作为级别为 4 的受保护进程启动。"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:30.2803632+08:00",
+    "Id": 12,
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Message": "操作系统已在系统时间 ‎2026‎-‎10‎-‎29T04:59:29.500000000Z 启动。"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:22.2384401+08:00",
+    "Id": 13,
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Message": "操作系统将在系统时间 ‎2026‎-‎10‎-‎29T04:59:22.238439100Z 关闭。"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:54.5449083+08:00",
+    "Id": 6005,
+    "ProviderName": "EventLog",
+    "Message": "事件日志服务已启动。"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:59:16.2596429+08:00",
+    "Id": 6006,
+    "ProviderName": "EventLog",
+    "Message": "事件日志服务已停止。"
+  },
+  {
+    "TimeCreated": "2026-10-29T12:57:46.6386104+08:00",
+    "Id": 1074,
+    "ProviderName": "User32",
+    "Message": "进程 C:\\WINDOWS\\uus\\AMD64\\MoUsoCoreWorker.exe (DESKTOP-4RBUISE) 由于以下原因已代表用户 NT AUTHORITY\\SYSTEM 启动计算机 DESKTOP-4RBUISE 的 重启: 操作系统: Service Pack (计划内)\r\n 原因代码: 0x80020010\r\n 关机类型: 重启\r\n 注释: "
+  }
+]

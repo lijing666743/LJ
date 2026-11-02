@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "variant": "responsibility42",
+      "evaluation_scenes": 20,
+      "generated": 2373,
+      "completed": 1784,
+      "expired": 454,
+      "truncated": 135,
+      "completion_ratio": 0.7517909818794775,
+      "total_energy_j": 794.3887089519367,
+      "energy_per_completed_task_j": 0.44528515075781205,
+      "completed_task_weighted_e2e_delay_s": 0.36566143497757847
+    },
+    {
+      "variant": "off42",
+      "evaluation_scenes": 20,
+      "generated": 2373,
+      "completed": 1734,
+      "expired": 511,
+      "truncated": 128,
+      "completion_ratio": 0.7307206068268015,
+      "total_energy_j": 783.174770644073,
+      "energy_per_completed_task_j": 0.4516578838777814,
+      "completed_task_weighted_e2e_delay_s": 0.36346020761245673
+    },
+    {
+      "variant": "uniform42",
+      "evaluation_scenes": 20,
+      "generated": 2373,
+      "completed": 1712,
+      "expired": 532,
+      "truncated": 129,
+      "completion_ratio": 0.7214496418036241,
+      "total_energy_j": 776.9569713399153,
+      "energy_per_completed_task_j": 0.4538300066237823,
+      "completed_task_weighted_e2e_delay_s": 0.3661331775700935
+    },
+    {
+      "variant": "responsibility43",
+      "evaluation_scenes": 20,
+      "generated": 2373,
+      "completed": 1691,
+      "expired": 548,
+      "truncated": 134,
+      "completion_ratio": 0.7126000842815002,
+      "total_energy_j": 764.4714729994461,
+      "energy_per_completed_task_j": 0.4520824795975435,
+      "completed_task_weighted_e2e_delay_s": 0.3770668243642815
+    },
+    {
+      "variant": "uniform43",
+      "evaluation_scenes": 20,
+      "generated": 2373,
+      "completed": 1689,
+      "expired": 551,
+      "truncated": 133,
+      "completion_ratio": 0.7117572692793932,
+      "total_energy_j": 787.7395631937637,
+      "energy_per_completed_task_j": 0.4663940575451532,
+      "completed_task_weighted_e2e_delay_s": 0.36004736530491416
+    }
+  ],
+  "csv": "D:\\My_project_li\\dashboard_logs\\credit_evidence\\20261031\\matched_pair_all_models.csv",
+  "csv_sha256": "30149ea35e5c2717a9bf5c334a0b84ccc85664ab1bc9e553e2acd7d299bee354",
+  "scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "external_traces_paired": true,
+  "claim_boundary": "Descriptive paired validation; training and scene seed replication are distinct; not untouched final test"
+}

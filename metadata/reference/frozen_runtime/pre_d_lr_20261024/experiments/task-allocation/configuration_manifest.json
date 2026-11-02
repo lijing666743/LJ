@@ -1,0 +1,137 @@
+{
+  "schema": "task_allocation.experiment_configs.v1",
+  "status": "current_C_configurations_AB_retired_20261020",
+  "configs": [
+    {
+      "group": "C",
+      "seed": 42,
+      "path": "experiments/task-allocation/configs/c-seed42-8k.json",
+      "config_hash": "9e76466588b68a6002d24d80f5e1424f370f26e97f8d4854c392f41da682ad15",
+      "sha256": "ed0abc153552ea10dcc7a3099ce0f623c53c9e0d22324974a9bde876d31e9ff5",
+      "run_id": "ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a",
+      "artifact_paths": {
+        "config_snapshot": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\config_snapshot.yaml",
+        "raw_metrics": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\raw_metrics.jsonl",
+        "aggregate_metrics": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\aggregate_metrics.json",
+        "trajectory_credit_events": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\trajectory_credit_events.jsonl",
+        "conditional_credit_trace": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\conditional_credit_trace_v1.jsonl",
+        "route_diagnostic_samples": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\route_diagnostic_samples_v1.jsonl",
+        "route_oracle_counterfactual": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\route_oracle_counterfactual_v1.jsonl",
+        "dashboard_csv": "dashboard_logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a_metrics.csv",
+        "figure_input": "plots\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a_figure_input.csv",
+        "dashboard_png": "plots\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a_dashboard.png",
+        "checkpoint_directory": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\checkpoints",
+        "final_checkpoint": "logs\\development\\task_allocation\\experiments\\C\\seed42\\8k\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-9e76466588b6__git-eb1140cefc4a\\checkpoints\\final.pt"
+      }
+    },
+    {
+      "group": "C",
+      "seed": 43,
+      "path": "experiments/task-allocation/configs/c-seed43-8k.json",
+      "config_hash": "277148336eaa2429a74dea4052b985fb311c4b6383b5f3dba27e0873abf5df61",
+      "sha256": "30120075b3d1089f864525ffb4134d80524f81ade9bc8cc1a8702530fa8d3f98",
+      "run_id": "ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a",
+      "artifact_paths": {
+        "config_snapshot": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\config_snapshot.yaml",
+        "raw_metrics": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\raw_metrics.jsonl",
+        "aggregate_metrics": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\aggregate_metrics.json",
+        "trajectory_credit_events": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\trajectory_credit_events.jsonl",
+        "conditional_credit_trace": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\conditional_credit_trace_v1.jsonl",
+        "route_diagnostic_samples": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\route_diagnostic_samples_v1.jsonl",
+        "route_oracle_counterfactual": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\route_oracle_counterfactual_v1.jsonl",
+        "dashboard_csv": "dashboard_logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a_metrics.csv",
+        "figure_input": "plots\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a_figure_input.csv",
+        "dashboard_png": "plots\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a_dashboard.png",
+        "checkpoint_directory": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\checkpoints",
+        "final_checkpoint": "logs\\development\\task_allocation\\experiments\\C\\seed43\\8k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-277148336eaa__git-eb1140cefc4a\\checkpoints\\final.pt"
+      }
+    },
+    {
+      "group": "C",
+      "seed": 44,
+      "path": "experiments/task-allocation/configs/c-seed44-8k.json",
+      "config_hash": "438fcaa33e6465c0f56d90a93ef1ef688bf1fa1fd60c7a2bc22b646aa2e7278a",
+      "sha256": "aacd8ff8bba0e09ace36d12294bf9042e5ef6fb7f5d0131e05464cfdf36c49de",
+      "run_id": "ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a",
+      "artifact_paths": {
+        "config_snapshot": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\config_snapshot.yaml",
+        "raw_metrics": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\raw_metrics.jsonl",
+        "aggregate_metrics": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\aggregate_metrics.json",
+        "trajectory_credit_events": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\trajectory_credit_events.jsonl",
+        "conditional_credit_trace": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\conditional_credit_trace_v1.jsonl",
+        "route_diagnostic_samples": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\route_diagnostic_samples_v1.jsonl",
+        "route_oracle_counterfactual": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\route_oracle_counterfactual_v1.jsonl",
+        "dashboard_csv": "dashboard_logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a_metrics.csv",
+        "figure_input": "plots\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a_figure_input.csv",
+        "dashboard_png": "plots\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a_dashboard.png",
+        "checkpoint_directory": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\checkpoints",
+        "final_checkpoint": "logs\\development\\task_allocation\\experiments\\C\\seed44\\8k\\ca_gat_mappo__remote_stress_v2__seed-44__cfg-438fcaa33e64__git-eb1140cefc4a\\checkpoints\\final.pt"
+      }
+    }
+  ],
+  "primary_checkpoint": "final at fixed budget",
+  "development_training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "development_evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "confirmation_training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "reserved_unseen_evaluation_seeds": [
+    20042,
+    20043,
+    20044,
+    20045,
+    20046,
+    20047,
+    20048,
+    20049,
+    20050,
+    20051,
+    20052,
+    20053,
+    20054,
+    20055,
+    20056,
+    20057,
+    20058,
+    20059,
+    20060,
+    20061
+  ],
+  "confirmation_budget_per_run": 32000,
+  "confirmation_configs": "Await development winner; no 8k checkpoint warm-start.",
+  "pretraining": false,
+  "formal_training_started": false,
+  "engineering_gate_report": "logs\\development\\task_allocation\\step06_engineering_gate\\step06_report.md",
+  "engineering_gate_validation": "logs\\development\\task_allocation\\step06_engineering_gate\\validation.json",
+  "handoff_commands": "logs\\development\\task_allocation\\step06_engineering_gate\\handoff_commands.json",
+  "source_identity_inventory": "logs\\development\\task_allocation\\step06_engineering_gate\\protected_files_after.json",
+  "release_scope": "Current runnable task-allocation configs retain C only; original ABC publication identity remains historical in metadata/ABC_RELEASE_MANIFEST.json.",
+  "active_groups": [
+    "C"
+  ],
+  "continuation_configuration_paths": [
+    "experiments/task-allocation/configs/c-seed42-16k-resume.json",
+    "experiments/task-allocation/configs/c-seed42-32k-resume.json",
+    "experiments/task-allocation/configs/c-seed42-40k-resume.json",
+    "experiments/task-allocation/configs/c-seed42-8k.json",
+    "experiments/task-allocation/configs/c-seed43-40k.json",
+    "experiments/task-allocation/configs/c-seed43-8k.json",
+    "experiments/task-allocation/configs/c-seed44-40k.json",
+    "experiments/task-allocation/configs/c-seed44-8k.json"
+  ],
+  "retirement_receipt": "metadata/cleanup/20261020_retire_ab/receipt.json"
+}

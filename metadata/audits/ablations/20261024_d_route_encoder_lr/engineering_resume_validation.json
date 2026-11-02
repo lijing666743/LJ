@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "cpu": {
+    "status": "PASS",
+    "environment_steps_executed": 0,
+    "full_state_sha256": "96d49a5e23f56a903cc69d124b8adfd019810e922b70879b01143b1bddf57311",
+    "optimizer_updates_executed": 0,
+    "replayed_environment_steps": 0,
+    "source_optimizer_updates": 63,
+    "source_steps": 256,
+    "target_steps": 512
+  },
+  "cuda": {
+    "status": "PASS",
+    "environment_steps_executed": 0,
+    "full_state_sha256": "0de1714e5d65dba421b0dc89c97f0c3e4124b8e7d086d3d2f330b3f30f88cc19",
+    "optimizer_updates_executed": 0,
+    "replayed_environment_steps": 0,
+    "source_optimizer_updates": 63,
+    "source_steps": 256,
+    "target_steps": 512
+  },
+  "scope": "Actual full-state restore checks; CUDA target512 was checked only, no CUDA512 training."
+}

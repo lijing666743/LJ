@@ -1,0 +1,17 @@
+{
+  "schema": "d_lr_night_window_plan.v1",
+  "timezone": "Asia/Shanghai",
+  "workspace_root": "D:/My_project_li",
+  "pause_at": "2026-10-24T22:59:30+08:00",
+  "stop_deadline": "2026-10-24T23:00:00+08:00",
+  "resume_at": "2026-10-25T05:30:00+08:00",
+  "root_pid": 21556,
+  "root_start_time_utc_ticks": 639284223165967969,
+  "expected_command_fragment": "-m src.training.d_lr_campaign",
+  "audit_directory": "D:/My_project_li/metadata/audits/ablations/20261024_d_route_encoder_lr/night_window_20261024",
+  "campaign_state_path": "D:/My_project_li/metadata/audits/ablations/20261024_d_route_encoder_lr/run_state.json",
+  "authorized_seed": 42,
+  "authorized_total_steps": 40000,
+  "scope": "Pause the existing campaign and its descendants in memory, then resume the same process identities; no restart, extra seed, budget, or scientific change.",
+  "authorization": "User requested no training work after 23:00 Beijing tonight and continuation at 05:30 the following morning."
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "files": 499,
+  "snapshot": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_off43_20261101",
+  "manifest_sha256": "e02c6a5fd8bfcc1e502cc35a136bcf22c76724c99bdac9245f5e259659c67732",
+  "predecessor_completion_evidence_sha256": "25939088b6f8cd534c083ff5d34b24ea060ce7e92db06580c76c333590d707a4",
+  "learning_and_config_bytes_preserved": true
+}

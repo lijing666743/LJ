@@ -1,0 +1,20 @@
+{
+  "schema": "d_lr_night_window_launch.v1",
+  "status": "PASS",
+  "launched_at_utc": "2026-10-24T14:00:10.8560662+00:00",
+  "controller_pid": 4060,
+  "controller_start_time_utc_ticks": "639284472078291251",
+  "controller_executable": "C:/Users/李静/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "controller_script": "D:/My_project_li/src/training/d_lr_night_window.ps1",
+  "controller_script_sha256": "3900c75a6163a5af413a00bd6d0a9bf09f043d06befb673c2078a1665765e731",
+  "plan_path": "D:/My_project_li/metadata/audits/ablations/20261024_d_route_encoder_lr/night_window_20261024/plan.json",
+  "plan_sha256": "b765726073fed8c8a1f94926158e954e5e13b14daa282a76132287855a81f4b8",
+  "engineering_validation": "logs/engineering/d_lr_night_window_20261024_smoke05/test_validation.json",
+  "source_validation": "metadata/audits/ablations/20261024_d_route_encoder_lr/night_window_20261024/source_validation.json",
+  "state_phase": "watch_waiting",
+  "root_pid": 21556,
+  "pause_at": "2026-10-24T22:59:30+08:00",
+  "resume_at": "2026-10-25T05:30:00+08:00",
+  "formal_pause_already_executed": false,
+  "formal_resume_already_executed": false
+}

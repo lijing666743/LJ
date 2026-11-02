@@ -1,0 +1,18 @@
+{
+  "schema": "d_tx_pair_authorization.v1",
+  "recorded_at_utc": "2026-10-26T13:53:40.631325+00:00",
+  "human_instruction": "可以，您先准备训练前期的工作，弄好之后，咱就像之前讷谟训练",
+  "authorized_scope": "Implement and validate D-TX-Pair then train seed42 from zero to40k, five serial stages8k; only TX paired supervision coefficient0.5 to0; keep shadow collection and full original D otherwise",
+  "ordered_variants": [
+    "d-tx-pair-off"
+  ],
+  "seed": 42,
+  "steps_each": 40000,
+  "total_development_real_steps": 40000,
+  "extra_seed_authorized": false,
+  "extra_budget_authorized": false,
+  "route_event_supervision": "event_q_on_v1",
+  "shadow_collection": "retained",
+  "reference": "original full D seed42, existing frozen records reused",
+  "night_pause_20261024_expired_not_daily": true
+}

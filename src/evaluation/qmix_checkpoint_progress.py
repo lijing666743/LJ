@@ -81,6 +81,7 @@ def _read_completed(runner):
         "config_hash": runner.config.config_hash, "training_steps": runner.training_steps,
         "source_training_config_hash": runner.source_config_hash,
         "source_training_budget_steps": runner.training_budget,
+        "c_feature_backbone_mode": runner.backbone_mode,
         "checkpoint_kind": runner.checkpoint_kind,
         "evaluation_purpose": "development_checkpoint", "network_updates": 0,
         "exploration": False, "device": str(runner.device), "dtype": "float32",
@@ -204,7 +205,9 @@ class QMIXCheckpointProgressRunner:
                         baseline_matches += 1
                     baseline[key] = fixed
                 scene_rows.append({"training_steps": source["training_steps"], "training_seed": self.config.seed,
-                    "method_id": method, "evaluation_seed": seed, **record["metrics"],
+                    "method_id": method, "evaluation_seed": seed,
+                    "c_feature_backbone_mode": self.config.training.qmix.c_feature_backbone_mode,
+                    **record["metrics"],
                     "checkpoint_sha256": source["sha256"], "action_trace_sha256": record["action_trace_sha256"],
                     "external_trace_sha256": record["external_trace_sha256"]})
             for method in method_suite(self.config):
@@ -213,7 +216,9 @@ class QMIXCheckpointProgressRunner:
                 completed = sum(row["completed"] for row in metrics)
                 energy = sum(row["total_energy_j"] for row in metrics)
                 rows.append({"training_steps": source["training_steps"], "training_seed": self.config.seed,
-                    "method_id": method, "generated": generated, "completed": completed,
+                    "method_id": method,
+                    "c_feature_backbone_mode": self.config.training.qmix.c_feature_backbone_mode,
+                    "generated": generated, "completed": completed,
                     "completion_ratio": completed/generated if generated else None,
                     "expired": sum(row["expired"] for row in metrics),
                     "truncated": sum(row["truncated"] for row in metrics),
@@ -229,6 +234,7 @@ class QMIXCheckpointProgressRunner:
                           "of": len(inventory), "reused": saved is not None})
         manifest = {"schema": "qmix_checkpoint_progress.v1", "series_id": series_id,
             "training_seed": self.config.seed, "training_config_hash": self.config.config_hash,
+            "c_feature_backbone_mode": self.config.training.qmix.c_feature_backbone_mode,
             "checkpoints": inventory, "evaluation_seeds": list(self.config.evaluation.evaluation_seeds),
             "method_suite": list(method_suite(self.config)), "primary_report_step": inventory[-1]["training_steps"],
             "checkpoint_selection": "fixed_budget_end; intermediate points describe learning only",

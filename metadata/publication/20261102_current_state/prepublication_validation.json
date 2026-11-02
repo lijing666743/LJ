@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scientific_sources_checked": 470,
+  "scientific_sources_unchanged": true,
+  "local_final_models_indexed": 17,
+  "source_or_learning_configuration_modified": false,
+  "original_head_unchanged": true,
+  "original_index_unchanged": true,
+  "protected_trees_not_enumerated": [
+    ".agents",
+    "knowledge"
+  ],
+  "per_file_limit_bytes": 52428800,
+  "secret_pattern_scan_matches": 0,
+  "regression": {
+    "command": "D:/Miniconda/python.exe -m pytest -p no:cacheprovider tests/test_config_cli_runner.py tests/test_environment_gate0.py tests/test_ablation_review_20261102.py -q",
+    "passed": 62,
+    "subtests_passed": 22,
+    "seconds": 30.82
+  },
+  "new_production_training_steps": 0,
+  "new_model_evaluations": 0,
+  "new_figures": 0,
+  "publication_transport": "isolated native Git via existing system proxy 127.0.0.1:7890; per-command override only",
+  "manifest_files": 5935,
+  "manifest_bytes": 284340547,
+  "github_connector_write_attempt": {
+    "status": 403,
+    "message": "Resource not accessible by integration",
+    "remote_ref_changed": false
+  },
+  "active_entry_links_checked": 25,
+  "active_entry_links_missing": 0,
+  "unchanged_prior_publication_files_retained": 79,
+  "staging_manifest_file_hashes_verified": 5935,
+  "isolated_cli_help_exit_code": 0
+}

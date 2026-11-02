@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "pages": 17,
+  "body_chinese_characters": 6612,
+  "references": 28,
+  "original_diagrams": 4,
+  "visual_review": "all 17 final page PNGs inspected",
+  "output_sha256": "309516b1462da5eafde06d9367549c2d6da2c066460f6f3cb469cdf5323c6787",
+  "source_files": [
+    {
+      "path": "C:\\Users\\李静\\Desktop\\文件\\开题参考\\深度强化学习在异构网络接入优化中的应用研究.docx",
+      "sha256": "07b98c142d886665b5b13a82a3bca08461f8d73a3f3d1eac7a937f0cb35954bd"
+    },
+    {
+      "path": "C:\\Users\\李静\\Desktop\\文件\\开题参考\\3_基于非连续接收和MDP的终端节能优化方法研究.docx",
+      "sha256": "685c398f6a0a2e2d6fd746855e6203a3d481047ff948aa74e6e1cb6f8d564016"
+    },
+    {
+      "path": "C:\\Users\\李静\\Desktop\\文件\\开题参考\\基于强化学习的移动鲁棒性优化研究.docx",
+      "sha256": "f8105a741e145bfd9cdcd791d6c545953d886769671c78187903353a999f6c05"
+    }
+  ],
+  "base_sha256": "ec17539699838d136dd06ebbc9c6ae36019ab6b386432bef5ffe66b67d54884e"
+}

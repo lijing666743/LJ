@@ -395,7 +395,8 @@ class MAPPOTensorSpec:
             gat_layer_count=model.gat_layer_count,
             attention_head_count=model.attention_head_count,
             gru_hidden_dimension=model.gru_hidden_dimension,
-            route_private_backbone=model.route_private_backbone,
+            route_private_backbone=(model.route_private_backbone
+                and model.c_feature_backbone_mode != "shared_single_v1"),
         )
 
 
@@ -2125,6 +2126,7 @@ class CAGATMAPPOActor(nn.Module):
         )
         self.tx_upper_decoder_mode = config.training.mappo.tx_upper_decoder_mode
         self.cpu_scheduler_mode = config.training.mappo.cpu_scheduler_mode
+        self.c_feature_backbone_mode = config.training.mappo.c_feature_backbone_mode
         self.route_private_backbone = config.training.mappo.route_private_backbone
         hidden = self.spec.encoder_hidden_dimension
         with torch.random.fork_rng(devices=[]):
@@ -2245,6 +2247,15 @@ class CAGATMAPPOActor(nn.Module):
             from .unified_route import build_unified_route_decoder
             self.action_heads["route"] = build_unified_route_decoder(
                 self.spec, config.seed, config=config)
+
+        if self.c_feature_backbone_mode == "shared_single_v1":
+            # Construct every historical C module first, preserving same-seed
+            # surviving weights and RNG draws. These are discarded copies,
+            # never aliases or a second forward path. MAPPOTensorSpec already
+            # describes the actual single-lane geometry for rollout/restore.
+            for name in ("self_encoder", "public_encoder", "graph_encoder", "gru"):
+                delattr(self, "route_" + name)
+            self.route_private_backbone = False
 
     @property
     def route_parameter_prefixes(self) -> tuple[str, ...]:

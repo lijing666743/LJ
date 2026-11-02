@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "retired_files": 72,
+  "retired_bytes": 39062971956,
+  "retained_models_sha_checked": 58,
+  "ancestor_finals_kept": 32,
+  "drive_free_increase_bytes": 39062814720,
+  "scope": "Bytes and saved provenance checks only; no model deserialization or experiment execution"
+}

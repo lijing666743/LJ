@@ -1,0 +1,9 @@
+{
+  "created_at_utc": "2026-10-31T08:18:55.259702+00:00",
+  "kind": "negative_restore_test_output_isolation",
+  "cause": "Reverse wrong-mode check correctly hit an already-existing target artifact guard before testing the mode guard",
+  "correction": "Give each negative restore a distinct empty output target; reuse completed positive engineering checkpoints only with actual state/history/receipt checks",
+  "production_started": false,
+  "all_prior_attempts_retained": true,
+  "no_training_restart_or_recomputation": true
+}

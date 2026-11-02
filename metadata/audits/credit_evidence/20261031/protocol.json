@@ -1,0 +1,72 @@
+{
+  "status": "LOCKED_BEFORE_NEW_RESULTS",
+  "scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "validation_jobs": [
+    "D:\\My_project_li\\metadata\\audits\\credit_evidence\\20261031\\jobs\\responsibility42.json",
+    "D:\\My_project_li\\metadata\\audits\\credit_evidence\\20261031\\jobs\\off42.json",
+    "D:\\My_project_li\\metadata\\audits\\credit_evidence\\20261031\\jobs\\uniform42.json"
+  ],
+  "primary_metric": "completion_ratio",
+  "secondary": [
+    "total_energy_j",
+    "energy_per_completed_task_j",
+    "completed_task_weighted_e2e_delay_s"
+  ],
+  "actual_validation_episodes": 60,
+  "learned_policies": 3,
+  "fixed_baseline_episodes": 0,
+  "validation_not_untouched_final_test": true,
+  "production_order": [
+    "responsibility",
+    "uniform"
+  ],
+  "training_pair_final_evaluation_scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "production_final_episodes_per_arm": 20,
+  "no_performance_based_early_stopping": true,
+  "training_steps_per_arm": 40000,
+  "comparison_boundary": "Same-scene paired descriptions; all seeds shown; no significance or equivalence claim from two training seeds",
+  "old_source_and_results_retained": true,
+  "worker_sha256": "8f01164dd5ac450a46589bd470d8eec2e330df8c5e4485457806adf39102279d"
+}

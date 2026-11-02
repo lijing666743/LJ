@@ -1,0 +1,20 @@
+{
+  "schema": "credit_evidence_zero_training_recovery_launch.v1",
+  "status": "PASS",
+  "observed_at_utc": "2026-11-01T02:39:57.526322+00:00",
+  "native_exec_session_id": 68717,
+  "actual_native_session_observed": true,
+  "supervisor_pid": 11512,
+  "frozen_evaluation_child_pid": 30024,
+  "lock_owner_verified": true,
+  "previous_native_session_id": 90388,
+  "previous_native_exit_code": 1,
+  "recovery_started_at_utc": "2026-11-01T02:39:35.004123+00:00",
+  "actual_phase": "CPU_final_frozen_evaluation",
+  "active_console": "D:\\My_project_li\\logs\\credit_evidence\\20261031\\recovery_20261101\\uniform43_final_evaluation.log",
+  "supervisor_console": "D:\\My_project_li\\logs\\credit_evidence\\20261031\\recovery_20261101\\supervisor_native_session.log",
+  "preflight_sha256": "18ea386bf16f775efd185bda1deefc525233e884165285d4e2c8f8b672c790b2",
+  "new_training_steps": 0,
+  "new_optimizer_updates": 0,
+  "only_missing_final_frozen_episodes": 20
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "action": "exclusive_copy_of_identical_accepted_PPT",
+  "source": "D:/My_project_li/sections/presentations/editable_background_slide_20261028/build/candidate.pptx",
+  "target": "D:/My_project_li/sections/presentations/editable_background_slide_20261028/output/选题背景及意义_可编辑重绘版.pptx",
+  "sha256": "ea6845431e7db6bd22c89d419ab554fe3a7b47392cad6a5f51948258e1578f94",
+  "source_preserved": true,
+  "preexisting_missing_output": true,
+  "restored_at_utc": "2026-10-30T01:39:10.8997398Z"
+}

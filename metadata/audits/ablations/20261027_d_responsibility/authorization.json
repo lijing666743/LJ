@@ -1,0 +1,51 @@
+{
+  "schema": "d_responsibility_conditional_authorization.v1",
+  "recorded_at_utc": "2026-10-27T13:40:12.031907+00:00",
+  "human_instruction": "那我希望当前的消融实验彻底完成之后，您能自动开启下一项消融实验",
+  "resolved_next_experiment": "D-Responsibility, as recommended immediately before this authorization",
+  "authorized_actions_after_predecessor_complete": [
+    "Freeze current sources/configurations",
+    "Implement sole responsibility-TD auxiliary coefficient1-to0 treatment",
+    "Run required engineering/default-compatibility/restoration/frozen-evaluation gates",
+    "Launch one native serial seed42 from-zero40k campaign",
+    "Hourly read-only progress and stage result reporting"
+  ],
+  "predecessor_audit": "metadata/audits/ablations/20261026_d_tx_pair",
+  "predecessor_required_status": "completed",
+  "predecessor_real_steps": 40000,
+  "predecessor_required_frozen_records": 200,
+  "predecessor_final_training_evaluation_comparison_required": "PASS",
+  "predecessor_final_table_required_in_this_chat": true,
+  "predecessor_native_supervisor_must_finish": true,
+  "seed": 42,
+  "new_development_real_steps_authorized": 40000,
+  "stages": [
+    8000,
+    16000,
+    24000,
+    32000,
+    40000
+  ],
+  "reference": "Original full D seed42 frozen results at matching budgets; reuse saved records",
+  "sole_intervention": "Responsibility TD auxiliary loss coefficient1-to0; retain raw loss/targets/credit facts",
+  "retained": {
+    "team_TD": "original",
+    "route_event_Q": "ON original coefficient1",
+    "task_value": "ON coefficient0.5",
+    "TX_pair_supervision": "ON coefficient0.5",
+    "TX_shadow_collection": "original retained",
+    "responsibility_reward_attributions_and_labels": "original retained; downstream Route/TX consumers unchanged",
+    "architecture": "original D dual-private",
+    "optimizer": "legacy rates/groups",
+    "reward_environment_action_masks": "original unchanged"
+  },
+  "no_continuation_from_TX_off_checkpoint": true,
+  "no_new_source_changes_until_predecessor_complete": true,
+  "additional_seeds_authorized": false,
+  "additional_experiments_authorized": false,
+  "physical_ablation_authorized": false,
+  "automatic_training_retry_after_failure_authorized": false,
+  "night_pause_20261024_expired_not_daily": true,
+  "progress_frequency": "Asia/Shanghai hourly at hour; no10min or30min jobs",
+  "claim_boundary": "Single-seed descriptive ablation; fixed40k primary; do not select best intermediate checkpoint"
+}

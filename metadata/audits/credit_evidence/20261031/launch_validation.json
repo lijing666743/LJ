@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-10-31T08:24:30.483426+00:00",
+  "native_exec_session_id": 90388,
+  "supervisor_pid": 16164,
+  "initial_evaluation_child_pid": 27072,
+  "started_at_utc": "2026-10-31T08:23:44.983772+00:00",
+  "phase": "CPU_independent_validation",
+  "production_training_started_at_launch": false,
+  "preflight_sha256": "a120feca46fad0a5bf33cbaac11204f43028239ebf1355e102a3c8d46f4a7d24",
+  "authorization_sha256": "6944ea767b99ea7c9e5012f83f4a7e3bba0e81a990aa11e457ae691b9c887e20",
+  "protocol_sha256": "271244511fd71b1e1447b0848940436131c03cfffd02d7c49eaf6cb3511c37d5",
+  "exclusive_lock_owner_matches": true,
+  "source_matches_actual_passed_preflight": true,
+  "scope": "Actual unique supervisor/CPU validation launch; no claim of completed new scene or production training yet"
+}

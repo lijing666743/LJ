@@ -1,0 +1,20 @@
+{
+  "schema": "credit_frozen_job.v1",
+  "label": "engineering-off43-cpu",
+  "checkpoint": "D:\\My_project_li\\logs\\engineering\\credit_evidence_off43_20261101\\cpu\\512\\c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-226dca028744__git-eb1140cefc4a\\checkpoints\\final.pt",
+  "checkpoint_sha256": "31525e83212d386b883e4454bf76731ae279bd8a9b81fb8beb0c83c2540a945c",
+  "runtime": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\credit_evidence_off43_20261101",
+  "runtime_manifest_sha256": "e02c6a5fd8bfcc1e502cc35a136bcf22c76724c99bdac9245f5e259659c67732",
+  "scenes": [
+    1042
+  ],
+  "horizon": 32,
+  "expected_steps": 512,
+  "output": "D:\\My_project_li\\logs\\engineering\\credit_evidence_off43_20261101\\frozen\\cpu",
+  "method_suite": [
+    "c_feature_credit_qmix"
+  ],
+  "worker_sha256": "8f01164dd5ac450a46589bd470d8eec2e330df8c5e4485457806adf39102279d",
+  "purpose": "independent_validation_not_final_test",
+  "job_path": "D:\\My_project_li\\metadata\\audits\\credit_evidence\\20261031_off43\\engineering_jobs\\cpu.json"
+}

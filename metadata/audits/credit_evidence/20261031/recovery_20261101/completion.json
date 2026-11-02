@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "new_training_steps": 0,
+  "new_optimizer_updates": 0,
+  "new_frozen_episodes": 20,
+  "old_four_models_reused_without_simulation": true,
+  "comparison_csv": "D:\\My_project_li\\dashboard_logs\\credit_evidence\\20261031\\matched_pair_all_models.csv",
+  "training_checkpoint_bytes_unchanged": true
+}

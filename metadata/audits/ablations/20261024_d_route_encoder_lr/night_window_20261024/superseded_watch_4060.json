@@ -1,0 +1,11 @@
+{
+  "schema": "d_lr_night_window_controller_replacement.v1",
+  "status": "PASS",
+  "replaced_at_utc": "2026-10-24T14:04:36.3006757+00:00",
+  "stopped_controller_pid": 4060,
+  "reason": "Replace still-waiting operational controller after final UTC parsing and stale orphan parent-ID handling validation.",
+  "state_before": "watch_waiting",
+  "suspended_process_count": 0,
+  "campaign_or_trainer_stopped": false,
+  "historical_launch_receipt_preserved": true
+}

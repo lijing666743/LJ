@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+import json
+from pathlib import Path
 from typing import Callable, Iterable
 
-from .artifacts import preflight_formal_training_artifacts
-from .config import RunConfig
+from .artifacts import atomic_write_bytes_group, preflight_formal_training_artifacts
+from .config import CHECKPOINT_KIND_PERIODIC_RESUME, RunConfig
 from .execution import ExecutionContext, validate_execution_context
 
 
@@ -249,6 +251,8 @@ def ca_gat_mappo_training_handler(
             )
             if context.check_resume:
                 raise RuntimeError("resume check must stop in the CLI before training dispatch")
+            if context.pause_at_step is not None:
+                return _pause_c_shared_training(trainer, config, context.pause_at_step)
             training = trainer.train_with_checkpoints()
         else:
             matched_writer = None
@@ -272,6 +276,8 @@ def ca_gat_mappo_training_handler(
                     matched_diagnostic_writer=matched_writer,
                 )
             )
+            if context.pause_at_step is not None:
+                return _pause_c_shared_training(trainer, config, context.pause_at_step)
             if config.launch_profile == "rl-formal":
                 training = trainer.train_with_checkpoints()
             else:
@@ -328,6 +334,42 @@ def ca_gat_mappo_training_handler(
             if live_diagnostic_path is None
             else (*diagnostics.artifacts, live_diagnostic_path)
         ),
+    )
+
+
+def _pause_c_shared_training(trainer, config: RunConfig, step: int) -> RunResult:
+    """Publish actual periodic progress without generating final-run artifacts."""
+
+    checkpoint = trainer.train_until_periodic_checkpoint(environment_steps=step)
+    state = trainer._training_checkpoint_state(CHECKPOINT_KIND_PERIODIC_RESUME)
+    diagnostics = trainer._diagnostics_checkpoint_state()
+    if state["collected_environment_transitions"] != step or state["training_complete"]:
+        raise RuntimeError("periodic pause returned a different or completed training state")
+    summary_path = Path(checkpoint).parent.parent / f"periodic_pause_{step}.json"
+    summary = {
+        "status": "paused", "checkpoint_kind": CHECKPOINT_KIND_PERIODIC_RESUME,
+        "run_id": config.run_id, "config_hash": config.config_hash,
+        "periodic_checkpoint": str(Path(checkpoint).resolve()),
+        "training_state": state,
+        "episode_history_count": len(diagnostics["episode_history"]),
+        "ppo_update_history_count": len(diagnostics["ppo_update_history"]),
+        "latest_episode": (diagnostics["episode_history"][-1]
+                           if diagnostics["episode_history"] else None),
+        "latest_ppo_update": (diagnostics["ppo_update_history"][-1]
+                              if diagnostics["ppo_update_history"] else None),
+        "full_history_location": "periodic_checkpoint.diagnostics_state",
+        "final_artifacts_written": False,
+    }
+    atomic_write_bytes_group(
+        [(summary_path, (json.dumps(summary, ensure_ascii=False, indent=2,
+                                   sort_keys=True, allow_nan=False) + "\n").encode("utf-8"))],
+        group_name="C shared periodic pause receipt")
+    return RunResult(
+        status="paused", run_id=config.run_id, mode=config.mode, method_id=config.method_id,
+        message=(f"C shared training paused at {step} real steps; "
+                 f"pending_rollout={state['active_rollout_length']}; "
+                 "continue from the periodic checkpoint with the unchanged configuration"),
+        artifacts=(str(checkpoint), str(summary_path)),
     )
 
 

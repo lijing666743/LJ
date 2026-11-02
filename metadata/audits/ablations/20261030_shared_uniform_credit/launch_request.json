@@ -1,0 +1,7 @@
+{
+  "config_hash": "302a3c5d178bef9bb286cb509ff0ef0c9eea71abfe6d02cdf38965d381187e3c",
+  "supervision": "independent_hidden_process_with_direct_file_child_console",
+  "supervisor_pid_registered": 25672,
+  "requested_at_utc": "2026-10-30T09:26:32.8821466Z",
+  "status": "spawn_requested_actual_state_verification_pending"
+}

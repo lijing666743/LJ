@@ -195,14 +195,86 @@ class SequenceReplay:
         return result
 
 
+LEGACY_OPTIMIZER_MODE = "legacy_route_scaled_v1"
+MATCHED_ROUTE_ENCODER_MODE = "route_encoder_base_v1"
+ROUTE_ENCODER_PREFIXES = tuple("agent.backbone.route_" + name + "." for name in
+                               ("self_encoder", "public_encoder", "graph_encoder", "gru"))
+ROUTE_HEAD_PREFIX = "agent.backbone.action_heads.route."
+
+
+def optimizer_contract(config):
+    """Only the explicit LR ablation adds a new checkpoint contract.
+
+    Default checkpoint contracts and Adam groups retain their original shape.
+    No architecture, loss coefficient, or credit-routing decision changes here.
+    """
+    mode = config.training.qmix.c_feature_optimizer_mode
+    if mode == LEGACY_OPTIMIZER_MODE:
+        return None
+    if (mode != MATCHED_ROUTE_ENCODER_MODE or config.method_id != "c_feature_credit_qmix"
+            or config.training.qmix.c_feature_backbone_mode != "dual_private_v1"):
+        raise ValueError("Route encoder LR ablation requires dual-private C-feature QMIX")
+    return {"schema": "d_route_encoder_optimizer.v1", "mode": mode,
+            "base_lr": config.training.qmix.learning_rate,
+            "route_head_lr_scale": config.training.mappo.route_head_lr_scale,
+            "route_encoder_prefixes": list(ROUTE_ENCODER_PREFIXES),
+            "slow_route_head_prefix": ROUTE_HEAD_PREFIX,
+            "group_order": ["base", "route_head_scaled"]}
+
+
+def optimizer_parameter_groups(learner):
+    """Report actual parameter membership and rates, including saved Adam order."""
+    names = {id(parameter): name for name, parameter in learner.online.named_parameters()}
+    return [{"index": index, "lr": group["lr"],
+             "parameter_names": [names[id(parameter)] for parameter in group["params"]],
+             "parameter_count": sum(parameter.numel() for parameter in group["params"])}
+            for index, group in enumerate(learner.optimizer.param_groups)]
+
+
+def validate_optimizer_checkpoint(learner, data):
+    """Reject an ablation checkpoint that would silently restore a different LR.
+
+    Adam.load_state_dict restores saved rates and can overwrite the requested
+    mode. Compare both the named audit and real optimizer state before loading.
+    Historical checkpoints have no extra optimizer audit and retain old rules.
+    """
+    expected = optimizer_contract(learner.config)
+    if expected is None:
+        if "optimizer_partition" in data.get("implementation_contract", {}):
+            raise ValueError("QMIX optimizer mode differs from requested configuration")
+        # Event-only treatment keeps legacy rates but explicitly audits their
+        # real membership and saved values rather than silently relabeling them.
+        if (learner.config.training.qmix.route_event_supervision_mode == "event_q_on_v1"
+                and learner.config.training.qmix.tx_pair_supervision_mode == "paired_q_on_v1"
+                and learner.config.training.qmix.responsibility_td_supervision_mode == "responsibility_td_on_v1"):
+            return
+    elif data.get("implementation_contract", {}).get("optimizer_partition") != expected:
+        raise ValueError("QMIX optimizer mode/partition contract differs")
+    manifest = optimizer_parameter_groups(learner)
+    if data.get("optimizer_parameter_groups") != manifest:
+        raise ValueError("QMIX optimizer parameter groups differ")
+    groups = data.get("optimizer", {}).get("param_groups", [])
+    current = learner.optimizer.state_dict()["param_groups"]
+    if len(groups) != len(current):
+        raise ValueError("QMIX saved optimizer group count differs")
+    for saved, required in zip(groups, current):
+        if saved != required:
+            raise ValueError("QMIX saved optimizer learning rates/membership/options differ")
+
+
 class QMIXLearner:
     def __init__(self, config: RunConfig, device="cpu"):
         self.config = config
         self.online = FactorizedQMIX(config).to(device)
         self.target = copy.deepcopy(self.online).requires_grad_(False).eval()
         parameters=[p for p in self.online.parameters() if p.requires_grad]
+        partition = optimizer_contract(config)
         if config.method_id=="c_feature_credit_qmix":
             prefixes=tuple("agent.backbone."+prefix for prefix in self.online.agent.backbone.route_parameter_prefixes)
+            if partition is not None:
+                # Only four private encoders move into the existing base group.
+                # Route scoring heads stay slow; model construction is untouched.
+                prefixes = (ROUTE_HEAD_PREFIX,)
             route=[p for name,p in self.online.named_parameters() if p.requires_grad and name.startswith(prefixes)]
             route_ids={id(p) for p in route}
             parameters=[{"params":[p for p in parameters if id(p) not in route_ids]},

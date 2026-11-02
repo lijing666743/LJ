@@ -1,0 +1,50 @@
+{
+  "status": "SOURCE_PROVENANCE_REVIEW_REQUIRED",
+  "old_receipt_inputs": 421,
+  "mismatches": [
+    {
+      "original_path": "src/config.py",
+      "expected_sha256": "6bb74c919e978622b4ed72b08d8a6542001ab7fd2978546f361e6e4a1cd14ec4",
+      "current_sha256": "e670cff1d02a546b3d89068b1c183688d54eb779b8b8e616c478e6ef3993862b",
+      "frozen_matches": [
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_uniform_credit_20261030\\src\\config.py"
+      ]
+    },
+    {
+      "original_path": "src/evaluation/qmix_runner.py",
+      "expected_sha256": "f4dc99ef42aac0d60a58f30273bf5968d8e7a7d8d8760108b80d0f819e85bfd8",
+      "current_sha256": "c17b3ccfedf9c00d6c8860279ef8ac644a8b81a1caf670b74c04b9033b0a3aa4",
+      "frozen_matches": [
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_responsibility_20261029\\src\\evaluation\\qmix_runner.py",
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_uniform_credit_20261030\\src\\evaluation\\qmix_runner.py"
+      ]
+    },
+    {
+      "original_path": "src/models/c_feature_qmix_credit.py",
+      "expected_sha256": "0282aa1514e0b09ae7e4a2a2b519e92149767b22fccb3e69f218c3379f5603fe",
+      "current_sha256": "52ed31d8ba5e401c170693edc59db15ac948a86beb78a7894e942c44c84fa210",
+      "frozen_matches": [
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_responsibility_20261029\\src\\models\\c_feature_qmix_credit.py",
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_uniform_credit_20261030\\src\\models\\c_feature_qmix_credit.py"
+      ]
+    },
+    {
+      "original_path": "src/models/qmix_trainer.py",
+      "expected_sha256": "640626d008a1fb10d61d114603726c6719addeb82325c73775c77dd885998358",
+      "current_sha256": "198e7b702091cab2837b9046eda1ee5562716f58957fccb43edf37271b99cd30",
+      "frozen_matches": [
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_uniform_credit_20261030\\src\\models\\qmix_trainer.py"
+      ]
+    },
+    {
+      "original_path": "src/evaluation/qmix_responsibility_telemetry.py",
+      "expected_sha256": "533336e204ff79774e6d0d0cf5facc2de526e36a464e91508ff7271da67318f5",
+      "current_sha256": "1b1595784f99c2fb3f8666f969e28872563047a109b46dc3da521e4448276d2f",
+      "frozen_matches": [
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_responsibility_20261029\\src\\evaluation\\qmix_responsibility_telemetry.py",
+        "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\pre_shared_uniform_credit_20261030\\src\\evaluation\\qmix_responsibility_telemetry.py"
+      ]
+    }
+  ],
+  "raw_results_modified_by_analysis": false
+}

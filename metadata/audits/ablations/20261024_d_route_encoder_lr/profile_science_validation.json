@@ -1,0 +1,36 @@
+{
+  "schema": "d_lr_profile_science_check.v1",
+  "status": "PASS",
+  "configurations": {
+    "8000": {
+      "path": "experiments/ablations/d-route-encoder-lr/configs/d-lr-seed42-8k.json",
+      "config_hash": "e5b0879859c7518de565ca7813d4afd6b0e316e68466ad482dd71379b0dfd963",
+      "file_sha256": "e3ba9d4c60c02bb471d675dde13580430875f620dc4ebae26d8251ba837c98f0"
+    },
+    "16000": {
+      "path": "experiments/ablations/d-route-encoder-lr/configs/d-lr-seed42-16k.json",
+      "config_hash": "7956dd45fc42c8f9019a4350b51f3f17aa68304d00dcf60a04fad203d614c770",
+      "file_sha256": "16b38b9ee5c68c2ac9acbb2b22673a2f22488bb3ed08f67bf66026e1f87a02b8"
+    },
+    "24000": {
+      "path": "experiments/ablations/d-route-encoder-lr/configs/d-lr-seed42-24k.json",
+      "config_hash": "cb0690cbd2306c5034a728b59e3b95623ea8368f1f49c41251d2d32a10f3a68e",
+      "file_sha256": "0a51b033fdda380e7cd71e064c6b035bec2a9a8d940ca33ba500e259813f2145"
+    },
+    "32000": {
+      "path": "experiments/ablations/d-route-encoder-lr/configs/d-lr-seed42-32k.json",
+      "config_hash": "7c60c3ca777250f7b5fd1d2698de85b783401e116fdb183b6e8f63688bfe1b6e",
+      "file_sha256": "72a6bd406dc4bc9f06db7bb08d86404bb69f904bb5b782e0d924acf3421b30ed"
+    },
+    "40000": {
+      "path": "experiments/ablations/d-route-encoder-lr/configs/d-lr-seed42-40k.json",
+      "config_hash": "f6083a14365b36ce8a118b3b2e9b9ebf400defa66ce66b4e743fc7f3ba178ece",
+      "file_sha256": "f969b36b547adb8cb0f00d7beab0539a29937c43ccbb12d9dcf4fc7ce201f2fa"
+    }
+  },
+  "only_mode_and_three_outputs_differ_from_matched_original_D": true,
+  "between_new_stages_only_two_budget_caps_and_outputs_differ": true,
+  "training_seed": 42,
+  "target_steps": 40000,
+  "C_task_cancelled": true
+}

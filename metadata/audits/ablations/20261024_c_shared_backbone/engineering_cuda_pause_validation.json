@@ -1,0 +1,29 @@
+{
+  "schema": "c_shared_training_stage_validation.v1",
+  "status": "PASS",
+  "config_hash": "801d5924a93b4198133dfd4901a896cecfb043fc03df29f6137e576721997c15",
+  "training_steps": 320,
+  "checkpoint_kind": "PERIODIC_RESUME",
+  "source_checkpoint": "D:\\My_project_li\\logs\\ablations\\c_shared_backbone\\seed42\\cuda_smoke\\ca_gat_mappo__remote_stress_v2__seed-42__cfg-801d5924a93b__git-eb1140cefc4a\\checkpoints\\step_320.pt",
+  "source_checkpoint_sha256": "c5ad798efa540c5355f98a5adeb4b05ecefc9cc0f9a6077ea5bbe4f75e315aec",
+  "training_state": {
+    "policy_version": 1,
+    "started_episodes": 10,
+    "completed_episodes": 10,
+    "next_episode_index": 10,
+    "collected_environment_transitions": 320,
+    "optimized_transitions": 256,
+    "ppo_update_count": 1,
+    "unused_final_tail_transitions": 0,
+    "training_complete": false,
+    "active_rollout_length": 64,
+    "active_rollout_policy_version": 1
+  },
+  "finite_tensor_count": 3093,
+  "episode_history_count": 10,
+  "ppo_update_history_count": 1,
+  "previous_history_exact": null,
+  "shared_recurrent_dimension": 128,
+  "final_artifact_validation": null,
+  "claim_boundary": "Actual single-seed development training; no architecture superiority claim"
+}

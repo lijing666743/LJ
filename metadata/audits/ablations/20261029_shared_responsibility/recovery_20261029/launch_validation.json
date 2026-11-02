@@ -1,0 +1,32 @@
+{
+  "schema": "shared_responsibility_recovery_actual_launch.v1",
+  "status": "PASS",
+  "verified_at_utc": "2026-10-29T14:03:30.5229301Z",
+  "supervisor_pid": 12868,
+  "training_child_pid": 28680,
+  "processes": [
+    {
+      "ProcessId": 12868,
+      "ParentProcessId": 12604,
+      "CreationDate": "2026-10-29T22:01:42.939636+08:00",
+      "CommandLine": "\"D:\\Miniconda\\python.exe\" -u -B -X utf8 -m src.training.shared_responsibility_recovery run"
+    },
+    {
+      "ProcessId": 28680,
+      "ParentProcessId": 12868,
+      "CreationDate": "2026-10-29T22:01:48.182897+08:00",
+      "CommandLine": "D:\\Miniconda\\python.exe -u -B -X utf8 main.py --config D:\\My_project_li\\experiments\\ablations\\shared-responsibility\\configs\\shared-responsibility-off-seed42-40k.json --resume-from logs\\ablations\\shared_responsibility\\seed42\\shared-responsibility-off\\40k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a\\checkpoints\\step_004000.pt"
+    }
+  ],
+  "config_hash": "1d6287bb4eaaa9fd0457acf499517a8de835b5a0f66cfb6714fb641e810ecaa1",
+  "checkpoint_steps": 4000,
+  "checkpoint_episodes": 8,
+  "checkpoint_optimizer_updates": 97,
+  "supervision": "independent_hidden_Windows_process",
+  "active_console": "D:\\My_project_li\\metadata\\audits\\ablations\\20261029_shared_responsibility\\recovery_20261029\\training_console.log",
+  "canonical_log_directory": "D:/My_project_li/logs/ablations/shared_responsibility/seed42/shared-responsibility-off/recovery_20261029",
+  "ordinary_console_aliases": "NTFS hard links; audit and logs views share the exact same bytes",
+  "intermediate_frozen_evaluation": false,
+  "final_target_steps": 40000,
+  "original_session_15477": "Ended by Windows planned update restart; never reuse"
+}

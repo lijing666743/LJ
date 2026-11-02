@@ -1,0 +1,102 @@
+Resolved RunConfig: mode=rl, method_id=ca_gat_mappo, scenario_id=remote_stress_v2, seed=42, run_id=ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+CA-GAT-MAPPO progress: episode=1/80, collected_transitions=500/40000, ppo_updates=1, episode_reward=-89.9739, completion_count=20, expiration_count=96, actor_loss=0.810289, critic_loss=0.38363, entropy=1.94219, device=cuda:0
+CA-GAT-MAPPO progress: episode=2/80, collected_transitions=1000/40000, ppo_updates=3, episode_reward=-85.9872, completion_count=22, expiration_count=93, actor_loss=1.09872, critic_loss=0.513818, entropy=1.8075, device=cuda:0
+CA-GAT-MAPPO progress: episode=3/80, collected_transitions=1500/40000, ppo_updates=5, episode_reward=-107.069, completion_count=17, expiration_count=108, actor_loss=0.595762, critic_loss=0.418494, entropy=1.72061, device=cuda:0
+CA-GAT-MAPPO progress: episode=4/80, collected_transitions=2000/40000, ppo_updates=7, episode_reward=-76.6035, completion_count=19, expiration_count=85, actor_loss=0.456884, critic_loss=0.411623, entropy=1.55818, device=cuda:0
+CA-GAT-MAPPO progress: episode=5/80, collected_transitions=2500/40000, ppo_updates=9, episode_reward=-96.685, completion_count=20, expiration_count=100, actor_loss=0.521125, critic_loss=0.670384, entropy=1.29098, device=cuda:0
+CA-GAT-MAPPO progress: episode=6/80, collected_transitions=3000/40000, ppo_updates=11, episode_reward=-85.9518, completion_count=20, expiration_count=93, actor_loss=0.585095, critic_loss=0.403363, entropy=1.9552, device=cuda:0
+CA-GAT-MAPPO progress: episode=7/80, collected_transitions=3500/40000, ppo_updates=13, episode_reward=-29.7897, completion_count=42, expiration_count=62, actor_loss=-0.223073, critic_loss=0.183904, entropy=1.31553, device=cuda:0
+CA-GAT-MAPPO progress: episode=8/80, collected_transitions=4000/40000, ppo_updates=15, episode_reward=-73.8121, completion_count=24, expiration_count=84, actor_loss=0.506835, critic_loss=0.409387, entropy=1.37501, device=cuda:0
+CA-GAT-MAPPO progress: episode=9/80, collected_transitions=4500/40000, ppo_updates=17, episode_reward=-81.4984, completion_count=24, expiration_count=92, actor_loss=0.322544, critic_loss=0.372298, entropy=1.54129, device=cuda:0
+CA-GAT-MAPPO progress: episode=10/80, collected_transitions=5000/40000, ppo_updates=19, episode_reward=-44.5782, completion_count=32, expiration_count=67, actor_loss=0.215387, critic_loss=0.212283, entropy=1.66748, device=cuda:0
+CA-GAT-MAPPO progress: episode=11/80, collected_transitions=5500/40000, ppo_updates=21, episode_reward=-88.5124, completion_count=24, expiration_count=95, actor_loss=0.775691, critic_loss=0.511483, entropy=1.4539, device=cuda:0
+CA-GAT-MAPPO progress: episode=12/80, collected_transitions=6000/40000, ppo_updates=23, episode_reward=-97.4381, completion_count=16, expiration_count=98, actor_loss=0.0591557, critic_loss=0.204969, entropy=1.45001, device=cuda:0
+CA-GAT-MAPPO progress: episode=13/80, collected_transitions=6500/40000, ppo_updates=25, episode_reward=-52.1545, completion_count=29, expiration_count=70, actor_loss=0.596305, critic_loss=0.347712, entropy=1.38986, device=cuda:0
+CA-GAT-MAPPO progress: episode=14/80, collected_transitions=7000/40000, ppo_updates=27, episode_reward=-83.6455, completion_count=26, expiration_count=95, actor_loss=0.552517, critic_loss=0.397732, entropy=1.4599, device=cuda:0
+CA-GAT-MAPPO progress: episode=15/80, collected_transitions=7500/40000, ppo_updates=29, episode_reward=-96.7081, completion_count=18, expiration_count=99, actor_loss=0.613846, critic_loss=0.416487, entropy=1.51341, device=cuda:0
+CA-GAT-MAPPO progress: episode=16/80, collected_transitions=8000/40000, ppo_updates=31, episode_reward=-75.4677, completion_count=27, expiration_count=87, actor_loss=0.218997, critic_loss=0.327098, entropy=1.61388, device=cuda:0
+status=paused: C shared training paused at 8000 real steps; pending_rollout=64; continue from the periodic checkpoint with the unchanged configuration
+artifacts=logs\ablations\c_shared_backbone\seed42\40k\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\checkpoints\step_8000.pt, logs\ablations\c_shared_backbone\seed42\40k\ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a\periodic_pause_8000.json
+{"phase": "checkpoint_preflight", "checkpoint_steps": 4000}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1042, "completed": 113, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1042, "completed": 73, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1042, "completed": 100, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1042, "completed": 5, "generated": 135}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1043, "completed": 68, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1043, "completed": 60, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1043, "completed": 64, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1043, "completed": 5, "generated": 122}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1044, "completed": 95, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1044, "completed": 70, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1044, "completed": 92, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1044, "completed": 6, "generated": 117}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1045, "completed": 66, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1045, "completed": 61, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1045, "completed": 53, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1045, "completed": 6, "generated": 102}
+{"checkpoint_steps": 4000, "method_id": "ca_gat_mappo", "evaluation_seed": 1046, "completed": 72, "generated": 129}
+{"checkpoint_steps": 4000, "method_id": "local_only", "evaluation_seed": 1046, "completed": 59, "generated": 129}
+{"checkpoint_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1046, "completed": 62, "generated": 129}
+{"checkpoint_steps": 4000, "method_id": "random", "evaluation_seed": 1046, "completed": 5, "generated": 129}
+{"checkpoint_finished": 4000, "reused": false}
+{"phase": "checkpoint_preflight", "checkpoint_steps": 8000}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1042, "completed": 104, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1042, "completed": 73, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1042, "completed": 100, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1042, "completed": 5, "generated": 135}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1043, "completed": 68, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1043, "completed": 60, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1043, "completed": 64, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1043, "completed": 5, "generated": 122}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1044, "completed": 55, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1044, "completed": 70, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1044, "completed": 92, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1044, "completed": 6, "generated": 117}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1045, "completed": 59, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1045, "completed": 61, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1045, "completed": 53, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1045, "completed": 6, "generated": 102}
+{"checkpoint_steps": 8000, "method_id": "ca_gat_mappo", "evaluation_seed": 1046, "completed": 52, "generated": 129}
+{"checkpoint_steps": 8000, "method_id": "local_only", "evaluation_seed": 1046, "completed": 59, "generated": 129}
+{"checkpoint_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1046, "completed": 62, "generated": 129}
+{"checkpoint_steps": 8000, "method_id": "random", "evaluation_seed": 1046, "completed": 5, "generated": 129}
+{"checkpoint_finished": 8000, "reused": false}
+{"status": "PASS", "until_step": 8000, "new_checkpoints": 2, "reused_checkpoints": 0, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\c_shared_backbone\\seed42\\40k\\comparison\\C_vs_CShared_seed42_through_8000.csv", "stage_directory": "D:\\My_project_li\\metadata\\audits\\ablations\\20261024_c_shared_backbone\\stage_008000"}
+{"stage_completed": 8000, "evaluation_validation": "PASS", "comparison": [{"variant": "C", "training_seed": 42, "training_steps": 4000, "generated": 605, "completed": 280, "expired": 284, "truncated": 41, "completion_ratio": 0.4628099173553719, "total_energy_j": 142.68592995692717, "cpu_energy_j": 139.72596565523088, "tx_energy_j": 2.959964301696276, "energy_per_completed_task_j": 0.5095926069890256, "completed_task_weighted_e2e_delay_s": 0.47471428571428576, "total_reward": -63.5138267973994}, {"variant": "C-Shared", "training_seed": 42, "training_steps": 4000, "generated": 605, "completed": 414, "expired": 153, "truncated": 38, "completion_ratio": 0.684297520661157, "total_energy_j": 172.369090820188, "cpu_energy_j": 171.55083478545527, "tx_energy_j": 0.8182560347327409, "energy_per_completed_task_j": 0.4163504609183285, "completed_task_weighted_e2e_delay_s": 0.39705314009661835, "total_reward": 221.46290081143607}, {"variant": "C", "training_seed": 42, "training_steps": 8000, "generated": 605, "completed": 329, "expired": 233, "truncated": 43, "completion_ratio": 0.543801652892562, "total_energy_j": 149.11728433857456, "cpu_energy_j": 147.2341435699446, "tx_energy_j": 1.8831407686299713, "energy_per_completed_task_j": 0.45324402534521147, "completed_task_weighted_e2e_delay_s": 0.4299696048632219, "total_reward": 38.82044826788365}, {"variant": "C-Shared", "training_seed": 42, "training_steps": 8000, "generated": 605, "completed": 338, "expired": 224, "truncated": 43, "completion_ratio": 0.5586776859504132, "total_energy_j": 151.93082654696948, "cpu_energy_j": 148.9789128009235, "tx_energy_j": 2.9519137460459923, "energy_per_completed_task_j": 0.4494994868253535, "completed_task_weighted_e2e_delay_s": 0.4211834319526628, "total_reward": 56.263661394312415}]}
+{
+  "continuation": null,
+  "environment_steps_executed": 0,
+  "optimizer_updates_executed": 0,
+  "restored_state": {
+    "active_rollout_length": 64,
+    "active_rollout_policy_version": 31,
+    "collected_environment_transitions": 8000,
+    "completed_episodes": 16,
+    "next_episode_index": 16,
+    "optimized_transitions": 7936,
+    "policy_version": 31,
+    "ppo_update_count": 31,
+    "started_episodes": 16,
+    "training_complete": false,
+    "unused_final_tail_transitions": 0
+  },
+  "status": "resume_check_passed",
+  "target_environment_steps": 40000
+}
+Resolved RunConfig: mode=rl, method_id=ca_gat_mappo, scenario_id=remote_stress_v2, seed=42, run_id=ca_gat_mappo__remote_stress_v2__seed-42__cfg-a821fc6ba05b__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+CA-GAT-MAPPO progress: episode=17/80, collected_transitions=8500/40000, ppo_updates=33, episode_reward=-84.307, completion_count=18, expiration_count=88, actor_loss=0.177496, critic_loss=0.269585, entropy=1.30384, device=cuda:0
+CA-GAT-MAPPO progress: episode=18/80, collected_transitions=9000/40000, ppo_updates=35, episode_reward=-99.0066, completion_count=25, expiration_count=107, actor_loss=0.452221, critic_loss=0.698318, entropy=1.414, device=cuda:0
+CA-GAT-MAPPO progress: episode=19/80, collected_transitions=9500/40000, ppo_updates=37, episode_reward=-103.709, completion_count=20, expiration_count=109, actor_loss=0.307005, critic_loss=0.220181, entropy=2.11937, device=cuda:0
+CA-GAT-MAPPO progress: episode=20/80, collected_transitions=10000/40000, ppo_updates=39, episode_reward=-93.5454, completion_count=12, expiration_count=92, actor_loss=0.373975, critic_loss=0.322116, entropy=1.60447, device=cuda:0
+CA-GAT-MAPPO progress: episode=21/80, collected_transitions=10500/40000, ppo_updates=41, episode_reward=-93.3767, completion_count=25, expiration_count=104, actor_loss=0.514729, critic_loss=0.339775, entropy=1.66944, device=cuda:0
+CA-GAT-MAPPO progress: episode=22/80, collected_transitions=11000/40000, ppo_updates=42, episode_reward=-60.4066, completion_count=37, expiration_count=85, actor_loss=-0.130048, critic_loss=0.382345, entropy=1.28174, device=cuda:0
+CA-GAT-MAPPO progress: episode=23/80, collected_transitions=11500/40000, ppo_updates=44, episode_reward=-59.5644, completion_count=31, expiration_count=78, actor_loss=-0.0281981, critic_loss=0.268809, entropy=1.49064, device=cuda:0
+CA-GAT-MAPPO progress: episode=24/80, collected_transitions=12000/40000, ppo_updates=46, episode_reward=-40.5721, completion_count=34, expiration_count=64, actor_loss=-0.217265, critic_loss=0.311932, entropy=1.50853, device=cuda:0
+CA-GAT-MAPPO progress: episode=25/80, collected_transitions=12500/40000, ppo_updates=48, episode_reward=-75.1038, completion_count=24, expiration_count=85, actor_loss=0.138245, critic_loss=0.339313, entropy=1.42042, device=cuda:0
+CA-GAT-MAPPO progress: episode=26/80, collected_transitions=13000/40000, ppo_updates=50, episode_reward=-70.3875, completion_count=35, expiration_count=88, actor_loss=0.0441255, critic_loss=0.286447, entropy=1.51059, device=cuda:0
+CA-GAT-MAPPO progress: episode=27/80, collected_transitions=13500/40000, ppo_updates=52, episode_reward=-84.6417, completion_count=19, expiration_count=90, actor_loss=0.528619, critic_loss=0.344927, entropy=1.42894, device=cuda:0
+CA-GAT-MAPPO progress: episode=28/80, collected_transitions=14000/40000, ppo_updates=54, episode_reward=-88.838, completion_count=22, expiration_count=96, actor_loss=0.469854, critic_loss=0.402917, entropy=1.20963, device=cuda:0
+CA-GAT-MAPPO progress: episode=29/80, collected_transitions=14500/40000, ppo_updates=56, episode_reward=-123.185, completion_count=13, expiration_count=117, actor_loss=1.05508, critic_loss=0.767035, entropy=1.48274, device=cuda:0
+CA-GAT-MAPPO progress: episode=30/80, collected_transitions=15000/40000, ppo_updates=58, episode_reward=-59.4694, completion_count=36, expiration_count=84, actor_loss=0.219079, critic_loss=0.214158, entropy=1.71741, device=cuda:0

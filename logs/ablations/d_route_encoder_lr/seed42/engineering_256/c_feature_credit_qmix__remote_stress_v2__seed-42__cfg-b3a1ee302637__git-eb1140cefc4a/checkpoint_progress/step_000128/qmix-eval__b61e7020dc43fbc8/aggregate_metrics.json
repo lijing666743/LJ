@@ -1,0 +1,607 @@
+{
+  "evaluation_schema_version": "formal_evaluation.v1",
+  "method_suite": [
+    "c_feature_credit_qmix",
+    "local_only",
+    "heuristic",
+    "random"
+  ],
+  "methods": {
+    "c_feature_credit_qmix": {
+      "episode_count": 5,
+      "evaluation_seeds": [
+        1042,
+        1043,
+        1044,
+        1045,
+        1046
+      ],
+      "metrics": {
+        "generated": {
+          "mean": 7.0,
+          "std": 3.4641016151377544,
+          "valid_sample_count": 5
+        },
+        "completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "expired": {
+          "mean": 1.8,
+          "std": 1.6,
+          "valid_sample_count": 5
+        },
+        "truncated": {
+          "mean": 5.2,
+          "std": 1.9390719429665315,
+          "valid_sample_count": 5
+        },
+        "completion_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "expiration_ratio": {
+          "mean": 0.1933333333333333,
+          "std": 0.15832456116050556,
+          "valid_sample_count": 5
+        },
+        "truncation_ratio": {
+          "mean": 0.8066666666666666,
+          "std": 0.15832456116050558,
+          "valid_sample_count": 5
+        },
+        "completed_task_e2e_delay_s": {
+          "mean": null,
+          "std": null,
+          "valid_sample_count": 0
+        },
+        "tx_energy_j": {
+          "mean": 0.01953538315699995,
+          "std": 0.013457061630264326,
+          "valid_sample_count": 5
+        },
+        "cpu_energy_j": {
+          "mean": 0.005689635090492712,
+          "std": 0.002609959330336281,
+          "valid_sample_count": 5
+        },
+        "total_energy_j": {
+          "mean": 0.025225018247492664,
+          "std": 0.012752774560434341,
+          "valid_sample_count": 5
+        },
+        "energy_per_completed_task_j": {
+          "mean": null,
+          "std": null,
+          "valid_sample_count": 0
+        },
+        "backlog_mean_tasks": {
+          "mean": 3.65625,
+          "std": 1.87624958361088,
+          "valid_sample_count": 5
+        },
+        "backlog_max_tasks": {
+          "mean": 6.0,
+          "std": 2.8284271247461903,
+          "valid_sample_count": 5
+        },
+        "backlog_final_tasks": {
+          "mean": 5.0,
+          "std": 1.7888543819998317,
+          "valid_sample_count": 5
+        },
+        "outage_numerator": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "outage_denominator": {
+          "mean": 4.2,
+          "std": 1.9390719429665315,
+          "valid_sample_count": 5
+        },
+        "outage_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "executor_rejection": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "executor_downgrade": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "completion_component": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "expiration_penalty": {
+          "mean": 1.8,
+          "std": 1.6,
+          "valid_sample_count": 5
+        },
+        "workload_penalty": {
+          "mean": 0.30413792183858224,
+          "std": 0.17555402220765595,
+          "valid_sample_count": 5
+        },
+        "energy_penalty": {
+          "mean": 1.204652289948732e-05,
+          "std": 6.090246963034085e-06,
+          "valid_sample_count": 5
+        },
+        "total_reward": {
+          "mean": -2.1041499683614817,
+          "std": 1.7624958334180731,
+          "valid_sample_count": 5
+        }
+      },
+      "pooled": {
+        "generated": 35,
+        "completed": 0,
+        "expired": 9,
+        "truncated": 26,
+        "completion_ratio": 0.0,
+        "expiration_ratio": 0.2571428571428571,
+        "truncation_ratio": 0.7428571428571429,
+        "outage_numerator": 0,
+        "outage_denominator": 21,
+        "outage_rate": 0.0
+      }
+    },
+    "local_only": {
+      "episode_count": 5,
+      "evaluation_seeds": [
+        1042,
+        1043,
+        1044,
+        1045,
+        1046
+      ],
+      "metrics": {
+        "generated": {
+          "mean": 7.0,
+          "std": 3.4641016151377544,
+          "valid_sample_count": 5
+        },
+        "completed": {
+          "mean": 3.2,
+          "std": 1.7204650534085253,
+          "valid_sample_count": 5
+        },
+        "expired": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "truncated": {
+          "mean": 3.8,
+          "std": 1.9390719429665315,
+          "valid_sample_count": 5
+        },
+        "completion_ratio": {
+          "mean": 0.46333333333333326,
+          "std": 0.1367885635245546,
+          "valid_sample_count": 5
+        },
+        "expiration_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "truncation_ratio": {
+          "mean": 0.5366666666666666,
+          "std": 0.13678856352455462,
+          "valid_sample_count": 5
+        },
+        "completed_task_e2e_delay_s": {
+          "mean": 0.23125,
+          "std": 0.11661233854099659,
+          "valid_sample_count": 16
+        },
+        "tx_energy_j": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "cpu_energy_j": {
+          "mean": 0.6373210044124318,
+          "std": 0.23784535335924842,
+          "valid_sample_count": 5
+        },
+        "total_energy_j": {
+          "mean": 0.6373210044124318,
+          "std": 0.23784535335924842,
+          "valid_sample_count": 5
+        },
+        "energy_per_completed_task_j": {
+          "mean": 0.25965309780058343,
+          "std": 0.18326948371135135,
+          "valid_sample_count": 5
+        },
+        "backlog_mean_tasks": {
+          "mean": 2.96875,
+          "std": 1.6135413304281983,
+          "valid_sample_count": 5
+        },
+        "backlog_max_tasks": {
+          "mean": 4.6,
+          "std": 2.3323807579381204,
+          "valid_sample_count": 5
+        },
+        "backlog_final_tasks": {
+          "mean": 3.6,
+          "std": 1.7435595774162693,
+          "valid_sample_count": 5
+        },
+        "outage_numerator": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "outage_denominator": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "outage_rate": {
+          "mean": null,
+          "std": null,
+          "valid_sample_count": 0
+        },
+        "executor_rejection": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "executor_downgrade": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "completion_component": {
+          "mean": 3.2,
+          "std": 1.7204650534085253,
+          "valid_sample_count": 5
+        },
+        "expiration_penalty": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "workload_penalty": {
+          "mean": 0.1338453007422052,
+          "std": 0.09617878954211344,
+          "valid_sample_count": 5
+        },
+        "energy_penalty": {
+          "mean": 0.000304360615269,
+          "std": 0.00011358602272026652,
+          "valid_sample_count": 5
+        },
+        "total_reward": {
+          "mean": 3.0658503386425258,
+          "std": 1.632603498606476,
+          "valid_sample_count": 5
+        }
+      },
+      "pooled": {
+        "generated": 35,
+        "completed": 16,
+        "expired": 0,
+        "truncated": 19,
+        "completion_ratio": 0.45714285714285713,
+        "expiration_ratio": 0.0,
+        "truncation_ratio": 0.5428571428571428,
+        "outage_numerator": 0,
+        "outage_denominator": 0,
+        "outage_rate": null
+      }
+    },
+    "heuristic": {
+      "episode_count": 5,
+      "evaluation_seeds": [
+        1042,
+        1043,
+        1044,
+        1045,
+        1046
+      ],
+      "metrics": {
+        "generated": {
+          "mean": 7.0,
+          "std": 3.4641016151377544,
+          "valid_sample_count": 5
+        },
+        "completed": {
+          "mean": 2.6,
+          "std": 2.4166091947189146,
+          "valid_sample_count": 5
+        },
+        "expired": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "truncated": {
+          "mean": 4.4,
+          "std": 1.624807680927192,
+          "valid_sample_count": 5
+        },
+        "completion_ratio": {
+          "mean": 0.31,
+          "std": 0.1854723699099141,
+          "valid_sample_count": 5
+        },
+        "expiration_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "truncation_ratio": {
+          "mean": 0.69,
+          "std": 0.18547236990991406,
+          "valid_sample_count": 5
+        },
+        "completed_task_e2e_delay_s": {
+          "mean": 0.23384615384615384,
+          "std": 0.11459215045868351,
+          "valid_sample_count": 13
+        },
+        "tx_energy_j": {
+          "mean": 0.003930766114631365,
+          "std": 0.005925051533723059,
+          "valid_sample_count": 5
+        },
+        "cpu_energy_j": {
+          "mean": 0.5392796242870909,
+          "std": 0.5951927108901283,
+          "valid_sample_count": 5
+        },
+        "total_energy_j": {
+          "mean": 0.5432103904017223,
+          "std": 0.6010200434214705,
+          "valid_sample_count": 5
+        },
+        "energy_per_completed_task_j": {
+          "mean": 0.1751621846918051,
+          "std": 0.05539970066266802,
+          "valid_sample_count": 4
+        },
+        "backlog_mean_tasks": {
+          "mean": 3.075,
+          "std": 1.2859821149611685,
+          "valid_sample_count": 5
+        },
+        "backlog_max_tasks": {
+          "mean": 4.8,
+          "std": 1.469693845669907,
+          "valid_sample_count": 5
+        },
+        "backlog_final_tasks": {
+          "mean": 4.2,
+          "std": 1.3266499161421599,
+          "valid_sample_count": 5
+        },
+        "outage_numerator": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "outage_denominator": {
+          "mean": 1.0,
+          "std": 1.5491933384829668,
+          "valid_sample_count": 5
+        },
+        "outage_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 2
+        },
+        "executor_rejection": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "executor_downgrade": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "completion_component": {
+          "mean": 2.6,
+          "std": 2.4166091947189146,
+          "valid_sample_count": 5
+        },
+        "expiration_penalty": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "workload_penalty": {
+          "mean": 0.13460282679453828,
+          "std": 0.05664028734116822,
+          "valid_sample_count": 5
+        },
+        "energy_penalty": {
+          "mean": 0.0002594169147078512,
+          "std": 0.00028702463740922277,
+          "valid_sample_count": 5
+        },
+        "total_reward": {
+          "mean": 2.465137756290754,
+          "std": 2.360882174956743,
+          "valid_sample_count": 5
+        }
+      },
+      "pooled": {
+        "generated": 35,
+        "completed": 13,
+        "expired": 0,
+        "truncated": 22,
+        "completion_ratio": 0.37142857142857144,
+        "expiration_ratio": 0.0,
+        "truncation_ratio": 0.6285714285714286,
+        "outage_numerator": 0,
+        "outage_denominator": 5,
+        "outage_rate": 0.0
+      }
+    },
+    "random": {
+      "episode_count": 5,
+      "evaluation_seeds": [
+        1042,
+        1043,
+        1044,
+        1045,
+        1046
+      ],
+      "metrics": {
+        "generated": {
+          "mean": 7.0,
+          "std": 3.4641016151377544,
+          "valid_sample_count": 5
+        },
+        "completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "expired": {
+          "mean": 1.8,
+          "std": 1.6,
+          "valid_sample_count": 5
+        },
+        "truncated": {
+          "mean": 5.2,
+          "std": 1.9390719429665315,
+          "valid_sample_count": 5
+        },
+        "completion_ratio": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "expiration_ratio": {
+          "mean": 0.1933333333333333,
+          "std": 0.15832456116050556,
+          "valid_sample_count": 5
+        },
+        "truncation_ratio": {
+          "mean": 0.8066666666666666,
+          "std": 0.15832456116050558,
+          "valid_sample_count": 5
+        },
+        "completed_task_e2e_delay_s": {
+          "mean": null,
+          "std": null,
+          "valid_sample_count": 0
+        },
+        "tx_energy_j": {
+          "mean": 0.0248758250329795,
+          "std": 0.02774121477485624,
+          "valid_sample_count": 5
+        },
+        "cpu_energy_j": {
+          "mean": 0.23073466955739788,
+          "std": 0.18059216639135423,
+          "valid_sample_count": 5
+        },
+        "total_energy_j": {
+          "mean": 0.2556104945903774,
+          "std": 0.17366177516065895,
+          "valid_sample_count": 5
+        },
+        "energy_per_completed_task_j": {
+          "mean": null,
+          "std": null,
+          "valid_sample_count": 0
+        },
+        "backlog_mean_tasks": {
+          "mean": 3.65625,
+          "std": 1.87624958361088,
+          "valid_sample_count": 5
+        },
+        "backlog_max_tasks": {
+          "mean": 6.0,
+          "std": 2.8284271247461903,
+          "valid_sample_count": 5
+        },
+        "backlog_final_tasks": {
+          "mean": 5.0,
+          "std": 1.7888543819998317,
+          "valid_sample_count": 5
+        },
+        "outage_numerator": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "outage_denominator": {
+          "mean": 5.0,
+          "std": 4.09878030638384,
+          "valid_sample_count": 5
+        },
+        "outage_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "executor_rejection": {
+          "mean": 0.4,
+          "std": 0.8,
+          "valid_sample_count": 5
+        },
+        "executor_downgrade": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "completion_component": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 5
+        },
+        "expiration_penalty": {
+          "mean": 1.8,
+          "std": 1.6,
+          "valid_sample_count": 5
+        },
+        "workload_penalty": {
+          "mean": 0.25051831541298547,
+          "std": 0.13893035458720582,
+          "valid_sample_count": 5
+        },
+        "energy_penalty": {
+          "mean": 0.00012206998806584931,
+          "std": 8.293435234467833e-05,
+          "valid_sample_count": 5
+        },
+        "total_reward": {
+          "mean": -2.050640385401051,
+          "std": 1.7306604519998288,
+          "valid_sample_count": 5
+        }
+      },
+      "pooled": {
+        "generated": 35,
+        "completed": 0,
+        "expired": 9,
+        "truncated": 26,
+        "completion_ratio": 0.0,
+        "expiration_ratio": 0.2571428571428571,
+        "truncation_ratio": 0.7428571428571429,
+        "outage_numerator": 0,
+        "outage_denominator": 25,
+        "outage_rate": 0.0
+      }
+    }
+  }
+}

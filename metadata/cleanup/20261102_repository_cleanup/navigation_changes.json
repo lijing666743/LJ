@@ -1,0 +1,51 @@
+[
+  {
+    "path": "README.md",
+    "before_sha256": "998870cb6d1bf4409fdc39f0607277617cfb354e35cbaaff9c85781b7e76270e",
+    "after_sha256": "932c7f69fb029b56c882c4c9b07f5ef72471a3f490cfcbd86dbf61beffd23359",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/README.md"
+  },
+  {
+    "path": "logs/README.md",
+    "before_sha256": "30614f193bd0dc51926e8a38a095023507248ced998f47845ac82ec490597d22",
+    "after_sha256": "d421d0d3e8a5ab0ed9539eedb5d02b3f41bb6ea8d91cacacdcd9ea05f8602ee9",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/logs/README.md"
+  },
+  {
+    "path": "metadata/README.md",
+    "before_sha256": "127d23d32d6b75025e6227ac68f367d821fe1ce3bb9d2a5ae0d36bb54112de58",
+    "after_sha256": "f2b2cd76c946bf95cb3aadd571f71734bd02de956422dba5e108ea251324a80d",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/metadata/README.md"
+  },
+  {
+    "path": "docs/DIRECTORY_GUIDE.md",
+    "before_sha256": "579b88985c1750726ebd29b7b5d37af415858a8a2a660516d50648d306ba78eb",
+    "after_sha256": "e2736964be26fa7891af82a5f35378207563fa9c6e8519d593960d2968cb6c5e",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/docs/DIRECTORY_GUIDE.md"
+  },
+  {
+    "path": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+    "before_sha256": "28372bfb5df755e379013621fb4f73a39688183ee0d0ecf8464d22865ff44421",
+    "after_sha256": "6bd23280e7016ce93f06dd1608a86b55a2958863b88114e8da949c949213790c",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/docs/results/CURRENT_EXPERIMENT_STATUS.md"
+  },
+  {
+    "path": "docs/results/README.md",
+    "before_sha256": "ff9e0ed86d2cc930389d5166cc5597a7d0c1da3fbb9392f5956b6060f02268b9",
+    "after_sha256": "63f336a3b0a3edc1e445102389e985cd422d1c63f2d4b19bb337c5d9859099f0",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/docs/results/README.md"
+  },
+  {
+    "path": "metadata/CURRENT_WORKSPACE_INDEX.json",
+    "before_sha256": "d7c188775317d386144c8fe02e6b64042ac3dfd0a02be8cf79e161030ad12f01",
+    "after_sha256": "e300cf5cd06fc93562f7e0560154ff408cb2edddf225313550678d162650df5e",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/metadata/CURRENT_WORKSPACE_INDEX.json"
+  },
+  {
+    "path": "sections/README.md",
+    "before_sha256": "29341b58a4e5b9f675d8c405548e9c16a1ff32c4be17824637ef1f0997bbacd6",
+    "after_sha256": "07f4f61170cbf4cfea04f47f5e1e10065d7be05bdf8c4f1cb96618ed3e19390b",
+    "backup": "metadata/cleanup/20261102_repository_cleanup/navigation_before/sections/README.md",
+    "note": "Recovered original by exact SHA from existing Git object c0c6ba4553e48d15cd2ecc5b3161d2c317f0e69d after accidental replacement; original bytes embedded intact under new navigation."
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "actual_executed_episodes": 60,
+  "network_updates": 0,
+  "training_calls": 0,
+  "comparison_csv": "D:\\My_project_li\\dashboard_logs\\credit_evidence\\20261031\\independent_validation.csv",
+  "decision": "Proceed with preregistered seed43 replication regardless of performance direction"
+}

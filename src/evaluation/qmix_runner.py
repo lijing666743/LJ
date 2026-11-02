@@ -54,6 +54,21 @@ class QMIXEvaluationRunner:
         source.validate()
         if source.config_hash != data["config_hash"]:
             raise ValueError("checkpoint source configuration hash is inconsistent")
+        if source.method_id != config.method_id:
+            raise ValueError("evaluation method differs from checkpoint source")
+        if (source.training.qmix.c_feature_backbone_mode
+                != config.training.qmix.c_feature_backbone_mode):
+            raise ValueError("evaluation backbone mode differs from checkpoint source")
+        if (source.training.qmix.c_feature_optimizer_mode
+                != config.training.qmix.c_feature_optimizer_mode):
+            raise ValueError("evaluation optimizer mode differs from checkpoint source")
+        if (source.training.qmix.route_event_supervision_mode
+                != config.training.qmix.route_event_supervision_mode):
+            raise ValueError("evaluation Route event supervision mode differs from checkpoint source")
+        if source.training.qmix.tx_pair_supervision_mode != config.training.qmix.tx_pair_supervision_mode:
+            raise ValueError("evaluation TX pair supervision mode differs from checkpoint source")
+        if source.training.qmix.responsibility_td_supervision_mode != config.training.qmix.responsibility_td_supervision_mode:
+            raise ValueError("evaluation responsibility TD supervision mode differs from checkpoint source")
         budget = source.training.qmix.max_training_environment_steps
         steps = data["steps"]
         if type(steps) is not int or not 0 < steps <= budget:
@@ -88,10 +103,17 @@ class QMIXEvaluationRunner:
         self.checkpoint_kind = data["kind"]
         self.checkpoint_purpose = checkpoint_purpose
         self.source_config_hash = data["config_hash"]
+        self.backbone_mode = source.training.qmix.c_feature_backbone_mode
         identity = {"checkpoint": self.checkpoint_hash, "config": config.config_hash, "device": str(self.device)}
         if checkpoint_purpose == "development_checkpoint":
             identity["purpose"] = checkpoint_purpose
         self.run_id = "qmix-eval__" + hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()[:16]
+        if config.training.qmix.route_event_supervision_mode == "event_q_off_v1":
+            self._event_telemetry_records = []
+        if config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+            self._tx_pair_telemetry_records = []
+        if config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+            self._responsibility_telemetry_records = []
 
     def episode(self, method, seed):
         config = replace(self.config, method_id=method, seed=seed, launch_profile=None)
@@ -112,6 +134,19 @@ class QMIXEvaluationRunner:
             policy = RandomPolicy(seed)
         else:
             raise ValueError("unknown evaluation policy")
+        telemetry = None
+        if self.config.training.qmix.route_event_supervision_mode == "event_q_off_v1" and policy is None:
+            from .qmix_event_telemetry import EventEvaluationTelemetry
+            telemetry = EventEvaluationTelemetry(config, method_id=method, evaluation_seed=seed,
+                                                  evaluation_run_id=self.run_id)
+        elif self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1" and policy is None:
+            from .qmix_tx_pair_telemetry import TXPairEvaluationTelemetry
+            telemetry = TXPairEvaluationTelemetry(config, method_id=method, evaluation_seed=seed,
+                                                   evaluation_run_id=self.run_id)
+        elif self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1" and policy is None:
+            from .qmix_responsibility_telemetry import ResponsibilityEvaluationTelemetry
+            telemetry = ResponsibilityEvaluationTelemetry(config, method_id=method, evaluation_seed=seed,
+                                                          evaluation_run_id=self.run_id)
         while True:
             if policy is None:
                 with torch.no_grad():
@@ -123,7 +158,11 @@ class QMIXEvaluationRunner:
             else:
                 proposals = tuple(policy.act(obs) for obs in observations)
             actions.append(tuple(_proposal_record(p) for p in proposals))
+            if telemetry is not None:
+                telemetry.before_step(environment=env, observations=observations, proposals=proposals, output=output)
             step = env.step(proposals)
+            if telemetry is not None:
+                telemetry.observe_step(environment=env, result=step)
             infos.append(step.info)
             external.append(FormalEvaluationRunner._external_trace_record(self, env,
                 phase=f"slot_{int(step.info['slot'])}_complete", arrival=step.info["arrival"]))
@@ -135,22 +174,47 @@ class QMIXEvaluationRunner:
         if len(infos) != config.environment.episode_horizon:
             raise ValueError("evaluation did not execute the whole horizon")
         env.assert_invariants()
-        return build_episode_metrics(method_id=method, evaluation_seed=seed, environment=env,
+        episode = build_episode_metrics(method_id=method, evaluation_seed=seed, environment=env,
             slot_infos=infos, action_trace=tuple(actions), action_trace_sha256=_canonical_sha256(actions),
             external_trace=tuple(external), external_trace_sha256=_canonical_sha256(external),
             hidden_trace_sha256=tuple(hidden_hashes))
+        if telemetry is not None:
+            record = telemetry.to_record()
+            record.update(action_trace_sha256=episode.action_trace_sha256,
+                          external_trace_sha256=episode.external_trace_sha256,
+                          hidden_trace_sha256=list(episode.hidden_trace_sha256))
+            if self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+                self._tx_pair_telemetry_records.append(record)
+            elif self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+                self._responsibility_telemetry_records.append(record)
+            else:
+                self._event_telemetry_records.append(record)
+        return episode
 
     def artifact_paths(self):
         root = Path(self.config.output.logs_dir) / self.run_id
-        return {key: root / filename for key, filename in (
+        paths = {key: root / filename for key, filename in (
             ("manifest", "evaluation_manifest.json"), ("episodes", "episode_metrics.jsonl"),
             ("aggregate", "aggregate_metrics.json"))}
+        if self.config.training.qmix.route_event_supervision_mode == "event_q_off_v1":
+            paths["telemetry"] = root / "event_telemetry.jsonl"
+        if self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+            paths["tx_pair_telemetry"] = root / "tx_pair_telemetry.jsonl"
+        if self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+            paths["responsibility_telemetry"] = root / "responsibility_telemetry.jsonl"
+        return paths
 
     def run(self, *, write_artifacts=True, progress=None):
         suite=method_suite(self.config)
         paths = self.artifact_paths()
         if write_artifacts:
             require_artifact_targets_absent(paths.values(), group_name="QMIX frozen evaluation")
+        if self.config.training.qmix.route_event_supervision_mode == "event_q_off_v1":
+            self._event_telemetry_records = []
+        if self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+            self._tx_pair_telemetry_records = []
+        if self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+            self._responsibility_telemetry_records = []
         before = {k: v.clone() for k, v in self.agent.state_dict().items()}
         episodes = []
         for seed in self.config.evaluation.evaluation_seeds:
@@ -177,17 +241,57 @@ class QMIXEvaluationRunner:
             "checkpoint_kind": self.checkpoint_kind, "evaluation_purpose": self.checkpoint_purpose,
             "source_training_budget_steps": self.training_budget,
             "source_training_config_hash": self.source_config_hash,
+            "c_feature_backbone_mode": self.backbone_mode,
             "evaluation_source_sha256": evaluation_fingerprints(),
             "exploration": False, "actor_inputs": "existing ActorObservation only",
             "source_manifest": "Checkpoint config and independent QMIX architecture",
             "shared_external_trace_by_seed": {str(seed): {item.method_id: item.external_trace_sha256
                 for item in episodes if item.evaluation_seed == seed} for seed in self.config.evaluation.evaluation_seeds}}
+        if self.config.training.qmix.c_feature_optimizer_mode != "legacy_route_scaled_v1":
+            manifest["c_feature_optimizer_mode"] = self.config.training.qmix.c_feature_optimizer_mode
+        if self.config.training.qmix.route_event_supervision_mode != "event_q_on_v1":
+            manifest["route_event_supervision_mode"] = self.config.training.qmix.route_event_supervision_mode
+            telemetry_text = "\n".join(json.dumps(record, ensure_ascii=False) for record in self._event_telemetry_records)+"\n"
+            manifest["event_telemetry"] = {"path": str(paths["telemetry"].resolve()),
+                "sha256": hashlib.sha256(telemetry_text.encode("utf-8")).hexdigest(),
+                "episode_count": len(self._event_telemetry_records),
+                "scope": "learned_policy_only_passive_existing_forward_and_environment_state"}
+        if self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+            manifest["tx_pair_supervision_mode"] = "paired_q_off_v1"
+            manifest["route_event_supervision_mode"] = "event_q_on_v1"
+            tx_pair_telemetry_text = "\n".join(json.dumps(record, ensure_ascii=False)
+                for record in self._tx_pair_telemetry_records)+"\n"
+            manifest["tx_pair_telemetry"] = {"path": str(paths["tx_pair_telemetry"].resolve()),
+                "sha256": hashlib.sha256(tx_pair_telemetry_text.encode("utf-8")).hexdigest(),
+                "episode_count": len(self._tx_pair_telemetry_records),
+                "scope": "learned_policy_only_passive_existing_forward_and_environment_state",
+                "source_sha256": {name: hashlib.sha256((Path(__file__).parent / name).read_bytes()).hexdigest()
+                    for name in ("qmix_tx_pair_telemetry.py", "qmix_event_telemetry.py", "service_telemetry.py")}}
+        if self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+            manifest["responsibility_td_supervision_mode"] = self.config.training.qmix.responsibility_td_supervision_mode
+            manifest["route_event_supervision_mode"] = "event_q_on_v1"
+            manifest["tx_pair_supervision_mode"] = "paired_q_on_v1"
+            responsibility_telemetry_text = "\n".join(json.dumps(record, ensure_ascii=False)
+                for record in self._responsibility_telemetry_records)+"\n"
+            manifest["responsibility_telemetry"] = {"path": str(paths["responsibility_telemetry"].resolve()),
+                "sha256": hashlib.sha256(responsibility_telemetry_text.encode("utf-8")).hexdigest(),
+                "episode_count": len(self._responsibility_telemetry_records),
+                "scope": "learned_policy_only_passive_existing_forward_and_environment_state",
+                "source_sha256": {name: hashlib.sha256((Path(__file__).parent / name).read_bytes()).hexdigest()
+                    for name in ("qmix_responsibility_telemetry.py", "qmix_event_telemetry.py", "service_telemetry.py")}}
         artifacts = ()
         if write_artifacts:
-            artifacts = atomic_write_text_group([
+            payloads = [
                 (paths["manifest"], json.dumps(manifest, ensure_ascii=False, indent=2)),
                 (paths["aggregate"], json.dumps(aggregate, ensure_ascii=False, indent=2)),
                 (paths["episodes"], "\n".join(json.dumps(item.artifact_record(self.run_id), ensure_ascii=False) for item in episodes)+"\n"),
-            ], group_name="QMIX frozen evaluation")
+            ]
+            if self.config.training.qmix.route_event_supervision_mode == "event_q_off_v1":
+                payloads.append((paths["telemetry"], telemetry_text))
+            if self.config.training.qmix.tx_pair_supervision_mode == "paired_q_off_v1":
+                payloads.append((paths["tx_pair_telemetry"], tx_pair_telemetry_text))
+            if self.config.training.qmix.responsibility_td_supervision_mode != "responsibility_td_on_v1":
+                payloads.append((paths["responsibility_telemetry"], responsibility_telemetry_text))
+            artifacts = atomic_write_text_group(payloads, group_name="QMIX frozen evaluation")
         return {"manifest": manifest, "episodes": tuple(episodes), "aggregate": aggregate,
                 "artifacts": tuple(str(p) for p in artifacts)}

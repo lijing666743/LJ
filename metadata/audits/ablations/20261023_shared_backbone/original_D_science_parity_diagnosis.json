@@ -1,0 +1,12 @@
+{
+  "online": true,
+  "target": true,
+  "optimizer": true,
+  "replay": false,
+  "epsilon_rng": true,
+  "credit_collection_state": true,
+  "steps": true,
+  "update_count": true,
+  "updates": true,
+  "episodes": true
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "original_files_examined": 10834,
+  "planned_deleted_files": 326,
+  "retired_periodic_checkpoints": 72,
+  "ancestor_finals_preserved": 32,
+  "retained_model_sha_verified_separately": 58,
+  "scientific_input_hashes_checked": 470,
+  "current_navigation_links_checked": 106,
+  "tests": "37 passed, 1 skipped (native Windows symlink privileges unavailable)",
+  "cli_help": "PASS",
+  "protected_roots": "excluded; not enumerated or modified",
+  "content_bytes_reclaimed_by_actions": 40989406782,
+  "net_unique_workspace_bytes_reduced_excluding_audit": 40989358981,
+  "drive_now": {
+    "total": 242334298112,
+    "used": 160030547968,
+    "free": 82303750144
+  },
+  "drive_free_delta_since_initial_plan": 40988602368,
+  "scope": "File-only housekeeping. Saved intermediate trends retained; deleted periodic models unavailable. No algorithm change, model deserialization, training or evaluation."
+}

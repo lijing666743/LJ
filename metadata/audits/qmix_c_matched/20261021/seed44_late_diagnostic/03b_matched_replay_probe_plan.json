@@ -1,0 +1,41 @@
+{
+  "schema": "matched_replay_probe_plan.v1",
+  "sampling_seed": 20261021,
+  "training_seed": 44,
+  "models": [
+    36000,
+    40000
+  ],
+  "indices": {
+    "shared_32k36k": [
+      1027,
+      1040,
+      1044,
+      1050,
+      1072,
+      1116,
+      1119,
+      1128
+    ],
+    "new_36k40k": [
+      1168,
+      1179,
+      1187,
+      1229,
+      1236,
+      1239,
+      1257,
+      1261
+    ]
+  },
+  "count_per_cohort": 8,
+  "forward_and_gradient_only": true,
+  "optimizer_constructed": false,
+  "environment_steps": 0,
+  "network_updates": 0,
+  "limits": [
+    "16 fixed chunks per model, same factual chunk/credit labels, complete recorded episode prefix and real suffix.",
+    "The new_36k40k cohort was unavailable to the 36k model during collection; this is an off-policy diagnostic.",
+    "Unclipped per-chunk gradients are not actual 32-chunk training gradients or optimizer updates."
+  ]
+}

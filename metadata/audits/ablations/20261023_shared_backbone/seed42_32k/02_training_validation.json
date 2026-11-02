@@ -1,0 +1,91 @@
+{
+  "schema": "shared_development_training_validation.v1",
+  "status": "PASS",
+  "config_hash": "bfc54f561ff310f5abd307ac83538cdaaaf3c743044b8e30478edac4796d33e4",
+  "c_feature_backbone_mode": "shared_single_v1",
+  "seed": 42,
+  "factual_steps": 32000,
+  "episodes": 64,
+  "optimizer_updates": 993,
+  "target_syncs": 4,
+  "shadow_steps": 114688,
+  "paired_labels": 210,
+  "sample_uses_in_replay_updates_not_unique_labels": {
+    "route_credit_samples": 377827,
+    "task_value_samples": 7827369,
+    "tx_pair_samples": 6718
+  },
+  "finite_checkpoint_tensor_counts": {
+    "online": 137,
+    "target": 137,
+    "optimizer": 411
+  },
+  "json_csv_checkpoint_history_match": true,
+  "dashboard_csv_rows": 64,
+  "dashboard_dimensions": [
+    1400,
+    980
+  ],
+  "cost_by_checkpoint": {
+    "4000": {
+      "factual_steps": 4000,
+      "shadow_steps": 17428,
+      "paired_labels": 28,
+      "optimizer_updates": 97
+    },
+    "8000": {
+      "factual_steps": 8000,
+      "shadow_steps": 29706,
+      "paired_labels": 53,
+      "optimizer_updates": 225
+    },
+    "12000": {
+      "factual_steps": 12000,
+      "shadow_steps": 46184,
+      "paired_labels": 81,
+      "optimizer_updates": 353
+    },
+    "16000": {
+      "factual_steps": 16000,
+      "shadow_steps": 61586,
+      "paired_labels": 108,
+      "optimizer_updates": 481
+    },
+    "20000": {
+      "factual_steps": 20000,
+      "shadow_steps": 74130,
+      "paired_labels": 138,
+      "optimizer_updates": 609
+    },
+    "24000": {
+      "factual_steps": 24000,
+      "shadow_steps": 90202,
+      "paired_labels": 163,
+      "optimizer_updates": 737
+    },
+    "28000": {
+      "factual_steps": 28000,
+      "shadow_steps": 103370,
+      "paired_labels": 187,
+      "optimizer_updates": 865
+    },
+    "32000": {
+      "factual_steps": 32000,
+      "shadow_steps": 114688,
+      "paired_labels": 210,
+      "optimizer_updates": 993
+    }
+  },
+  "training_signal_gate_status": "signal-watch",
+  "files_sha256": {
+    "logs\\ablations\\d_shared_backbone\\seed42\\32k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a\\config_snapshot.yaml": "6e5061e85f93f02adf3e714c49fbdc73e52ee8f34fa65840fb2f0ca0fa0fa5ac",
+    "logs\\ablations\\d_shared_backbone\\seed42\\32k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a\\raw_metrics.jsonl": "d6668ca9d088d6f1c9cb270782c820de029693bdae3fd6bf616407cf068cbe55",
+    "logs\\ablations\\d_shared_backbone\\seed42\\32k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a\\aggregate_metrics.json": "b0a3cf44036e0fec3481eb24048c02f4cb0af7ff13605dd33bfdd51b8f972c9d",
+    "dashboard_logs\\ablations\\d_shared_backbone\\seed42\\32k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a_metrics.csv": "28c5f994839d1c310c69e17a6c4fb3d430c2f4cac2889195e866cf8d1ceb397f",
+    "plots\\ablations\\d_shared_backbone\\seed42\\32k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-bfc54f561ff3__git-eb1140cefc4a_dashboard.png": "92a55624adae03f0222df01905020a70bbf79fa6e4fecdb57d04a8d8052d2270"
+  },
+  "claim_boundary": "Single-seed early development; no convergence or final superiority claim",
+  "inherited_24k_history_exact": true,
+  "source_checkpoint_unchanged": true,
+  "restored_full_state_sha256": "4ee09ce60d91dbac7c967b6991a1345df73d7e30da0e0e7dd73b4c68422f9b6d"
+}

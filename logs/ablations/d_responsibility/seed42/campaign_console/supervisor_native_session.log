@@ -1,0 +1,333 @@
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=1/16 steps=500 lr=0.0003 eps=0.9852 loss=None reward=-90.473 done=20/125
+epoch=2/16 steps=1000 lr=0.0003 eps=0.9703 loss=4.537752432584762 reward=-84.349 done=23/124
+epoch=3/16 steps=1500 lr=0.0003 eps=0.9555 loss=1.663724356062236 reward=-96.138 done=22/130
+epoch=4/16 steps=2000 lr=0.0003 eps=0.9406 loss=1.1614399188526623 reward=-82.606 done=16/113
+epoch=5/16 steps=2500 lr=0.0003 eps=0.9258 loss=1.1435859840864688 reward=-103.27 done=17/130
+epoch=6/16 steps=3000 lr=0.0003 eps=0.9109 loss=1.3112935954018712 reward=-82.272 done=22/119
+epoch=7/16 steps=3500 lr=0.0003 eps=0.8961 loss=1.2037584103854229 reward=-51.693 done=31/113
+epoch=8/16 steps=4000 lr=0.0003 eps=0.8812 loss=1.200918539575747 reward=-65.112 done=28/119
+epoch=9/16 steps=4500 lr=0.0003 eps=0.8664 loss=1.0980112211181454 reward=-83.832 done=23/125
+epoch=10/16 steps=5000 lr=0.0003 eps=0.8516 loss=1.0383470289210952 reward=-52.075 done=29/106
+epoch=11/16 steps=5500 lr=0.0003 eps=0.8367 loss=1.0027968197734636 reward=-99.113 done=18/130
+epoch=12/16 steps=6000 lr=0.0003 eps=0.8219 loss=1.0254702722490714 reward=-99.213 done=15/123
+epoch=13/16 steps=6500 lr=0.0003 eps=0.8070 loss=0.9596549493066386 reward=-56.803 done=27/111
+epoch=14/16 steps=7000 lr=0.0003 eps=0.7922 loss=0.9040987428474662 reward=-78.72 done=28/129
+epoch=15/16 steps=7500 lr=0.0003 eps=0.7773 loss=1.421168821177126 reward=-84.254 done=24/123
+epoch=16/16 steps=8000 lr=0.0003 eps=0.7625 loss=1.2038614288321223 reward=-68.46 done=30/123
+status=completed: QMIX training completed: transitions=8000, optimizer_updates=225; diagnostics only
+artifacts=logs\ablations\d_responsibility\seed42\d-responsibility-off\8k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a\config_snapshot.yaml, logs\ablations\d_responsibility\seed42\d-responsibility-off\8k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a\raw_metrics.jsonl, logs\ablations\d_responsibility\seed42\d-responsibility-off\8k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a\aggregate_metrics.json, dashboard_logs\ablations\d_responsibility\seed42\d-responsibility-off\8k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a_metrics.csv, plots\ablations\d_responsibility\seed42\d-responsibility-off\8k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a_dashboard.png, logs\ablations\d_responsibility\seed42\d-responsibility-off\8k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-88125d8df9a4__git-eb1140cefc4a\checkpoints\final.pt
+{"training_steps": 4000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 1, "seconds": 26.79181750002317}
+{"training_steps": 4000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 11.780480399960652}
+{"training_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 12.705436400021426}
+{"training_steps": 4000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 12.49768909998238}
+{"training_steps": 4000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 0, "seconds": 26.803285499976482}
+{"training_steps": 4000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 11.952380699978676}
+{"training_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 12.107518500008155}
+{"training_steps": 4000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 12.303498599969316}
+{"training_steps": 4000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 0, "seconds": 26.06645020004362}
+{"training_steps": 4000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 10.998665499966592}
+{"training_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 12.585471800004598}
+{"training_steps": 4000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 12.697786099975929}
+{"training_steps": 4000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 0, "seconds": 25.66270650003571}
+{"training_steps": 4000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 11.716878500010353}
+{"training_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 12.455381000007037}
+{"training_steps": 4000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 12.662848500011023}
+{"training_steps": 4000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 10, "seconds": 27.29341869999189}
+{"training_steps": 4000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 12.201740900054574}
+{"training_steps": 4000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 12.736804399988614}
+{"training_steps": 4000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 12.76339450001251}
+{"training_steps": 8000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 80, "seconds": 15.894250300014392}
+{"training_steps": 8000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 7.020280099997763}
+{"training_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 7.041637699992862}
+{"training_steps": 8000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 7.096886800020002}
+{"training_steps": 8000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 62, "seconds": 15.773658899997827}
+{"training_steps": 8000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 6.819103199988604}
+{"training_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 7.151502599997912}
+{"training_steps": 8000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 7.697501300019212}
+{"training_steps": 8000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 69, "seconds": 16.244372400047723}
+{"training_steps": 8000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 6.9607823000405915}
+{"training_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 7.017100199998822}
+{"training_steps": 8000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 7.657777699991129}
+{"training_steps": 8000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 54, "seconds": 16.15937330003362}
+{"training_steps": 8000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 6.859359299996868}
+{"training_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 7.309483400022145}
+{"training_steps": 8000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 7.442678699968383}
+{"training_steps": 8000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 52, "seconds": 16.412519700010307}
+{"training_steps": 8000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 7.308510800008662}
+{"training_steps": 8000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 7.387699899962172}
+{"training_steps": 8000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 7.392591699957848}
+{"status": "completed", "network_updates": 0, "episode_count": 40, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\8k\\comparison\\D_DResponsibility_seed42_through_8000.csv"}
+{"variant": "d-responsibility-off", "stage_completed": 8000, "comparison": [{"variant": "D", "training_seed": 42, "training_steps": 8000, "generated": 605, "completed": 352, "expired": 210, "truncated": 43, "completion_ratio": 0.5818181818181818, "total_energy_j": 160.12935341114445, "cpu_energy_j": 157.52729174066133, "tx_energy_j": 2.602061670483139, "energy_per_completed_task_j": 0.4549129358271149, "completed_task_weighted_e2e_delay_s": 0.4439772727272727, "total_reward": 84.64711586408971}, {"variant": "D−Responsibility", "training_seed": 42, "training_steps": 8000, "generated": 605, "completed": 317, "expired": 245, "truncated": 43, "completion_ratio": 0.5239669421487604, "total_energy_j": 143.77151976564025, "cpu_energy_j": 140.54833025610355, "tx_energy_j": 3.2231895095366774, "energy_per_completed_task_j": 0.45353791724176734, "completed_task_weighted_e2e_delay_s": 0.5176656151419559, "total_reward": 7.42811891378099}]}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+status=completed: QMIX resume_check_passed: {"environment_steps_executed": 0, "full_state_sha256": "7a7dd361f9fbd245a3d7496bee74fa587f0e60250a264d2733e18f7644db604b", "optimizer_updates_executed": 0, "replayed_environment_steps": 0, "source_optimizer_updates": 225, "source_steps": 8000, "target_steps": 16000}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=17/32 steps=8500 lr=0.0003 eps=0.7477 loss=1.2112915067201289 reward=-52.052 done=33/117
+epoch=18/32 steps=9000 lr=0.0003 eps=0.7328 loss=1.1309624750646743 reward=-48.762 done=49/139
+epoch=19/32 steps=9500 lr=0.0003 eps=0.7180 loss=1.1673384391912347 reward=-45.381 done=48/135
+epoch=20/32 steps=10000 lr=0.0003 eps=0.7031 loss=1.1628603155064 reward=-72.458 done=22/113
+epoch=21/32 steps=10500 lr=0.0003 eps=0.6883 loss=1.0139023667596878 reward=-40.82 done=50/133
+epoch=22/32 steps=11000 lr=0.0003 eps=0.6734 loss=1.0242356813864908 reward=-21.75 done=56/131
+epoch=23/32 steps=11500 lr=0.0003 eps=0.6586 loss=1.1280250765383986 reward=-27.034 done=47/121
+epoch=24/32 steps=12000 lr=0.0003 eps=0.6438 loss=1.1083801615733395 reward=-8.9413 done=49/105
+epoch=25/32 steps=12500 lr=0.0003 eps=0.6289 loss=1.063824453939813 reward=-46.076 done=38/113
+epoch=26/32 steps=13000 lr=0.0003 eps=0.6141 loss=1.1364522800643786 reward=-40.804 done=49/136
+epoch=27/32 steps=13500 lr=0.0003 eps=0.5992 loss=1.1092850632240423 reward=-42.465 done=39/112
+epoch=28/32 steps=14000 lr=0.0003 eps=0.5844 loss=1.715861605362353 reward=-63.753 done=34/126
+epoch=29/32 steps=14500 lr=0.0003 eps=0.5695 loss=1.3699668354089207 reward=-92.161 done=28/140
+epoch=30/32 steps=15000 lr=0.0003 eps=0.5547 loss=1.5325233786272632 reward=-3.4154 done=63/125
+epoch=31/32 steps=15500 lr=0.0003 eps=0.5398 loss=1.3026259181677164 reward=-45.869 done=53/147
+epoch=32/32 steps=16000 lr=0.0003 eps=0.5250 loss=1.444477582829005 reward=6.4346 done=71/135
+status=completed: QMIX training completed: transitions=16000, optimizer_updates=481; diagnostics only
+artifacts=logs\ablations\d_responsibility\seed42\d-responsibility-off\16k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a\config_snapshot.yaml, logs\ablations\d_responsibility\seed42\d-responsibility-off\16k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a\raw_metrics.jsonl, logs\ablations\d_responsibility\seed42\d-responsibility-off\16k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a\aggregate_metrics.json, dashboard_logs\ablations\d_responsibility\seed42\d-responsibility-off\16k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a_metrics.csv, plots\ablations\d_responsibility\seed42\d-responsibility-off\16k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a_dashboard.png, logs\ablations\d_responsibility\seed42\d-responsibility-off\16k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-05d55ce8713b__git-eb1140cefc4a\checkpoints\final.pt
+{"training_steps": 12000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 99, "seconds": 16.38206239999272}
+{"training_steps": 12000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 6.9165232999948785}
+{"training_steps": 12000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 7.464149900013581}
+{"training_steps": 12000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 7.546722099999897}
+{"training_steps": 12000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 16.077992099977564}
+{"training_steps": 12000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 7.019299999985378}
+{"training_steps": 12000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 7.138006500026677}
+{"training_steps": 12000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 7.23636430001352}
+{"training_steps": 12000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 80, "seconds": 16.00391369999852}
+{"training_steps": 12000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 7.004571400000714}
+{"training_steps": 12000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 7.067386600014288}
+{"training_steps": 12000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 7.536983500001952}
+{"training_steps": 12000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 57, "seconds": 15.750800300040282}
+{"training_steps": 12000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 6.66061369999079}
+{"training_steps": 12000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 7.434773300017696}
+{"training_steps": 12000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 7.060196199978236}
+{"training_steps": 12000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 55, "seconds": 16.08111839997582}
+{"training_steps": 12000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 7.206369799969252}
+{"training_steps": 12000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 7.0527070999960415}
+{"training_steps": 12000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 7.706344500009436}
+{"training_steps": 16000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 105, "seconds": 26.742055399983656}
+{"training_steps": 16000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 11.841620700026397}
+{"training_steps": 16000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 12.217387899989262}
+{"training_steps": 16000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 11.979301000013947}
+{"training_steps": 16000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 78, "seconds": 27.073092699982226}
+{"training_steps": 16000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 11.436323700007051}
+{"training_steps": 16000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 11.95772649999708}
+{"training_steps": 16000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 12.32048329996178}
+{"training_steps": 16000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 83, "seconds": 27.19850790000055}
+{"training_steps": 16000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 11.676994999987073}
+{"training_steps": 16000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 12.899071799998637}
+{"training_steps": 16000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 12.227887000015471}
+{"training_steps": 16000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 62, "seconds": 27.64695640001446}
+{"training_steps": 16000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 11.798482499958482}
+{"training_steps": 16000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 12.006103800027631}
+{"training_steps": 16000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 12.341597199963871}
+{"training_steps": 16000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 69, "seconds": 26.17500899999868}
+{"training_steps": 16000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 12.07354509999277}
+{"training_steps": 16000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 12.376413199992385}
+{"training_steps": 16000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 13.279522500000894}
+{"status": "completed", "network_updates": 0, "episode_count": 80, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\16k\\comparison\\D_DResponsibility_seed42_through_16000.csv"}
+{"variant": "d-responsibility-off", "stage_completed": 16000, "comparison": [{"variant": "D", "training_seed": 42, "training_steps": 16000, "generated": 605, "completed": 384, "expired": 176, "truncated": 45, "completion_ratio": 0.6347107438016529, "total_energy_j": 176.4770421237848, "cpu_energy_j": 174.02226550423563, "tx_energy_j": 2.4547766195491687, "energy_per_completed_task_j": 0.45957563053068956, "completed_task_weighted_e2e_delay_s": 0.4477083333333334, "total_reward": 160.28717336984258}, {"variant": "D−Responsibility", "training_seed": 42, "training_steps": 16000, "generated": 605, "completed": 397, "expired": 166, "truncated": 42, "completion_ratio": 0.656198347107438, "total_energy_j": 178.44312297734822, "cpu_energy_j": 175.86460899945365, "tx_energy_j": 2.578513977894588, "energy_per_completed_task_j": 0.4494788991872751, "completed_task_weighted_e2e_delay_s": 0.4261964735516373, "total_reward": 186.9634726876244}]}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+status=completed: QMIX resume_check_passed: {"environment_steps_executed": 0, "full_state_sha256": "ecb83b4572275d30a4be14280c0c06cf4bcc64b9c1cb03c01e8e9d2ee85b43d0", "optimizer_updates_executed": 0, "replayed_environment_steps": 0, "source_optimizer_updates": 481, "source_steps": 16000, "target_steps": 24000}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=33/48 steps=16500 lr=0.0003 eps=0.5102 loss=1.2651613288735997 reward=-16.166 done=50/113
+epoch=34/48 steps=17000 lr=0.0003 eps=0.4953 loss=1.3452133585829862 reward=-62.525 done=37/135
+epoch=35/48 steps=17500 lr=0.0003 eps=0.4805 loss=1.3577981472304534 reward=39.294 done=71/103
+epoch=36/48 steps=18000 lr=0.0003 eps=0.4656 loss=1.1807983111482911 reward=-20.884 done=49/115
+epoch=37/48 steps=18500 lr=0.0003 eps=0.4508 loss=1.0972879164178047 reward=-26.388 done=42/106
+epoch=38/48 steps=19000 lr=0.0003 eps=0.4359 loss=1.1929035739333613 reward=-5.122 done=58/119
+epoch=39/48 steps=19500 lr=0.0003 eps=0.4211 loss=1.331012008565608 reward=-8.1759 done=61/131
+epoch=40/48 steps=20000 lr=0.0003 eps=0.4062 loss=1.3933690619414612 reward=-17.248 done=62/136
+epoch=41/48 steps=20500 lr=0.0003 eps=0.3914 loss=1.827551384648509 reward=-18.863 done=56/129
+epoch=42/48 steps=21000 lr=0.0003 eps=0.3766 loss=1.4539557584348723 reward=20.546 done=68/111
+epoch=43/48 steps=21500 lr=0.0003 eps=0.3617 loss=1.578519123701205 reward=-54.693 done=30/110
+epoch=44/48 steps=22000 lr=0.0003 eps=0.3469 loss=1.3578478382892187 reward=21.955 done=71/116
+epoch=45/48 steps=22500 lr=0.0003 eps=0.3320 loss=1.3819032716008866 reward=-17.596 done=72/150
+epoch=46/48 steps=23000 lr=0.0003 eps=0.3172 loss=1.5382539198140182 reward=17.988 done=82/141
+epoch=47/48 steps=23500 lr=0.0003 eps=0.3023 loss=1.349369362135901 reward=11.988 done=75/134
+epoch=48/48 steps=24000 lr=0.0003 eps=0.2875 loss=1.3687268674240916 reward=10.333 done=75/131
+status=completed: QMIX training completed: transitions=24000, optimizer_updates=737; diagnostics only
+artifacts=logs\ablations\d_responsibility\seed42\d-responsibility-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a\config_snapshot.yaml, logs\ablations\d_responsibility\seed42\d-responsibility-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a\raw_metrics.jsonl, logs\ablations\d_responsibility\seed42\d-responsibility-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a\aggregate_metrics.json, dashboard_logs\ablations\d_responsibility\seed42\d-responsibility-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a_metrics.csv, plots\ablations\d_responsibility\seed42\d-responsibility-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a_dashboard.png, logs\ablations\d_responsibility\seed42\d-responsibility-off\24k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-5e053eae9a34__git-eb1140cefc4a\checkpoints\final.pt
+{"training_steps": 20000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 103, "seconds": 17.360853100020904}
+{"training_steps": 20000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 7.610190900042653}
+{"training_steps": 20000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 8.012345299997833}
+{"training_steps": 20000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 7.651727700023912}
+{"training_steps": 20000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 70, "seconds": 17.899244599975646}
+{"training_steps": 20000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 7.658289399987552}
+{"training_steps": 20000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 8.064907399995718}
+{"training_steps": 20000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 8.159276999998838}
+{"training_steps": 20000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 81, "seconds": 18.29883929999778}
+{"training_steps": 20000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 8.65349709999282}
+{"training_steps": 20000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 7.871349600027315}
+{"training_steps": 20000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 8.491492600005586}
+{"training_steps": 20000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 16.845787200029008}
+{"training_steps": 20000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 7.255049500032328}
+{"training_steps": 20000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 7.332374399993569}
+{"training_steps": 20000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 7.344202900014352}
+{"training_steps": 20000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 19.206145000003744}
+{"training_steps": 20000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 8.49518959998386}
+{"training_steps": 20000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 9.209416400000919}
+{"training_steps": 20000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 9.24896280001849}
+{"training_steps": 24000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 106, "seconds": 23.20516419998603}
+{"training_steps": 24000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 10.517001600004733}
+{"training_steps": 24000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 11.254675399977714}
+{"training_steps": 24000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 11.416646099998616}
+{"training_steps": 24000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 86, "seconds": 24.38231320003979}
+{"training_steps": 24000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 10.763117299997248}
+{"training_steps": 24000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 11.157225000031758}
+{"training_steps": 24000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 10.629976900003385}
+{"training_steps": 24000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 82, "seconds": 23.65583639999386}
+{"training_steps": 24000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 9.69420369999716}
+{"training_steps": 24000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 10.558918600028846}
+{"training_steps": 24000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 11.333878500037827}
+{"training_steps": 24000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 60, "seconds": 23.685042199969757}
+{"training_steps": 24000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 10.336747800000012}
+{"training_steps": 24000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 11.011983199976385}
+{"training_steps": 24000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 11.065602599992417}
+{"training_steps": 24000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 67, "seconds": 24.077680100046564}
+{"training_steps": 24000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 11.384049499989487}
+{"training_steps": 24000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 11.625227999989875}
+{"training_steps": 24000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 11.227185200026724}
+{"status": "completed", "network_updates": 0, "episode_count": 120, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\24k\\comparison\\D_DResponsibility_seed42_through_24000.csv"}
+{"variant": "d-responsibility-off", "stage_completed": 24000, "comparison": [{"variant": "D", "training_seed": 42, "training_steps": 24000, "generated": 605, "completed": 395, "expired": 168, "truncated": 42, "completion_ratio": 0.6528925619834711, "total_energy_j": 177.63606255543874, "cpu_energy_j": 175.74241001784748, "tx_energy_j": 1.8936525375912383, "energy_per_completed_task_j": 0.44971155077326264, "completed_task_weighted_e2e_delay_s": 0.4375696202531646, "total_reward": 179.89678792014428}, {"variant": "D−Responsibility", "training_seed": 42, "training_steps": 24000, "generated": 605, "completed": 401, "expired": 165, "truncated": 39, "completion_ratio": 0.6628099173553719, "total_energy_j": 178.80843839491973, "cpu_energy_j": 176.28206403534347, "tx_energy_j": 2.5263743595762724, "energy_per_completed_task_j": 0.44590633016189457, "completed_task_weighted_e2e_delay_s": 0.44448877805486287, "total_reward": 190.82029811352686}]}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+status=completed: QMIX resume_check_passed: {"environment_steps_executed": 0, "full_state_sha256": "a557e5f384746b94e7cbd928cdef4a308e49c1465f8f4825842f5bec70df76cb", "optimizer_updates_executed": 0, "replayed_environment_steps": 0, "source_optimizer_updates": 737, "source_steps": 24000, "target_steps": 32000}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=49/64 steps=24500 lr=0.0003 eps=0.2727 loss=1.2796125469182242 reward=-29.978 done=48/120
+epoch=50/64 steps=25000 lr=0.0003 eps=0.2578 loss=1.3012554481671454 reward=-1.5931 done=54/112
+epoch=51/64 steps=25500 lr=0.0003 eps=0.2430 loss=1.337373589658633 reward=24.297 done=75/124
+epoch=52/64 steps=26000 lr=0.0003 eps=0.2281 loss=1.2917758363408434 reward=47.648 done=85/125
+epoch=53/64 steps=26500 lr=0.0003 eps=0.2133 loss=1.7612422934343928 reward=-44.405 done=44/124
+epoch=54/64 steps=27000 lr=0.0003 eps=0.1984 loss=1.4862058645323446 reward=10.334 done=68/121
+epoch=55/64 steps=27500 lr=0.0003 eps=0.1836 loss=1.494362352374825 reward=19.487 done=63/106
+epoch=56/64 steps=28000 lr=0.0003 eps=0.1688 loss=1.49765718931583 reward=55.24 done=86/115
+epoch=57/64 steps=28500 lr=0.0003 eps=0.1539 loss=1.3800251109100086 reward=63.893 done=93/122
+epoch=58/64 steps=29000 lr=0.0003 eps=0.1391 loss=1.561066556092716 reward=-21.478 done=55/121
+epoch=59/64 steps=29500 lr=0.0003 eps=0.1242 loss=2.0605745673330973 reward=33.257 done=70/111
+epoch=60/64 steps=30000 lr=0.0003 eps=0.1094 loss=1.7241913348222466 reward=60.386 done=82/106
+epoch=61/64 steps=30500 lr=0.0003 eps=0.0945 loss=1.5052503122726906 reward=-21.809 done=64/139
+epoch=62/64 steps=31000 lr=0.0003 eps=0.0797 loss=1.4428174931402984 reward=67.237 done=83/97
+epoch=63/64 steps=31500 lr=0.0003 eps=0.0648 loss=1.443302221088852 reward=53.668 done=88/116
+epoch=64/64 steps=32000 lr=0.0003 eps=0.0500 loss=1.3867300500690047 reward=61.188 done=88/119
+status=completed: QMIX training completed: transitions=32000, optimizer_updates=993; diagnostics only
+artifacts=logs\ablations\d_responsibility\seed42\d-responsibility-off\32k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a\config_snapshot.yaml, logs\ablations\d_responsibility\seed42\d-responsibility-off\32k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a\raw_metrics.jsonl, logs\ablations\d_responsibility\seed42\d-responsibility-off\32k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a\aggregate_metrics.json, dashboard_logs\ablations\d_responsibility\seed42\d-responsibility-off\32k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a_metrics.csv, plots\ablations\d_responsibility\seed42\d-responsibility-off\32k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a_dashboard.png, logs\ablations\d_responsibility\seed42\d-responsibility-off\32k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9eadb7b32028__git-eb1140cefc4a\checkpoints\final.pt
+{"training_steps": 28000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 103, "seconds": 12.526830699993297}
+{"training_steps": 28000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 5.447932299983222}
+{"training_steps": 28000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 5.711850499967113}
+{"training_steps": 28000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 5.649938199960161}
+{"training_steps": 28000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 81, "seconds": 12.656975999998394}
+{"training_steps": 28000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 5.551344600040466}
+{"training_steps": 28000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 5.567805800004862}
+{"training_steps": 28000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 5.805022199987434}
+{"training_steps": 28000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 90, "seconds": 12.636867099965457}
+{"training_steps": 28000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 5.456939299998339}
+{"training_steps": 28000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 5.775109699985478}
+{"training_steps": 28000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 6.017157100024633}
+{"training_steps": 28000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 68, "seconds": 12.632013600028586}
+{"training_steps": 28000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 5.399605199985672}
+{"training_steps": 28000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 5.562844400003087}
+{"training_steps": 28000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 5.550090199976694}
+{"training_steps": 28000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 67, "seconds": 13.035776900011115}
+{"training_steps": 28000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 5.650587400014047}
+{"training_steps": 28000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 5.90024769998854}
+{"training_steps": 28000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 5.869295499986038}
+{"training_steps": 32000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 106, "seconds": 12.660619799979031}
+{"training_steps": 32000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 5.406762400001753}
+{"training_steps": 32000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 5.800582199997734}
+{"training_steps": 32000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 5.6420519999810494}
+{"training_steps": 32000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 82, "seconds": 13.065205099992454}
+{"training_steps": 32000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 5.318488400022034}
+{"training_steps": 32000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 5.735926800000016}
+{"training_steps": 32000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 5.796487099956721}
+{"training_steps": 32000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 12.713514899951406}
+{"training_steps": 32000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 5.43214959994657}
+{"training_steps": 32000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 5.842027699982282}
+{"training_steps": 32000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 5.905874199990649}
+{"training_steps": 32000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 73, "seconds": 12.929629899968859}
+{"training_steps": 32000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 5.640215500025079}
+{"training_steps": 32000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 5.506414700008463}
+{"training_steps": 32000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 5.619353799964301}
+{"training_steps": 32000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 73, "seconds": 12.918649300001562}
+{"training_steps": 32000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 5.673984699998982}
+{"training_steps": 32000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 5.955180999997538}
+{"training_steps": 32000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 5.857348499994259}
+{"status": "completed", "network_updates": 0, "episode_count": 160, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\32k\\comparison\\D_DResponsibility_seed42_through_32000.csv"}
+{"variant": "d-responsibility-off", "stage_completed": 32000, "comparison": [{"variant": "D", "training_seed": 42, "training_steps": 32000, "generated": 605, "completed": 423, "expired": 140, "truncated": 42, "completion_ratio": 0.6991735537190082, "total_energy_j": 183.44164829164723, "cpu_energy_j": 181.28969229619128, "tx_energy_j": 2.1519559954559364, "energy_per_completed_task_j": 0.4336681992710336, "completed_task_weighted_e2e_delay_s": 0.42416075650118207, "total_reward": 242.19722278534684}, {"variant": "D−Responsibility", "training_seed": 42, "training_steps": 32000, "generated": 605, "completed": 426, "expired": 140, "truncated": 39, "completion_ratio": 0.7041322314049587, "total_energy_j": 179.13357550323082, "cpu_energy_j": 177.02109158498848, "tx_energy_j": 2.1124839182423405, "energy_per_completed_task_j": 0.4205013509465512, "completed_task_weighted_e2e_delay_s": 0.42375586854460096, "total_reward": 244.7093320930035}]}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+status=completed: QMIX resume_check_passed: {"environment_steps_executed": 0, "full_state_sha256": "5f5b0111fc99f2691b59ae96c3a19e344159772ddf46492318c6eeb7f95d1513", "optimizer_updates_executed": 0, "replayed_environment_steps": 0, "source_optimizer_updates": 993, "source_steps": 32000, "target_steps": 40000}
+Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a
+Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=65/80 steps=32500 lr=0.0003 eps=0.0500 loss=1.410710824175348 reward=54.252 done=89/119
+epoch=66/80 steps=33000 lr=0.0003 eps=0.0500 loss=1.7113452212140663 reward=67.232 done=104/136
+epoch=67/80 steps=33500 lr=0.0003 eps=0.0500 loss=1.6430827768950922 reward=36.201 done=68/99
+epoch=68/80 steps=34000 lr=0.0003 eps=0.0500 loss=1.674670766871003 reward=79.892 done=96/113
+epoch=69/80 steps=34500 lr=0.0003 eps=0.0500 loss=1.5372620841588032 reward=29.669 done=71/111
+epoch=70/80 steps=35000 lr=0.0003 eps=0.0500 loss=1.5839199331364935 reward=82.094 done=94/110
+epoch=71/80 steps=35500 lr=0.0003 eps=0.0500 loss=1.6116958270668995 reward=78.881 done=94/111
+epoch=72/80 steps=36000 lr=0.0003 eps=0.0500 loss=1.6098197245092356 reward=50 done=79/108
+epoch=73/80 steps=36500 lr=0.0003 eps=0.0500 loss=1.4702478652467459 reward=7.4588 done=64/115
+epoch=74/80 steps=37000 lr=0.0003 eps=0.0500 loss=1.4449989270678147 reward=63.808 done=92/121
+epoch=75/80 steps=37500 lr=0.0003 eps=0.0500 loss=1.3818930815782324 reward=-1.7712 done=72/139
+epoch=76/80 steps=38000 lr=0.0003 eps=0.0500 loss=1.3412741596345787 reward=75.374 done=94/112
+epoch=77/80 steps=38500 lr=0.0003 eps=0.0500 loss=1.4944455480960805 reward=60.785 done=92/120
+epoch=78/80 steps=39000 lr=0.0003 eps=0.0500 loss=1.6568437525147375 reward=72.703 done=94/116
+epoch=79/80 steps=39500 lr=0.0003 eps=0.0500 loss=1.7193535261743202 reward=82.944 done=94/109
+epoch=80/80 steps=40000 lr=0.0003 eps=0.0500 loss=1.669454475430618 reward=56.163 done=100/142
+status=completed: QMIX training completed: transitions=40000, optimizer_updates=1249; diagnostics only
+artifacts=logs\ablations\d_responsibility\seed42\d-responsibility-off\40k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a\config_snapshot.yaml, logs\ablations\d_responsibility\seed42\d-responsibility-off\40k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a\raw_metrics.jsonl, logs\ablations\d_responsibility\seed42\d-responsibility-off\40k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a\aggregate_metrics.json, dashboard_logs\ablations\d_responsibility\seed42\d-responsibility-off\40k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a_metrics.csv, plots\ablations\d_responsibility\seed42\d-responsibility-off\40k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a_dashboard.png, logs\ablations\d_responsibility\seed42\d-responsibility-off\40k\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6bb498ba5111__git-eb1140cefc4a\checkpoints\final.pt
+{"training_steps": 36000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 15.509938400005922}
+{"training_steps": 36000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 7.638575899996795}
+{"training_steps": 36000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 7.8111792000127025}
+{"training_steps": 36000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 7.984136799990665}
+{"training_steps": 36000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 84, "seconds": 17.58879650000017}
+{"training_steps": 36000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 7.901562199986074}
+{"training_steps": 36000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 8.474103399959859}
+{"training_steps": 36000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 8.219045000034384}
+{"training_steps": 36000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 93, "seconds": 17.461306800018065}
+{"training_steps": 36000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 7.575725300004706}
+{"training_steps": 36000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 8.091361100028735}
+{"training_steps": 36000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 8.327238199999556}
+{"training_steps": 36000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 17.45167280000169}
+{"training_steps": 36000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 7.782588400004897}
+{"training_steps": 36000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 7.9588218000135385}
+{"training_steps": 36000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 8.106630499998573}
+{"training_steps": 36000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 68, "seconds": 18.283697300008498}
+{"training_steps": 36000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 8.154008799989242}
+{"training_steps": 36000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 8.945779100002255}
+{"training_steps": 36000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 8.416068600025028}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1042, "generated": 135, "completed": 105, "seconds": 14.351282499963418}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1042, "generated": 135, "completed": 73, "seconds": 5.895324200042523}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1042, "generated": 135, "completed": 100, "seconds": 6.5577280999859795}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1042, "generated": 135, "completed": 5, "seconds": 6.464072700007819}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1043, "generated": 122, "completed": 88, "seconds": 14.619772200006992}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1043, "generated": 122, "completed": 60, "seconds": 5.843678600038402}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1043, "generated": 122, "completed": 64, "seconds": 6.101152499963064}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1043, "generated": 122, "completed": 5, "seconds": 6.44176969997352}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1044, "generated": 117, "completed": 90, "seconds": 15.346884500002488}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1044, "generated": 117, "completed": 70, "seconds": 6.1734790999908}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1044, "generated": 117, "completed": 92, "seconds": 6.759822899999563}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1044, "generated": 117, "completed": 6, "seconds": 6.497542599972803}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1045, "generated": 102, "completed": 65, "seconds": 14.149795199977234}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1045, "generated": 102, "completed": 61, "seconds": 6.715199000027496}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1045, "generated": 102, "completed": 53, "seconds": 5.913795000000391}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1045, "generated": 102, "completed": 6, "seconds": 5.718377600016538}
+{"training_steps": 40000, "method_id": "c_feature_credit_qmix", "evaluation_seed": 1046, "generated": 129, "completed": 74, "seconds": 13.895268400025088}
+{"training_steps": 40000, "method_id": "local_only", "evaluation_seed": 1046, "generated": 129, "completed": 59, "seconds": 7.02446740004234}
+{"training_steps": 40000, "method_id": "heuristic", "evaluation_seed": 1046, "generated": 129, "completed": 62, "seconds": 6.090710900025442}
+{"training_steps": 40000, "method_id": "random", "evaluation_seed": 1046, "generated": 129, "completed": 5, "seconds": 6.218936000019312}
+{"status": "completed", "network_updates": 0, "episode_count": 200, "comparison_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d_responsibility\\seed42\\d-responsibility-off\\40k\\comparison\\D_DResponsibility_seed42_through_40000.csv"}
+{"variant": "d-responsibility-off", "stage_completed": 40000, "comparison": [{"variant": "D", "training_seed": 42, "training_steps": 40000, "generated": 605, "completed": 425, "expired": 139, "truncated": 41, "completion_ratio": 0.7024793388429752, "total_energy_j": 182.37186433355242, "cpu_energy_j": 180.24739952428874, "tx_energy_j": 2.124464809263685, "energy_per_completed_task_j": 0.42911026902012334, "completed_task_weighted_e2e_delay_s": 0.4154823529411765, "total_reward": 244.3598628684019}, {"variant": "D−Responsibility", "training_seed": 42, "training_steps": 40000, "generated": 605, "completed": 422, "expired": 143, "truncated": 40, "completion_ratio": 0.6975206611570248, "total_energy_j": 177.70715221308188, "cpu_energy_j": 175.78445649017212, "tx_energy_j": 1.9226957229097807, "energy_per_completed_task_j": 0.4211069957655969, "completed_task_weighted_e2e_delay_s": 0.4182938388625593, "total_reward": 237.51242083346943}]}
+D-Responsibility seed42 40k completed; 40000-step authorization exhausted

@@ -17,7 +17,7 @@ import torch
 
 from ..config import _construct_run_config
 from .factorized_gat_qmix import ACTOR_EDGE_TRANSFORM, CPU_UTILITY_CONTRACT, EXPLORATION_CONTRACT, METHOD_ID,QMIX_METHOD_IDS
-from .qmix_replay import SequenceReplay
+from .qmix_replay import SequenceReplay, validate_optimizer_checkpoint
 from .qmix_trainer import CHECKPOINT_SCHEMA, QMIXTrainer, implementation_fingerprints,validate_checkpoint_contract
 from .qmix_targets import LEARNING_TARGET_CONTRACT
 from .qmix_recurrent import RECURRENT_CONTEXT_CONTRACT
@@ -180,6 +180,7 @@ class QMIXContinuationTrainer(QMIXTrainer):
             raise ValueError("QMIX full-state continuation requires the same torch runtime and device")
         before = state_digest({key: data[key] for key in CONTINUITY_KEYS})
         trainer = cls(config, device=device)
+        validate_optimizer_checkpoint(trainer.learner, data)
         trainer.learner.online.load_state_dict(data["online"], strict=True)
         trainer.learner.target.load_state_dict(data["target"], strict=True)
         trainer.learner.optimizer.load_state_dict(data["optimizer"])

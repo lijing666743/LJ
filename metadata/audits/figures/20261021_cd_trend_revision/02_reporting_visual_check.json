@@ -1,0 +1,133 @@
+{
+  "schema": "cd_trend_reporting_visual_check.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-10-21T06:45:15.010876+00:00",
+  "main_figure_count": 9,
+  "auxiliary_figure_count": 4,
+  "PNG_count": 13,
+  "SVG_count": 13,
+  "all_final_PNGs_visually_inspected": true,
+  "visual_checks": [
+    "Titles, units and denominators visible",
+    "Actual seed curves distinguished from aggregate",
+    "No smoothing or fabricated intermediate points",
+    "Endpoint labels and legends do not obscure readings",
+    "Categorical scenes shown as points",
+    "CPU inference diagnostic separately labelled"
+  ],
+  "artifact_hashes_match_independent_data_check": true,
+  "ZIP_PNG_bytes_and_CRC_checked": true,
+  "manifest_sha256": "ed26980fe587ef589bd7996e5feb096a550e36d9b407f9b7e1c33df59de0ac45",
+  "archive_sha256": "c0b8c3d3f2ae3525decef75a1aea6b3f5edd9e9eff5d625e7071b7fd1cae6c2a",
+  "source_data_audit": "metadata/audits/figures/20261021_cd_trend_revision/01_independent_plot_check.json",
+  "source_data_audit_sha256": "7375a7565c1f4170dcddd6ca0fcad6c8d9e3117477925cba52c4293a2afe6058",
+  "documentation_hashes": {
+    "README.md": "adb16d9e0f50461281ebbb557abf58a46a0d2b18d46d7026c84a31faa7f87a40",
+    "docs/results/CURRENT_EXPERIMENT_STATUS.md": "997e49b510b2d613cf9621e86da641601a52ef7fb56036925bccedfcb8599297",
+    "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md": "1d77954ac857f4053ebf22e5fa4359f9bda0e7d618ccc1f1b10099c1c6928298",
+    "metadata/CURRENT_WORKSPACE_INDEX.json": "d7c188775317d386144c8fe02e6b64042ac3dfd0a02be8cf79e161030ad12f01"
+  },
+  "new_documentation_links_checked": [
+    {
+      "document": "README.md",
+      "target": "plots/C_D/stage_report_20261021/trend_revision/C_D_完整评估图_趋势版_20261021.zip"
+    },
+    {
+      "document": "README.md",
+      "target": "plots/C_D/stage_report_20261021/trend_revision/00_core_performance_overview.png"
+    },
+    {
+      "document": "README.md",
+      "target": "metadata/audits/figures/20261021_cd_trend_revision/01_independent_plot_check.json"
+    },
+    {
+      "document": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/"
+    },
+    {
+      "document": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/00_core_performance_overview.png"
+    },
+    {
+      "document": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/C_D_完整评估图_趋势版_20261021.zip"
+    },
+    {
+      "document": "docs/results/CURRENT_EXPERIMENT_STATUS.md",
+      "target": "../../metadata/audits/figures/20261021_cd_trend_revision/01_independent_plot_check.json"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/00_core_performance_overview.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/01_completion_reward_trends.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/02_energy_efficiency_trends.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/03_delay_backlog_trends.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/04_expiration_truncation_trends.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/05_individual_seed_completion.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/06_fixed_40k_point_comparison.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/07_fixed_40k_scene_points.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/08_cpu_tx_energy_trends.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/辅助诊断/09_backlog_peak_last_slot.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/辅助诊断/10_reward_components.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/辅助诊断/11_link_executor_statistics.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/辅助诊断/12_cpu_idle_paired_diagnostic.png"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/C_D_完整评估图_趋势版_20261021.zip"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../plots/C_D/stage_report_20261021/trend_revision/figure_manifest.json"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../dashboard_logs/C_D/stage_report_20261021/trend_revision/additional_saved_metrics.csv"
+    },
+    {
+      "document": "sections/results/20261018_C_FEATURE_CREDIT_QMIX.md",
+      "target": "../../metadata/audits/figures/20261021_cd_trend_revision/01_independent_plot_check.json"
+    }
+  ],
+  "tests_passed": 11,
+  "new_training_steps": 0,
+  "new_evaluation_episodes": 0,
+  "network_updates": 0,
+  "scope": "Advisor stage report from saved frozen development evaluations; no main-method switch, ablation, or new performance claims."
+}

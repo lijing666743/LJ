@@ -1,0 +1,30 @@
+{
+  "schema": "shared_continuation_launch_validation.v1",
+  "status": "PASS",
+  "validated_at_utc": "2026-10-23T09:59:36.870700+00:00",
+  "pytest": {
+    "passed": 11,
+    "failed": 0,
+    "elapsed_seconds": 31.59,
+    "scope": [
+      "matched QMIX CLI dispatch protections",
+      "new32k configuration matching",
+      "real small shared full-state extension",
+      "inherited evaluation reuse without simulation"
+    ]
+  },
+  "actual_source_checkpoint_restore": "PASS; see01_preflight.json and actual_resume_check.json",
+  "training_session_id": 8851,
+  "automation_id": "d-shared",
+  "target_cumulative_steps": 32000,
+  "new_factual_steps": 8000,
+  "scientific_source_modified": false,
+  "config_sha256": "7b3b724f82b8eeaef01373b541fb279b684f64e90da7a3cf4142b84a467eaf6a",
+  "test_sha256": "a51edc1a73e0918705b7139235236d67f88b4b3730ca8a5051a558bdc8c975a6",
+  "queued_after_training": [
+    "real persisted training validation",
+    "CPU continuation evaluation new28k32k with old4k-through24k reused",
+    "originalD same-budget source-pinned comparison and CSV"
+  ],
+  "claim_boundary": "Only launch and restoration verified;32k training/evaluation not yet complete"
+}

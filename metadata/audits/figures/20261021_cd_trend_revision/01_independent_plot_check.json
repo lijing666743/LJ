@@ -1,0 +1,78 @@
+{
+  "schema": "cd_trend_independent_plot_data_check.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-10-21T06:38:43.237730+00:00",
+  "original_raw_method_scene_records": 1200,
+  "original_evaluation_sets": 60,
+  "original_rows_retained_exactly": 60,
+  "original_source_files_unchanged": 164,
+  "old_CSV_and_image_bytes_unchanged": true,
+  "plotted_line_coordinates_checked": 2746,
+  "plotted_comparison_points_checked": 96,
+  "old_40k_summary_values_unchanged": true,
+  "additional_CSV_rows_checked": 62,
+  "new_training_steps": 0,
+  "new_evaluation_episodes": 0,
+  "tests_passed": 11,
+  "test_junit_sha256": "c9024994f7ac3711a8919b9a43b00e7e30bc4ebdf0826013ef5f9eccb6529a7a",
+  "script_sha256": "90125b544243cc5e4249c4e2780907aff067d603c030a6b5a2505aa69ee984b6",
+  "figure_manifest_sha256": "ed26980fe587ef589bd7996e5feb096a550e36d9b407f9b7e1c33df59de0ac45",
+  "archive_sha256": "c0b8c3d3f2ae3525decef75a1aea6b3f5edd9e9eff5d625e7071b7fd1cae6c2a",
+  "archive_PNG_bytes_match": true,
+  "PNG_dimensions": {
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\00_core_performance_overview.png": [
+      3960,
+      2288
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\01_completion_reward_trends.png": [
+      3476,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\02_energy_efficiency_trends.png": [
+      3476,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\03_delay_backlog_trends.png": [
+      3476,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\04_expiration_truncation_trends.png": [
+      3476,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\05_individual_seed_completion.png": [
+      3960,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\06_fixed_40k_point_comparison.png": [
+      3190,
+      2266
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\07_fixed_40k_scene_points.png": [
+      3300,
+      2354
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\08_cpu_tx_energy_trends.png": [
+      3476,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\辅助诊断\\09_backlog_peak_last_slot.png": [
+      3476,
+      1584
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\辅助诊断\\10_reward_components.png": [
+      3476,
+      2200
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\辅助诊断\\11_link_executor_statistics.png": [
+      3476,
+      2200
+    ],
+    "D:\\My_project_li\\plots\\C_D\\stage_report_20261021\\trend_revision\\辅助诊断\\12_cpu_idle_paired_diagnostic.png": [
+      3740,
+      2200
+    ]
+  },
+  "metric_semantics": "Ratio metrics pooled by their own denominators; latency conditional on completed tasks; outage without attempts remains NA; faint curves are real seeds, not confidence intervals.",
+  "scope": "Stage report only; no trained-policy results replaced, no ablation, no main-method switch."
+}

@@ -1466,10 +1466,22 @@ class CAGATMAPPOTrainer:
             raise CAGATMAPPOTrainerError("checkpointed training ended without a result")
         return result
 
-    def train_until_periodic_checkpoint(self) -> Path:
-        """Pause only after atomically saving the next safe periodic checkpoint."""
+    def train_until_periodic_checkpoint(self, *, environment_steps: int | None = None) -> Path:
+        """Pause at the next periodic save, or an explicit C-shared phase stop.
 
-        result = self._run(checkpointing=True, pause_at_periodic=True)
+        A phase stop keeps the active rollout and every diagnostic counter in
+        the real periodic checkpoint. It never follows final-tail cleanup.
+        """
+
+        if environment_steps is not None:
+            from ..execution import validate_c_shared_pause_step
+
+            validate_c_shared_pause_step(self.config, environment_steps)
+            if environment_steps <= self._transitions:
+                raise CAGATMAPPOTrainerError("pause step must follow the restored environment step")
+
+        result = self._run(checkpointing=True, pause_at_periodic=True,
+                           pause_at_step=environment_steps)
         if not isinstance(result, Path):
             raise CAGATMAPPOTrainerError(
                 "training completed before a periodic checkpoint was reached"
@@ -1481,6 +1493,7 @@ class CAGATMAPPOTrainer:
         *,
         checkpointing: bool,
         pause_at_periodic: bool,
+        pause_at_step: int | None = None,
     ) -> CAGATMAPPOTrainingResult | Path:
         if (self.config.training.mappo.destination_supervision_mode == 'offline_pretrain'
                 and not hasattr(self, '_e16_provenance')):
@@ -1919,7 +1932,8 @@ class CAGATMAPPOTrainer:
                         and should_continue
                     ):
                         checkpoint_path = self._save_checkpoint(kind)
-                        if pause_at_periodic:
+                        if pause_at_periodic and (
+                                pause_at_step is None or self._transitions == pause_at_step):
                             if self._conditional_credit_writer is not None:
                                 self._conditional_credit_writer.pause()
                             return checkpoint_path

@@ -1,0 +1,33 @@
+{
+  "schema": "d_route_event_authorization.v1",
+  "recorded_at_utc": "2026-10-25T03:44:17.814027+00:00",
+  "human_instruction": "行，开始吧",
+  "authorized_scope": "D−Event seed42 from-zero40k, then Shared−Event seed42 from-zero40k; required implementation/engineering/frozen evaluation",
+  "ordered_variants": [
+    "d-event-off",
+    "shared-event-off"
+  ],
+  "seed": 42,
+  "steps_each": 40000,
+  "total_development_real_steps": 80000,
+  "extra_seed_authorized": false,
+  "extra_budget_authorized": false,
+  "C_shared_cancelled": true,
+  "night_pause_20261024_expired_not_daily": true,
+  "config_hashes": {
+    "d-event-off": {
+      "8000": "a2c3f3ded132fe2c4bfdb431397ae20278f4b82b25883eff41f578f767e878a6",
+      "16000": "45b00e66ea9b0b7765254edf32b5bca1a5d9b5cf05e7abf21f4de21f3f69eed3",
+      "24000": "6aaadaefaea5315455bb605fa8b9e4e2c0375735f91c354b996ab5043a7d94b6",
+      "32000": "197aca4ef62626e3d798287865ecc46adf1367aa4ff6686a09e00580704688fb",
+      "40000": "2df772193b844bf7487915f81f0ea00a055f45dab2f705add5d83c5382e052dd"
+    },
+    "shared-event-off": {
+      "8000": "a0bdbbb3ca9f37fb17428f1c6f29b18d1b864cd6ef3ebc367f10832675ba24c0",
+      "16000": "6df67ebb6d59e60d765975cb9c91ad3cdb15fe93c3ccf39cac3dfc2630635de8",
+      "24000": "0b74ae8e96eb2423b55c13f608190a96f835eb97b40ff3036900128582de6f6b",
+      "32000": "41a5693d749ab0a96dab2e5948327f83ec20c2f9ee6c35c29b4dc284e3c3e829",
+      "40000": "e6ec5b593c6ac7dd7631959836389c74fa85d2e8287e627b4f40f0a582b2b72b"
+    }
+  }
+}

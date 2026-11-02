@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "unchanged_original_checkpoint_sha256": "6957ab3d87bfc3a475e0e85e34daa2a0ebf8112357998254cad20ab70af1ef64",
+  "original_episode_prefix": 8,
+  "original_update_prefix": 97,
+  "prefix_exact": true,
+  "factual_logical_steps": 40000,
+  "known_discarded_recomputed_steps": 2000,
+  "total_executed_real_steps_at_least": 42000,
+  "additional_inflight_steps_unknown": true
+}

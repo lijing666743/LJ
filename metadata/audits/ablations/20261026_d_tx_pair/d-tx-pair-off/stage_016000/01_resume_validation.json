@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "environment_steps_executed": 0,
+  "full_state_sha256": "a7aa984d76d30df2de4fe2921a37fac455e6b0721e9641fabaed1ef6e4088f24",
+  "optimizer_updates_executed": 0,
+  "replayed_environment_steps": 0,
+  "source_optimizer_updates": 225,
+  "source_steps": 8000,
+  "target_steps": 16000
+}

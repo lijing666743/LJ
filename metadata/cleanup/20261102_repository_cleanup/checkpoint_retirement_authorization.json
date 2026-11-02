@@ -1,0 +1,7 @@
+{
+  "status": "AUTHORIZED",
+  "authorized_at_observed_utc": "2026-11-02T01:03:39.662486+00:00",
+  "human_answer": "按此保守方案删除早期检查点（推荐）",
+  "scope": "Only the 13 reviewable completed chains, 104 earlier checkpoints, 59321995220 logical bytes. Keep final40k and last36k for each. Preserve all logs/configs/evaluation/receipts. C three seeds and Shared42 excluded.",
+  "accepted_limit": "Earlier checkpoints cannot subsequently be resumed or re-evaluated; historical paths become retired references."
+}

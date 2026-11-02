@@ -1,0 +1,60 @@
+{
+  "schema": "shared_uniform_credit_reference.v1",
+  "status": "PASS",
+  "training_seed": 42,
+  "checkpoint_steps": 40000,
+  "episode_horizon": 500,
+  "evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "production_protocol": true,
+  "cells": {
+    "D-Shared": {
+      "records_path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__3ec84f9d644e8fa0/episode_metrics.jsonl",
+      "manifest_path": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__3ec84f9d644e8fa0/evaluation_manifest.json",
+      "summary": {
+        "generated": 605,
+        "completed": 430,
+        "expired": 134,
+        "truncated": 41,
+        "completion_ratio": 0.7107438016528925,
+        "total_energy_j": 182.53485561062337,
+        "cpu_energy_j": 180.99093513027714,
+        "tx_energy_j": 1.5439204803462558,
+        "energy_per_completed_task_j": 0.424499664210752,
+        "completed_task_weighted_e2e_delay_s": 0.40213953488372095,
+        "total_reward": 255.7951685983515
+      }
+    },
+    "Shared−Responsibility": {
+      "records_path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/final_frozen/qmix-eval__311e85fe227a7e4f/episode_metrics.jsonl",
+      "manifest_path": "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/final_frozen/qmix-eval__311e85fe227a7e4f/evaluation_manifest.json",
+      "summary": {
+        "generated": 605,
+        "completed": 415,
+        "expired": 151,
+        "truncated": 39,
+        "completion_ratio": 0.6859504132231405,
+        "total_energy_j": 179.21144093154714,
+        "cpu_energy_j": 177.39481220754604,
+        "tx_energy_j": 1.8166287240010872,
+        "energy_per_completed_task_j": 0.4318347974254148,
+        "completed_task_weighted_e2e_delay_s": 0.40187951807228917,
+        "total_reward": 222.32744002491054
+      }
+    }
+  },
+  "source_files_sha256": {
+    "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__3ec84f9d644e8fa0/episode_metrics.jsonl": "2a9740290788310b1f52442310e5a5d1811da04fbc1fa7c29e3fb6361b7da514",
+    "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__3ec84f9d644e8fa0/evaluation_manifest.json": "9a428b761ddef74825d2cafbdcb04bb8955f0bbff79bfc96ea33f844ed174b47",
+    "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoint_progress/step_040000/qmix-eval__3ec84f9d644e8fa0/aggregate_metrics.json": "baa82f1e9cf282795386a2d42e1c100bea6159ce9e92fbe1090d0e18b793da70",
+    "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/final_frozen/qmix-eval__311e85fe227a7e4f/episode_metrics.jsonl": "64c278af8afbb1bd623121939c60d1b7a463a157e5eea55a5804e0eef998ae1c",
+    "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/final_frozen/qmix-eval__311e85fe227a7e4f/evaluation_manifest.json": "908c25e615c8faf0c8aa610d1b7e5faccfbb65e03f71dfde4b4b8a5ee8170cfb",
+    "logs/ablations/shared_responsibility/seed42/shared-responsibility-off/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-1d6287bb4eaa__git-eb1140cefc4a/final_frozen/qmix-eval__311e85fe227a7e4f/aggregate_metrics.json": "6cecefaebaf1ce0a5c831045f85386161b658d9205b5286c212becba14f89287"
+  },
+  "boundary": "Saved original cells only; no old model loads or reruns"
+}

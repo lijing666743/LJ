@@ -1,0 +1,13 @@
+{
+  "schema": "credit_evidence_validation_recovery_authorization.v1",
+  "created_at_utc": "2026-11-01T02:28:20.165200+00:00",
+  "human_request": "现在可以继续了",
+  "context": "Continue after uniform40k validation failure",
+  "allowed": "Diagnose and repair wrapper numerical comparison, revalidate saved36k/final40k state, run only missing frozen final evaluation and comparison",
+  "new_production_training_steps": 0,
+  "no_retraining_or_training_restart": true,
+  "existing_mode_and_learning_core_unchanged": true,
+  "original_failure_and_artifacts_preserved": true,
+  "off43_conditions_unchanged": true,
+  "original_native_exit_verified": true
+}
