@@ -1,0 +1,58 @@
+{
+  "schema": "current_state_remote_snapshot_receipt.v1",
+  "status": "PASS",
+  "verified_at_utc": "2026-11-02T03:16:01.836221+00:00",
+  "repository": "lijing666743/LJ",
+  "source_snapshot_commit": "cd464c805fd8e131c949cc28a2d56410fb71e05f",
+  "source_snapshot_tree": "93883c7dcda56144b15eea794c3503ed109f4794",
+  "source_snapshot_url": "https://github.com/lijing666743/LJ/commit/cd464c805fd8e131c949cc28a2d56410fb71e05f",
+  "tag": "project-state-20261102",
+  "normal_fast_forward_parent": "efd5866ca41c93f882a32a07afa3882f2ef54774",
+  "remote_tree_truncated": false,
+  "remote_blob_count": 5941,
+  "all_isolated_tree_entries_match_remote": true,
+  "manifest_files_verified": 5935,
+  "independent_github_blob_readback": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "d200ec1acd1e5e5c5dd0ee94903dd9ccf87822d8",
+      "sha256": "83ca46e0a03a33e6808493a8babec6317242e5a04f2773ca0be4a495b7bd809e",
+      "readback": "exact_bytes"
+    },
+    {
+      "path": "src/models/qmix_continuation.py",
+      "git_blob_sha": "4fe0703f3c644695ca4474162d67422e8bd8ff02",
+      "sha256": "2d1dc82cd8d0374b4ed3b41fff0837080df75886bff10cb1debd4c246ece078b",
+      "readback": "exact_bytes"
+    },
+    {
+      "path": "experiments/credit_evidence/20261031_off43/off-seed43-40k.json",
+      "git_blob_sha": "cb825dbbebff3827c9bd6d23ba333191ed86f8ef",
+      "sha256": "2fadc77cd2e7f761ecb951e3618894ac459ff67b88b08d7ba926e64736370ad6",
+      "readback": "git_blob_sha_and_json_content"
+    },
+    {
+      "path": "dashboard_logs/credit_evidence/20261031_off43/Shared_ON_OFF_Uniform_seed42_43_final_40000.csv",
+      "git_blob_sha": "aa536d5d31a0eed5586b14ecd2529919842f1021",
+      "sha256": "4ffdb7a3b15a058d5142bc396c90cd4e17d91f20303f22a4e69e0f3ea7df608d",
+      "readback": "exact_bytes"
+    },
+    {
+      "path": "sections/results/20261102_EXPERIMENT_INVENTORY_VERIFIED.md",
+      "git_blob_sha": "e3568f64a007320a929adae175416d29b6377e8f",
+      "sha256": "6132a64549cd0484f444c5970211a2d7d374b3b012c54caf4ed11ae3eca74566",
+      "readback": "exact_bytes"
+    }
+  ],
+  "scientific_source_files_verified_unchanged": 470,
+  "local_final_models_indexed_not_uploaded": 17,
+  "regression_passed": 62,
+  "regression_subtests_passed": 22,
+  "original_experiment_git_identity_unchanged": true,
+  "original_experiment_index_sha256": "1efb7268f6d8d07475bc440830d58dadc84966fba349abad5885e52269357c63",
+  "new_training_steps": 0,
+  "new_model_evaluations": 0,
+  "new_figures": 0,
+  "scope": "source/configuration/tests/research materials/compact original evidence; not a full model recovery backup",
+  "publication_audit_self_hash_boundary": "This receipt validates the immutable source snapshot commit above. The subsequent documentation commit adds this receipt without changing scientific files."
+}

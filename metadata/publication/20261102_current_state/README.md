@@ -6,4 +6,4 @@
 
 保存范围及恢复限制见[当前快照说明](../../../docs/reproduction/CURRENT_SNAPSHOT_20261102.md)。文件逐项清单见 `publication_manifest.json`，检查结果见 `prepublication_validation.json`；实际提交及独立远端读回见 `remote_snapshot_receipt.json`。本地准备清单、上传断点和README修改前副本仅用于执行现场，不作为科学实验结果。
 
-状态：正在准备并验证发布；只有远端提交与读回核对完成才称保存成功。
+状态：已成功上传并完成独立GitHub读回核验。源码快照为 [`cd464c8`](https://github.com/lijing666743/LJ/commit/cd464c805fd8e131c949cc28a2d56410fb71e05f)，标签 [`project-state-20261102`](https://github.com/lijing666743/LJ/tree/project-state-20261102)。全部5941个远端blob与独立发布副本一致，清单5935份文件逐项相符，另读取5份关键blob核对内容。本回执在后续仅文档提交中登记；标签固定指向源码快照，不移动旧标签。
