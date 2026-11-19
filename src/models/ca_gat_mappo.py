@@ -2488,13 +2488,20 @@ class CAGATMAPPOActor(nn.Module):
     def _backbone_features(
         self, batch: ActorTensorBatch, hidden: Tensor, *, private: bool = False,
     ) -> tuple[Tensor, Tensor, Tensor, Tensor | None, Tensor | None, Tensor]:
-        """Encode one owned path; all learned Route contexts use private modules."""
+        """Encode an owned path and retain its spatial context for scoring."""
+        spatial = self._spatial_features(batch, private=private)
+        recurrent, outgoing = self._recurrent_features(batch, spatial[0], hidden, private=private)
+        return (recurrent, outgoing, *spatial)
+
+    def _spatial_features(
+        self, batch: ActorTensorBatch, *, private: bool = False,
+    ) -> tuple[Tensor, Tensor | None, Tensor | None, Tensor]:
+        """Return the GAT aggregate and the graph context used by the decoder."""
         batch_size, time, agents = batch.self_features.shape[:3]
         prefix = "route_" if private else ""
         self_encoder = getattr(self, prefix + "self_encoder")
         public_encoder = getattr(self, prefix + "public_encoder")
         graph_encoder = getattr(self, prefix + "graph_encoder")
-        gru = getattr(self, prefix + "gru")
         item_count = batch_size * time * agents
         self_state = self_encoder(
             batch.self_features.reshape(item_count, self.spec.self_feature_dim)
@@ -2555,24 +2562,6 @@ class CAGATMAPPOActor(nn.Module):
             self.spec.encoder_hidden_dimension,
         )
 
-        outputs: list[Tensor] = []
-        for step in range(time):
-            keep = (~batch.episode_starts[:, step]).to(hidden.dtype).unsqueeze(-1)
-            hidden = hidden * keep
-            step_output, next_hidden = gru(
-                spatial[:, step].reshape(
-                    batch_size * agents, 1, self.spec.encoder_hidden_dimension
-                ),
-                hidden.reshape(1, batch_size * agents, self.spec.gru_hidden_dimension),
-            )
-            outputs.append(
-                step_output.reshape(batch_size, agents, self.spec.gru_hidden_dimension)
-            )
-            hidden = next_hidden.reshape(
-                batch_size, agents, self.spec.gru_hidden_dimension
-            )
-        recurrent = torch.stack(outputs, dim=1)
-
         candidate_public_state = public_state.reshape(
             batch_size,
             time,
@@ -2590,8 +2579,33 @@ class CAGATMAPPOActor(nn.Module):
             }
             else candidate_public_state
         )
-        return (recurrent, hidden, spatial, local_endpoint_features,
-                candidate_endpoint_features, route_public_features)
+        return spatial, local_endpoint_features, candidate_endpoint_features, route_public_features
+
+
+    def _recurrent_features(
+        self, batch: ActorTensorBatch, spatial: Tensor, hidden: Tensor, *, private: bool = False,
+    ) -> tuple[Tensor, Tensor]:
+        """Run one GRU lane over spatial inputs with per-agent episode resets."""
+        batch_size, time, agents = spatial.shape[:3]
+        gru = self.route_gru if private else self.gru
+        outputs: list[Tensor] = []
+        for step in range(time):
+            keep = (~batch.episode_starts[:, step]).to(hidden.dtype).unsqueeze(-1)
+            hidden = hidden * keep
+            step_output, next_hidden = gru(
+                spatial[:, step].reshape(
+                    batch_size * agents, 1, self.spec.encoder_hidden_dimension
+                ),
+                hidden.reshape(1, batch_size * agents, self.spec.gru_hidden_dimension),
+            )
+            outputs.append(
+                step_output.reshape(batch_size, agents, self.spec.gru_hidden_dimension)
+            )
+            hidden = next_hidden.reshape(
+                batch_size, agents, self.spec.gru_hidden_dimension
+            )
+        recurrent = torch.stack(outputs, dim=1)
+        return recurrent, hidden
 
     def forward(
         self,

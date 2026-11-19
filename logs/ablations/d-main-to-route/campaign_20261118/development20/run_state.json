@@ -1,0 +1,12 @@
+{
+  "status": "failed",
+  "phase": "failed",
+  "process_id": 9288,
+  "scenes_per_model": 20,
+  "evaluation_episodes": 0,
+  "training_calls": 0,
+  "last_observed_at_utc": "2026-11-19T11:24:07.196737+00:00",
+  "active_variant": "fixed",
+  "completed_scenes": 0,
+  "error": "bad operand type for unary +: '_patch'"
+}

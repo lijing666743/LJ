@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "supervisor_pid": 14252,
+  "active_child_pid": null,
+  "completed_stages": [
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\fixed\\8k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\fixed\\16k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\fixed\\24k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\fixed\\32k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\fixed\\40k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\gated\\8k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\gated\\16k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\gated\\24k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\gated\\32k\\validation.json",
+    "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\gated\\40k\\validation.json"
+  ],
+  "variant": "gated",
+  "target_steps": 40000,
+  "phase": "completed",
+  "known_completed_steps": 40000,
+  "last_observed_at_utc": "2026-11-19T11:21:02.395943+00:00",
+  "active_console": "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\gated\\40k\\train.log",
+  "known_completed_epochs": 80,
+  "optimizer_updates": 1249,
+  "last_learning_rate": 0.0003,
+  "last_epsilon": 0.05,
+  "last_loss": 2.0528819002042895,
+  "last_episode_reward": 54.466,
+  "last_episode_completed": 99,
+  "last_episode_generated": 142,
+  "progress_source": "actual_training_console"
+}

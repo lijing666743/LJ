@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "protocol": "fixed_40k_common_development_scenarios",
+  "scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "new_evaluation_episodes": 40,
+  "reused_baseline_episodes": 40,
+  "training_calls": 0,
+  "network_updates": 0,
+  "sources": {
+    "D-Fixed": {
+      "checkpoint_sha256": "1742df8e63434e52c13429814c367f84a98ebd9807bd861fa8b91d09c9c90b6d",
+      "evaluation_run_id": "qmix-eval__9071771f8da42916",
+      "episodes_path": "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\fixed\\seed42\\development20\\qmix-eval__9071771f8da42916\\episode_metrics.jsonl",
+      "episodes_sha256": "76b87b690b7919123678f5ac8cf1536efd14bb2083d4ce7b90530419a4649a6f"
+    },
+    "D-Gated": {
+      "checkpoint_sha256": "e1724f56bb40e5400f5635ab930dec352245ba3f1ec0b62d27a9fde7b0c4ad97",
+      "evaluation_run_id": "qmix-eval__f4daa5dc4b14a1ab",
+      "episodes_path": "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\gated\\seed42\\development20\\qmix-eval__f4daa5dc4b14a1ab\\episode_metrics.jsonl",
+      "episodes_sha256": "1da118205dcb7ff2d831e27b2958eb0e933d6bbfca8654b8e7b399eb81520b60"
+    }
+  },
+  "baseline_archive_sha256": "66ffd114a2c8a5f87ffb4d92b01a9eb89fd6230f896846a9234975432095d610",
+  "model_summary": [
+    {
+      "model": "D42",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "scenes": 20,
+      "record_origin": "reused",
+      "generated": 2373,
+      "completed": 1709,
+      "expired": 531,
+      "truncated": 133,
+      "completion_ratio": 0.7201854193004635,
+      "total_energy_j": 763.4296658978226,
+      "energy_per_completed_task_j": 0.44671133171317884,
+      "completed_task_weighted_e2e_delay_s": 0.36402574605032184
+    },
+    {
+      "model": "Shared42",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "scenes": 20,
+      "record_origin": "reused",
+      "generated": 2373,
+      "completed": 1784,
+      "expired": 454,
+      "truncated": 135,
+      "completion_ratio": 0.7517909818794775,
+      "total_energy_j": 794.3887089519367,
+      "energy_per_completed_task_j": 0.44528515075781205,
+      "completed_task_weighted_e2e_delay_s": 0.36566143497757847
+    },
+    {
+      "model": "D-Fixed",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "scenes": 20,
+      "record_origin": "new",
+      "generated": 2373,
+      "completed": 1765,
+      "expired": 484,
+      "truncated": 124,
+      "completion_ratio": 0.7437842393594606,
+      "total_energy_j": 782.5754154354546,
+      "energy_per_completed_task_j": 0.4433855044960083,
+      "completed_task_weighted_e2e_delay_s": 0.3680679886685552
+    },
+    {
+      "model": "D-Gated",
+      "training_seed": 42,
+      "training_steps": 40000,
+      "scenes": 20,
+      "record_origin": "new",
+      "generated": 2373,
+      "completed": 1752,
+      "expired": 490,
+      "truncated": 131,
+      "completion_ratio": 0.7383059418457648,
+      "total_energy_j": 776.9690678651739,
+      "energy_per_completed_task_j": 0.4434754953568344,
+      "completed_task_weighted_e2e_delay_s": 0.35375570776255705
+    }
+  ],
+  "summary_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d-main-to-route\\seed42\\development20\\model_summary.csv",
+  "per_scene_csv": "D:\\My_project_li\\dashboard_logs\\ablations\\d-main-to-route\\seed42\\development20\\per_scene_metrics.csv"
+}

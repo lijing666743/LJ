@@ -1,0 +1,117 @@
+{
+  "schema": "qmix_frozen_evaluation.v1",
+  "evaluation_run_id": "qmix-eval__f4daa5dc4b14a1ab",
+  "method_suite": [
+    "c_feature_credit_qmix"
+  ],
+  "training_seed": 42,
+  "training_steps": 40000,
+  "evaluation_seeds": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "checkpoint_sha256": "e1724f56bb40e5400f5635ab930dec352245ba3f1ec0b62d27a9fde7b0c4ad97",
+  "config_hash": "401bd8d7b2d49a498271989fd39fa54d8749f6548c69aaa8c67a2b3274858ee0",
+  "device": "cpu",
+  "dtype": "float32",
+  "network_updates": 0,
+  "checkpoint_kind": "final",
+  "evaluation_purpose": "primary_final",
+  "source_training_budget_steps": 40000,
+  "source_training_config_hash": "608bf2aacd16c9a0894885c2afe0bff1e616ae6007f9386aa75799f3d2ef1c8f",
+  "c_feature_backbone_mode": "dual_main_to_route_gated_v1",
+  "evaluation_source_sha256": {
+    "src/evaluation/metrics.py": "0d52b4174f1983ca6f856b8bd152fa636ff3c6ef69479238644cd5f7d7c669b9",
+    "src/evaluation/qmix_checkpoint_progress.py": "e462de9aefa3e55ef8147e20c4e80767024fff8906912881edbaf3a091d16d45",
+    "src/evaluation/qmix_runner.py": "c17b3ccfedf9c00d6c8860279ef8ac644a8b81a1caf670b74c04b9033b0a3aa4",
+    "src/evaluation/runner.py": "8ee3f99fb380c3e17fd34131c14fcf746afae5340304edf09a5d6769c670d54d",
+    "src/policies/__init__.py": "0c5aaac6c8db7166e2d60328f4c7e4e37527dcf882f0ab7cbf34282336a72ff0",
+    "src/policies/base.py": "679768c62a43f209141da545ae53a2cb4d7b1986fc0c56909fefb9c1e57f482d",
+    "src/policies/heuristic_policy.py": "9f909b19c8f2e3fd9e5f756caf56ff8c4651e40a03c5627c3d8064afb13fd9c5",
+    "src/policies/local_only_policy.py": "738d1d05d4c8f5d36a92b5d3bc586e9fdaf93f3b4107e162fb82ced7d841d713",
+    "src/policies/random_policy.py": "813627b0de07f2769e0bfd4a6cf1bd52a5515b60c178a06a20ee7e17e619364e"
+  },
+  "exploration": false,
+  "actor_inputs": "existing ActorObservation only",
+  "source_manifest": "Checkpoint config and independent QMIX architecture",
+  "shared_external_trace_by_seed": {
+    "2026103100": {
+      "c_feature_credit_qmix": "5bf97e0b0c742a4a03888e9b3367f3245413ebf7df493b36c4b25d6660d70315"
+    },
+    "2026103101": {
+      "c_feature_credit_qmix": "7ceae134d59cd1c1abaf524db104c93653d1d3c43e6e95684fed9d6bbe1692ca"
+    },
+    "2026103102": {
+      "c_feature_credit_qmix": "6e722fc305018f972cfac98d1097a36edbf745f2fe7d2346afd9f7902e0bdd61"
+    },
+    "2026103103": {
+      "c_feature_credit_qmix": "49097b12de0481c0e6a29c9990d32170177a06c586f7b983acafb1203c4a0c35"
+    },
+    "2026103104": {
+      "c_feature_credit_qmix": "5cb31797f44d17b83816ee43a9835eb8519b8438cb247cfa844cc0dce11977f9"
+    },
+    "2026103105": {
+      "c_feature_credit_qmix": "2b490a82b4a0b19bad2058b4fb6ffb06114ef6bda1dcecefae36b7ddf8679496"
+    },
+    "2026103106": {
+      "c_feature_credit_qmix": "7c26960c8794ef934a7794fe8fc5810ba9fb2e136bdf8427615b824b686ff3e8"
+    },
+    "2026103107": {
+      "c_feature_credit_qmix": "6556b78ceada5a9e4c2b1b7cb122a589436e0d14f784075fdb4700d888b06a06"
+    },
+    "2026103108": {
+      "c_feature_credit_qmix": "4eb83ba5a4ae66fa91bbed64453ea021fdedecd22d394dd58a22bb7ec6351887"
+    },
+    "2026103109": {
+      "c_feature_credit_qmix": "2d44ee28bc5091866adc55edbbabc1f29312847216f6d2c4a7a2f4363126ebb1"
+    },
+    "2026103110": {
+      "c_feature_credit_qmix": "43ac77d7bd6fb9ce68e578107a0832d764d0ee9de211dcb73d0648449623205a"
+    },
+    "2026103111": {
+      "c_feature_credit_qmix": "5cf61cdc241d288f458194ad1a0b15f128aca241250398372f6dea4914680f83"
+    },
+    "2026103112": {
+      "c_feature_credit_qmix": "ce0b021cc8da44e81e18301de6f9fc2a3e9219106f8c6d0147feabb64740b58c"
+    },
+    "2026103113": {
+      "c_feature_credit_qmix": "fe02b35e92d88e406cf5fefc75629b3571bbaa3d80405d90f087c5307875789a"
+    },
+    "2026103114": {
+      "c_feature_credit_qmix": "1ee6267bc925baad2093eb2e61e4866abc4a8e3e48f652a66ed6c4f20b072bb7"
+    },
+    "2026103115": {
+      "c_feature_credit_qmix": "29509e8b5a246d4c0c2cb57754e18fa79dfce2513615b67432917801080ac62f"
+    },
+    "2026103116": {
+      "c_feature_credit_qmix": "62c713039c662e8275a0f121741ae79e291b9191cb2a0135658e8b53b3937c28"
+    },
+    "2026103117": {
+      "c_feature_credit_qmix": "3050470d9ea515e4e05b48c6793821e96915da4005e3766626f5f33a6662b945"
+    },
+    "2026103118": {
+      "c_feature_credit_qmix": "ceca41048de5d4afc12161183408a8a68f922b230af646345d523fd77ebaafd0"
+    },
+    "2026103119": {
+      "c_feature_credit_qmix": "958e002b7b8925a99272120f5db9984554f7c30b2aeb8af057abc36a58c5031f"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "hardware": "NVIDIA GeForce MX450",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "gpu_arithmetic_verified": true,
+  "phase_profiles": 10,
+  "isolated_output_roots": 30,
+  "cuda_forward": [
+    "gated CUDA production forward and fresh trainer PASS"
+  ],
+  "existing_engineering_cli_resume": [
+    "fixed same CLI resume entry on existing CPU smoke checkpoint PASS; no environment steps or updates",
+    "gated same CLI resume entry on existing CPU smoke checkpoint PASS; no environment steps or updates"
+  ],
+  "history_checkpoint_identity_from_manifest": [
+    "historical path independent D-Shared c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+    "historical path independent D f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7 logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt"
+  ],
+  "environment_steps_executed": 0,
+  "optimizer_updates_executed": 0,
+  "launch_note": "The initial detached candidate did not survive the tool invocation and created no training outputs. The live campaign is the only training launch."
+}

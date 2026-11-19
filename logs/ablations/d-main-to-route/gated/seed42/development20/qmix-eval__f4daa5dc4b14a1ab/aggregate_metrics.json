@@ -1,0 +1,172 @@
+{
+  "evaluation_schema_version": "formal_evaluation.v1",
+  "method_suite": [
+    "c_feature_credit_qmix"
+  ],
+  "methods": {
+    "c_feature_credit_qmix": {
+      "episode_count": 20,
+      "evaluation_seeds": [
+        2026103100,
+        2026103101,
+        2026103102,
+        2026103103,
+        2026103104,
+        2026103105,
+        2026103106,
+        2026103107,
+        2026103108,
+        2026103109,
+        2026103110,
+        2026103111,
+        2026103112,
+        2026103113,
+        2026103114,
+        2026103115,
+        2026103116,
+        2026103117,
+        2026103118,
+        2026103119
+      ],
+      "metrics": {
+        "generated": {
+          "mean": 118.65,
+          "std": 11.4073441256061,
+          "valid_sample_count": 20
+        },
+        "completed": {
+          "mean": 87.6,
+          "std": 12.3547561691844,
+          "valid_sample_count": 20
+        },
+        "expired": {
+          "mean": 24.5,
+          "std": 11.960351165413163,
+          "valid_sample_count": 20
+        },
+        "truncated": {
+          "mean": 6.55,
+          "std": 2.3124662159694354,
+          "valid_sample_count": 20
+        },
+        "completion_ratio": {
+          "mean": 0.7400721036221739,
+          "std": 0.08974664237829114,
+          "valid_sample_count": 20
+        },
+        "expiration_ratio": {
+          "mean": 0.20450660709226778,
+          "std": 0.09673660389236448,
+          "valid_sample_count": 20
+        },
+        "truncation_ratio": {
+          "mean": 0.05542128928555826,
+          "std": 0.018998416152952453,
+          "valid_sample_count": 20
+        },
+        "completed_task_e2e_delay_s": {
+          "mean": 0.35375570776255705,
+          "std": 0.2438804532575747,
+          "valid_sample_count": 1752
+        },
+        "tx_energy_j": {
+          "mean": 0.29412107361619383,
+          "std": 0.15416999250981608,
+          "valid_sample_count": 20
+        },
+        "cpu_energy_j": {
+          "mean": 38.554332319642505,
+          "std": 9.348211168706273,
+          "valid_sample_count": 20
+        },
+        "total_energy_j": {
+          "mean": 38.848453393258694,
+          "std": 9.424437486060938,
+          "valid_sample_count": 20
+        },
+        "energy_per_completed_task_j": {
+          "mean": 0.4401924451639877,
+          "std": 0.07895486355873464,
+          "valid_sample_count": 20
+        },
+        "backlog_mean_tasks": {
+          "mean": 5.3488,
+          "std": 1.0125570403685908,
+          "valid_sample_count": 20
+        },
+        "backlog_max_tasks": {
+          "mean": 12.2,
+          "std": 1.96468827043885,
+          "valid_sample_count": 20
+        },
+        "backlog_final_tasks": {
+          "mean": 6.55,
+          "std": 2.4387496796514396,
+          "valid_sample_count": 20
+        },
+        "outage_numerator": {
+          "mean": 0.05,
+          "std": 0.21794494717703367,
+          "valid_sample_count": 20
+        },
+        "outage_denominator": {
+          "mean": 73.95,
+          "std": 31.329658472444287,
+          "valid_sample_count": 20
+        },
+        "outage_rate": {
+          "mean": 0.0005263157894736842,
+          "std": 0.0022941573387056176,
+          "valid_sample_count": 20
+        },
+        "executor_rejection": {
+          "mean": 2.95,
+          "std": 3.2322592717787972,
+          "valid_sample_count": 20
+        },
+        "executor_downgrade": {
+          "mean": 0.0,
+          "std": 0.0,
+          "valid_sample_count": 20
+        },
+        "completion_component": {
+          "mean": 87.6,
+          "std": 12.3547561691844,
+          "valid_sample_count": 20
+        },
+        "expiration_penalty": {
+          "mean": 24.5,
+          "std": 11.960351165413163,
+          "valid_sample_count": 20
+        },
+        "workload_penalty": {
+          "mean": 6.944277785701281,
+          "std": 2.4407286955590775,
+          "valid_sample_count": 20
+        },
+        "energy_penalty": {
+          "mean": 0.018552564712537876,
+          "std": 0.004500757972767952,
+          "valid_sample_count": 20
+        },
+        "total_reward": {
+          "mean": 56.13716964958618,
+          "std": 23.387351388366138,
+          "valid_sample_count": 20
+        }
+      },
+      "pooled": {
+        "generated": 2373,
+        "completed": 1752,
+        "expired": 490,
+        "truncated": 131,
+        "completion_ratio": 0.7383059418457648,
+        "expiration_ratio": 0.20648967551622419,
+        "truncation_ratio": 0.05520438263801096,
+        "outage_numerator": 1,
+        "outage_denominator": 1479,
+        "outage_rate": 0.000676132521974307
+      }
+    }
+  }
+}
