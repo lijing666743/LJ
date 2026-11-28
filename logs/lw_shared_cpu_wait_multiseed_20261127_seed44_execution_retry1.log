@@ -1,0 +1,37 @@
+seed44 verified the original B action, external, hidden and metric records
+seed44 starting original LW arm
+seed44 original LW 2026112000: 95/185
+seed44 original LW 2026112001: 97/190
+seed44 original LW 2026112002: 97/187
+seed44 original LW 2026112003: 86/181
+seed44 original LW 2026112004: 111/176
+seed44 original LW 2026112005: 108/170
+seed44 original LW 2026112006: 118/207
+seed44 original LW 2026112007: 93/216
+seed44 original LW 2026112008: 107/191
+seed44 original LW 2026112009: 101/149
+seed44 starting physical LW arm
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 100/185 on time, baseline 95, changed 122 CPU choices
+2026112001 treated 103/190 on time, baseline 97, changed 89 CPU choices
+2026112002 treated 101/187 on time, baseline 97, changed 88 CPU choices
+2026112003 treated 88/181 on time, baseline 86, changed 31 CPU choices
+2026112004 treated 112/176 on time, baseline 111, changed 116 CPU choices
+2026112005 treated 111/170 on time, baseline 108, changed 130 CPU choices
+2026112006 treated 120/207 on time, baseline 118, changed 133 CPU choices
+2026112007 treated 97/216 on time, baseline 93, changed 207 CPU choices
+2026112008 treated 112/191 on time, baseline 107, changed 194 CPU choices
+2026112009 treated 104/149 on time, baseline 101, changed 43 CPU choices
+seed44 starting wait_history LW arm
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 98/185 on time, baseline 95, changed 79 CPU choices
+2026112001 treated 101/190 on time, baseline 97, changed 54 CPU choices
+2026112002 treated 100/187 on time, baseline 97, changed 78 CPU choices
+2026112003 treated 89/181 on time, baseline 86, changed 28 CPU choices
+2026112004 treated 111/176 on time, baseline 111, changed 74 CPU choices
+2026112005 treated 111/170 on time, baseline 108, changed 117 CPU choices
+2026112006 treated 121/207 on time, baseline 118, changed 127 CPU choices
+2026112007 treated 96/216 on time, baseline 93, changed 204 CPU choices
+2026112008 treated 113/191 on time, baseline 107, changed 153 CPU choices
+2026112009 treated 104/149 on time, baseline 101, changed 42 CPU choices
+seed44 accepted counts: original=1013, physical=1048, wait_history=1044

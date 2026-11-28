@@ -1,0 +1,850 @@
+{
+  "status": "PASS",
+  "round": 2,
+  "condition": "LW",
+  "training_seed": 42,
+  "training_steps_per_model": 40000,
+  "scene_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "generated_per_model": 1852,
+  "bootstrap_seed": 20261119,
+  "bootstrap_samples": 10000,
+  "network_updates": 0,
+  "summary": {
+    "shared": {
+      "generated": 1852,
+      "completed": 1062,
+      "expired": 682,
+      "truncated": 108,
+      "completion_ratio": 0.5734341252699784,
+      "expiration_ratio": 0.36825053995680346,
+      "truncation_ratio": 0.058315334773218146,
+      "completed_delay_ms": 392.0527306967985,
+      "energy_per_completed_j": 0.4660053243924373,
+      "total_energy_j": 494.8976545047684,
+      "deadline_budget_outcomes": {
+        "deadline_budget_51_plus": {
+          "expired": 175,
+          "done": 208,
+          "truncated": 38
+        },
+        "deadline_budget_21_to_50": {
+          "done": 546,
+          "expired": 390,
+          "truncated": 56
+        },
+        "deadline_budget_1_to_20": {
+          "done": 308,
+          "expired": 117,
+          "truncated": 14
+        }
+      },
+      "reached_last_three_slots_outcomes": {
+        "expired": 682,
+        "done": 113,
+        "truncated": 4
+      },
+      "route_action_counts": {
+        "defer": 851,
+        "remote": 680,
+        "local": 1125
+      },
+      "route_selected_destinations": {
+        "1->2": 293,
+        "2->2": 162,
+        "1->1": 396,
+        "0->0": 280,
+        "3->3": 287,
+        "3->2": 83,
+        "1->3": 92,
+        "3->1": 12,
+        "0->2": 35,
+        "3->0": 79,
+        "1->0": 38,
+        "0->3": 33,
+        "0->1": 15
+      },
+      "route_service_groups": {
+        "all_feasible": {
+          "decisions": 302,
+          "defer": 5,
+          "remote": 130,
+          "selected_node_margin_nonnegative": 278,
+          "local": 167,
+          "distinct_task_outcomes": {
+            "expired": 51,
+            "done": 234,
+            "truncated": 12
+          }
+        },
+        "mixed": {
+          "decisions": 688,
+          "local": 357,
+          "selected_node_margin_nonnegative": 537,
+          "remote": 253,
+          "selected_node_margin_negative": 70,
+          "defer": 78,
+          "distinct_task_outcomes": {
+            "done": 405,
+            "expired": 173,
+            "truncated": 39
+          }
+        },
+        "all_late": {
+          "decisions": 1666,
+          "local": 601,
+          "selected_node_margin_negative": 883,
+          "remote": 297,
+          "defer": 768,
+          "distinct_task_outcomes": {
+            "done": 426,
+            "expired": 463,
+            "truncated": 49
+          }
+        }
+      },
+      "route_gate_by_service_group": {}
+    },
+    "original_d": {
+      "generated": 1852,
+      "completed": 1032,
+      "expired": 703,
+      "truncated": 117,
+      "completion_ratio": 0.5572354211663066,
+      "expiration_ratio": 0.37958963282937364,
+      "truncation_ratio": 0.06317494600431965,
+      "completed_delay_ms": 394.45736434108534,
+      "energy_per_completed_j": 0.47184771232651423,
+      "total_energy_j": 486.9468391209627,
+      "deadline_budget_outcomes": {
+        "deadline_budget_51_plus": {
+          "expired": 182,
+          "done": 197,
+          "truncated": 42
+        },
+        "deadline_budget_21_to_50": {
+          "done": 546,
+          "expired": 386,
+          "truncated": 60
+        },
+        "deadline_budget_1_to_20": {
+          "done": 289,
+          "expired": 135,
+          "truncated": 15
+        }
+      },
+      "reached_last_three_slots_outcomes": {
+        "expired": 703,
+        "done": 131,
+        "truncated": 6
+      },
+      "route_action_counts": {
+        "remote": 611,
+        "local": 1237,
+        "defer": 164
+      },
+      "route_selected_destinations": {
+        "1->2": 297,
+        "2->2": 157,
+        "1->1": 446,
+        "0->0": 298,
+        "3->3": 336,
+        "3->2": 72,
+        "1->3": 82,
+        "3->1": 10,
+        "0->2": 27,
+        "3->0": 43,
+        "0->3": 22,
+        "1->0": 37,
+        "0->1": 16,
+        "2->3": 3,
+        "2->0": 2
+      },
+      "route_service_groups": {
+        "all_feasible": {
+          "decisions": 286,
+          "remote": 102,
+          "selected_node_margin_nonnegative": 271,
+          "local": 184,
+          "distinct_task_outcomes": {
+            "expired": 65,
+            "done": 208,
+            "truncated": 13
+          }
+        },
+        "mixed": {
+          "decisions": 575,
+          "remote": 217,
+          "selected_node_margin_nonnegative": 545,
+          "selected_node_margin_negative": 26,
+          "local": 357,
+          "defer": 1,
+          "distinct_task_outcomes": {
+            "done": 391,
+            "expired": 142,
+            "truncated": 41
+          }
+        },
+        "all_late": {
+          "decisions": 1151,
+          "local": 696,
+          "selected_node_margin_negative": 971,
+          "remote": 292,
+          "defer": 163,
+          "distinct_task_outcomes": {
+            "done": 433,
+            "expired": 496,
+            "truncated": 59
+          }
+        }
+      },
+      "route_gate_by_service_group": {}
+    },
+    "dual_gru": {
+      "generated": 1852,
+      "completed": 1066,
+      "expired": 679,
+      "truncated": 107,
+      "completion_ratio": 0.5755939524838013,
+      "expiration_ratio": 0.3666306695464363,
+      "truncation_ratio": 0.05777537796976242,
+      "completed_delay_ms": 388.31144465290805,
+      "energy_per_completed_j": 0.4677532809431438,
+      "total_energy_j": 498.62499748539125,
+      "deadline_budget_outcomes": {
+        "deadline_budget_51_plus": {
+          "expired": 170,
+          "done": 213,
+          "truncated": 38
+        },
+        "deadline_budget_21_to_50": {
+          "done": 552,
+          "expired": 382,
+          "truncated": 58
+        },
+        "deadline_budget_1_to_20": {
+          "done": 301,
+          "expired": 127,
+          "truncated": 11
+        }
+      },
+      "reached_last_three_slots_outcomes": {
+        "expired": 679,
+        "done": 98,
+        "truncated": 5
+      },
+      "route_action_counts": {
+        "remote": 733,
+        "local": 1112,
+        "defer": 540
+      },
+      "route_selected_destinations": {
+        "1->2": 312,
+        "2->2": 158,
+        "1->1": 403,
+        "0->0": 259,
+        "3->2": 75,
+        "3->3": 292,
+        "1->3": 105,
+        "3->1": 15,
+        "0->2": 35,
+        "3->0": 79,
+        "1->0": 39,
+        "0->3": 47,
+        "0->1": 22,
+        "2->1": 1,
+        "2->3": 2,
+        "2->0": 1
+      },
+      "route_service_groups": {
+        "all_feasible": {
+          "decisions": 340,
+          "remote": 159,
+          "selected_node_margin_nonnegative": 305,
+          "local": 166,
+          "defer": 15,
+          "distinct_task_outcomes": {
+            "expired": 73,
+            "done": 238,
+            "truncated": 14
+          }
+        },
+        "mixed": {
+          "decisions": 658,
+          "local": 369,
+          "selected_node_margin_nonnegative": 534,
+          "remote": 278,
+          "selected_node_margin_negative": 110,
+          "defer": 11,
+          "distinct_task_outcomes": {
+            "done": 436,
+            "expired": 174,
+            "truncated": 39
+          }
+        },
+        "all_late": {
+          "decisions": 1387,
+          "local": 577,
+          "selected_node_margin_negative": 860,
+          "remote": 296,
+          "defer": 514,
+          "distinct_task_outcomes": {
+            "done": 395,
+            "expired": 435,
+            "truncated": 50
+          }
+        }
+      },
+      "route_gate_by_service_group": {}
+    },
+    "margin_gru": {
+      "generated": 1852,
+      "completed": 1062,
+      "expired": 682,
+      "truncated": 108,
+      "completion_ratio": 0.5734341252699784,
+      "expiration_ratio": 0.36825053995680346,
+      "truncation_ratio": 0.058315334773218146,
+      "completed_delay_ms": 398.4180790960452,
+      "energy_per_completed_j": 0.46727847065483985,
+      "total_energy_j": 496.24973583543994,
+      "deadline_budget_outcomes": {
+        "deadline_budget_51_plus": {
+          "done": 211,
+          "expired": 174,
+          "truncated": 36
+        },
+        "deadline_budget_21_to_50": {
+          "done": 560,
+          "expired": 373,
+          "truncated": 59
+        },
+        "deadline_budget_1_to_20": {
+          "done": 291,
+          "expired": 135,
+          "truncated": 13
+        }
+      },
+      "reached_last_three_slots_outcomes": {
+        "expired": 682,
+        "done": 114,
+        "truncated": 7
+      },
+      "route_action_counts": {
+        "defer": 256,
+        "remote": 599,
+        "local": 1249
+      },
+      "route_selected_destinations": {
+        "1->2": 271,
+        "2->2": 157,
+        "1->1": 459,
+        "0->0": 300,
+        "3->3": 333,
+        "3->2": 62,
+        "1->3": 92,
+        "2->3": 3,
+        "3->1": 14,
+        "3->0": 52,
+        "0->3": 22,
+        "0->2": 24,
+        "1->0": 40,
+        "0->1": 17,
+        "2->0": 2
+      },
+      "route_service_groups": {
+        "all_feasible": {
+          "decisions": 375,
+          "defer": 13,
+          "remote": 115,
+          "selected_node_margin_nonnegative": 345,
+          "local": 247,
+          "distinct_task_outcomes": {
+            "done": 278,
+            "expired": 71,
+            "truncated": 13
+          }
+        },
+        "mixed": {
+          "decisions": 516,
+          "local": 327,
+          "selected_node_margin_negative": 29,
+          "remote": 186,
+          "selected_node_margin_nonnegative": 483,
+          "defer": 3,
+          "distinct_task_outcomes": {
+            "expired": 128,
+            "done": 353,
+            "truncated": 34
+          }
+        },
+        "all_late": {
+          "decisions": 1213,
+          "remote": 298,
+          "selected_node_margin_negative": 951,
+          "local": 675,
+          "defer": 240,
+          "distinct_task_outcomes": {
+            "done": 433,
+            "expired": 486,
+            "truncated": 58
+          }
+        }
+      },
+      "route_gate_by_service_group": {
+        "all_feasible": {
+          "update_shift": {
+            "n": 375,
+            "mean": -0.05187103495995204,
+            "p10": -0.07654180973768235,
+            "p50": -0.053674668073654175,
+            "p90": -0.024740717187523832
+          },
+          "retain_weight_mean": {
+            "n": 375,
+            "mean": 0.49968088205655414,
+            "p10": 0.48135733008384707,
+            "p50": 0.499838262796402,
+            "p90": 0.514963436126709
+          },
+          "route_state_change_l2": {
+            "n": 375,
+            "mean": 2.2084359012444814,
+            "p10": 1.231723165512085,
+            "p50": 2.229646682739258,
+            "p90": 3.206628847122193
+          }
+        },
+        "mixed": {
+          "update_shift": {
+            "n": 516,
+            "mean": 0.030648639880016072,
+            "p10": 0.007588917855173349,
+            "p50": 0.032956529408693314,
+            "p90": 0.05032908357679844
+          },
+          "retain_weight_mean": {
+            "n": 516,
+            "mean": 0.5190180307326391,
+            "p10": 0.5012848079204559,
+            "p50": 0.5192505121231079,
+            "p90": 0.5368090569972992
+          },
+          "route_state_change_l2": {
+            "n": 516,
+            "mean": 2.571727679464822,
+            "p10": 1.8265010118484497,
+            "p50": 2.68368923664093,
+            "p90": 3.2797796726226807
+          }
+        },
+        "all_late": {
+          "update_shift": {
+            "n": 1213,
+            "mean": 0.09479429740735129,
+            "p10": 0.06901898831129075,
+            "p50": 0.09737969934940338,
+            "p90": 0.1180255338549614
+          },
+          "retain_weight_mean": {
+            "n": 1213,
+            "mean": 0.5297225966791623,
+            "p10": 0.5131415843963623,
+            "p50": 0.5290076732635498,
+            "p90": 0.5473893761634827
+          },
+          "route_state_change_l2": {
+            "n": 1213,
+            "mean": 2.2206654077409618,
+            "p10": 1.0690961122512816,
+            "p50": 2.368499994277954,
+            "p90": 3.149405765533447
+          }
+        }
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "candidate": "dual_gru",
+      "reference": "shared",
+      "completed_difference": 4,
+      "difference_pp": 0.2159827213822894,
+      "delay_difference_ms": -3.7412860438904545,
+      "energy_per_completion_difference_j": 0.0017479565507064754,
+      "ci95_low_pp": -1.2143888522639097,
+      "ci95_high_pp": 2.3129942524180467,
+      "wins": 3,
+      "ties": 2,
+      "losses": 5,
+      "scene_completed_difference": {
+        "2026112000": -6,
+        "2026112001": -3,
+        "2026112002": -2,
+        "2026112003": 1,
+        "2026112004": -2,
+        "2026112005": 0,
+        "2026112006": -1,
+        "2026112007": 2,
+        "2026112008": 0,
+        "2026112009": 15
+      }
+    },
+    {
+      "candidate": "dual_gru",
+      "reference": "original_d",
+      "completed_difference": 34,
+      "difference_pp": 1.83585313174946,
+      "delay_difference_ms": -6.145919688177287,
+      "energy_per_completion_difference_j": -0.004094431383370456,
+      "ci95_low_pp": 0.057736720554272515,
+      "ci95_high_pp": 3.459155504344903,
+      "wins": 8,
+      "ties": 0,
+      "losses": 2,
+      "scene_completed_difference": {
+        "2026112000": 4,
+        "2026112001": 2,
+        "2026112002": 2,
+        "2026112003": 10,
+        "2026112004": 2,
+        "2026112005": -4,
+        "2026112006": 7,
+        "2026112007": 13,
+        "2026112008": 3,
+        "2026112009": -5
+      }
+    },
+    {
+      "candidate": "margin_gru",
+      "reference": "dual_gru",
+      "completed_difference": -4,
+      "difference_pp": -0.2159827213822894,
+      "delay_difference_ms": 10.106634443137125,
+      "energy_per_completion_difference_j": -0.00047481028830392846,
+      "ci95_low_pp": -1.735964074524959,
+      "ci95_high_pp": 1.2702206116902504,
+      "wins": 5,
+      "ties": 0,
+      "losses": 5,
+      "scene_completed_difference": {
+        "2026112000": -1,
+        "2026112001": 6,
+        "2026112002": 4,
+        "2026112003": 1,
+        "2026112004": -2,
+        "2026112005": 3,
+        "2026112006": -3,
+        "2026112007": -10,
+        "2026112008": -5,
+        "2026112009": 3
+      }
+    },
+    {
+      "candidate": "margin_gru",
+      "reference": "shared",
+      "completed_difference": 0,
+      "difference_pp": 0.0,
+      "delay_difference_ms": 6.36534839924667,
+      "energy_per_completion_difference_j": 0.001273146262402547,
+      "ci95_low_pp": -2.0196920002720105,
+      "ci95_high_pp": 2.7669125231631493,
+      "wins": 5,
+      "ties": 0,
+      "losses": 5,
+      "scene_completed_difference": {
+        "2026112000": -7,
+        "2026112001": 3,
+        "2026112002": 2,
+        "2026112003": 2,
+        "2026112004": -4,
+        "2026112005": 3,
+        "2026112006": -4,
+        "2026112007": -8,
+        "2026112008": -5,
+        "2026112009": 18
+      }
+    },
+    {
+      "candidate": "margin_gru",
+      "reference": "original_d",
+      "completed_difference": 30,
+      "difference_pp": 1.6198704103671706,
+      "delay_difference_ms": 3.960714754959838,
+      "energy_per_completion_difference_j": -0.0045692416716743844,
+      "ci95_low_pp": 0.32049147575919024,
+      "ci95_high_pp": 3.0270693670171473,
+      "wins": 6,
+      "ties": 1,
+      "losses": 3,
+      "scene_completed_difference": {
+        "2026112000": 3,
+        "2026112001": 8,
+        "2026112002": 6,
+        "2026112003": 11,
+        "2026112004": 0,
+        "2026112005": -1,
+        "2026112006": 4,
+        "2026112007": 3,
+        "2026112008": -2,
+        "2026112009": -2
+      }
+    }
+  ],
+  "proofs": {
+    "shared": {
+      "status": "PASS",
+      "model": "D-Shared",
+      "episodes": 10,
+      "source_config_hash": "bdcbdc431c21f3499c03c16dd636ea3289a0d8570a1999c5eae60869ce53303c",
+      "checkpoint_sha256": "1081dc897af8f383939630c2448d31e19753da5eae031a6a31f7e8f01d69fbba",
+      "actor_sha256": "56426cd6e5fab9010d5844836b0473801ddafdb20644c67c4831c19469ac3c86",
+      "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\shared_evaluation.jsonl",
+      "raw_sha256": "4c05e34c5e707d4c75440b7b32d6693fe8bdc616fb68205b6e646ee2ed664339",
+      "training_steps": 0,
+      "network_updates": 0,
+      "exploration": false,
+      "historical_bridge": [
+        {
+          "seed": 2026112000,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112001,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112002,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112003,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112004,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112005,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112006,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112007,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112008,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112009,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        }
+      ],
+      "gate_telemetry": false
+    },
+    "original_d": {
+      "status": "PASS",
+      "model": "D",
+      "episodes": 10,
+      "source_config_hash": "6e2cf17e24807785394ff3b17fb9badd073258610c8e38efc894a4daf26b71e5",
+      "checkpoint_sha256": "d9cba9929cc4474f9b4e2b72489571aaa42e5daa75e385ab2d385c7e1ae8a6d6",
+      "actor_sha256": "73a76b21b790da3cc6ca766f827ad52b77094a1e5e4414939e4bad8fb9f55727",
+      "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\original_d_evaluation.jsonl",
+      "raw_sha256": "0daae86fce6861257a0a1d1549c08269d5a8b413338fa2e7562efc5ec3ae0941",
+      "training_steps": 0,
+      "network_updates": 0,
+      "exploration": false,
+      "historical_bridge": [
+        {
+          "seed": 2026112000,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112001,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112002,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112003,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112004,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112005,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112006,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112007,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112008,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        },
+        {
+          "seed": 2026112009,
+          "matched_fields": [
+            "external_trace_sha256",
+            "action_trace_sha256",
+            "hidden_trace_sha256",
+            "metrics"
+          ]
+        }
+      ],
+      "gate_telemetry": false
+    },
+    "dual_gru": {
+      "status": "PASS",
+      "model": "Shared graph + dual GRU",
+      "episodes": 10,
+      "source_config_hash": "6c664094055973daa5298291a3388ec45cf9233cbda036bd93ab67d2471663e7",
+      "checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+      "actor_sha256": "edb11c670c2c17b124fc0dc8c9b08c97364a37e34f529361c2eff4e8e4c63946",
+      "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\dual_gru_evaluation.jsonl",
+      "raw_sha256": "56fb824b92ad51adf74682e9de8445f1b58054fafac15ee66f5213242684215c",
+      "training_steps": 0,
+      "network_updates": 0,
+      "exploration": false,
+      "historical_bridge": [],
+      "gate_telemetry": false
+    },
+    "margin_gru": {
+      "status": "PASS",
+      "model": "Service-margin Route GRU",
+      "episodes": 10,
+      "source_config_hash": "78d23393fd49d774bf6251c55001a5331ab6dd08dc2b63f14d8f3b334c2c511a",
+      "checkpoint_sha256": "7f33becb2e8e3f9e49d94d4883399a2e56cb05dd205febe28323ca8661edd332",
+      "actor_sha256": "3e43041af8564a40ce6b34708e16fe67ab65f19770b252d990178675deecf207",
+      "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\margin_gru_evaluation.jsonl",
+      "raw_sha256": "1fd59318584d53dfeb2b18dfae55f82c50a1a3cd20663ab41edf4b8c1e88ce57",
+      "training_steps": 0,
+      "network_updates": 0,
+      "exploration": false,
+      "historical_bridge": [],
+      "gate_telemetry": true
+    }
+  },
+  "scope": "One training seed. Confidence intervals describe paired development scenarios.",
+  "urgency": "Deadline budget uses arrival-time attributes. Last-three membership and margin groups depend on policy."
+}

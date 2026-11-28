@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "model": "Service-margin Route GRU",
+  "episodes": 10,
+  "source_config_hash": "78d23393fd49d774bf6251c55001a5331ab6dd08dc2b63f14d8f3b334c2c511a",
+  "checkpoint_sha256": "7f33becb2e8e3f9e49d94d4883399a2e56cb05dd205febe28323ca8661edd332",
+  "actor_sha256": "3e43041af8564a40ce6b34708e16fe67ab65f19770b252d990178675deecf207",
+  "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\margin_gru_evaluation.jsonl",
+  "raw_sha256": "1fd59318584d53dfeb2b18dfae55f82c50a1a3cd20663ab41edf4b8c1e88ce57",
+  "training_steps": 0,
+  "network_updates": 0,
+  "exploration": false,
+  "historical_bridge": [],
+  "gate_telemetry": true
+}

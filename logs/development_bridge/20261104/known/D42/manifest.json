@@ -1,0 +1,42 @@
+{
+  "schema": "credit_frozen_evaluation.v1",
+  "job": {
+    "schema": "credit_frozen_job.v1",
+    "label": "D42",
+    "checkpoint": "D:\\My_project_li\\logs\\strong_baselines\\development\\c_feature_credit_qmix\\seed42\\40k\\c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a\\checkpoints\\final.pt",
+    "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+    "runtime": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023",
+    "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+    "scenes": [
+      1042
+    ],
+    "horizon": 500,
+    "expected_steps": 40000,
+    "output": "D:\\My_project_li\\logs\\development_bridge\\20261104\\known\\D42",
+    "method_suite": [
+      "c_feature_credit_qmix"
+    ],
+    "worker_sha256": "8f01164dd5ac450a46589bd470d8eec2e330df8c5e4485457806adf39102279d",
+    "purpose": "authorized_development_bridge_known",
+    "job_path": "D:\\My_project_li\\metadata\\audits\\development_bridge\\20261104\\jobs\\known-D42.json",
+    "source_configuration": "D:\\My_project_li\\experiments\\strong-baselines\\configs\\c-feature-credit-qmix-seed42-40k.json",
+    "source_configuration_sha256": "dfc18cba1e688e19d0a606b4a4b41e362e577c230ec2687a2c5229f39dbcde6e",
+    "training_seed": 42,
+    "training_config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+    "training_run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a"
+  },
+  "actual_imports": {
+    "src.config": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\config.py",
+    "src.models.qmix_trainer": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\models\\qmix_trainer.py",
+    "src.evaluation.qmix_runner": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\evaluation\\qmix_runner.py"
+  },
+  "source_training_config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+  "training_seed": 42,
+  "evaluation_config_hash": "22beda3b45231a8b4207034495a32e659b7f9651ffa204c73c7d520b351befe2",
+  "actual_executed_episodes": 1,
+  "network_updates": 0,
+  "training_calls": 0,
+  "exploration": false,
+  "agent_state_sha256_before_and_after": "a53e6c45d8e0fcbfb59bae78a84d181282a2836bc06f456c4cd34a8bba623c16",
+  "telemetry": "No new behavior telemetry claimed"
+}

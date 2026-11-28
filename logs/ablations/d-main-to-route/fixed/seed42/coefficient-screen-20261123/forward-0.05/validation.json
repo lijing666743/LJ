@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "evaluation_run_id": "qmix-eval__9071771f8da42916__coefficient-screen-20261123__forward-0.05",
+  "main_to_route": "0.05",
+  "scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "new_episodes": 20,
+  "optimizer_updates": 0,
+  "actor_sha256": "6e84d71f82ede7a48f247244b2b1cccac559030e6038cdc4f5c6b3b0c981ef44",
+  "episodes_sha256": "d430c7be52bfb5096497cf931d71cf83270bd5ff19a3f8588aa5e4b900c1aec3",
+  "tasks_sha256": "6311f9009bec7264f5432725e9aee42e1adb2d24eca07b450c957cf1e7608482",
+  "route_counts": {
+    "local": 1392,
+    "remote": 965,
+    "unbound": 16
+  },
+  "expired_by_stage": {
+    "CPU_SERVICE": 298,
+    "CPU_WAIT": 162,
+    "TX_WAIT": 14,
+    "UNBOUND": 10
+  },
+  "metrics": {
+    "generated": 2373,
+    "completed": 1764,
+    "expired": 484,
+    "truncated": 125,
+    "completion_ratio": 0.7433628318584071,
+    "energy_per_completed_task_j": 0.4435624718546535,
+    "completed_task_weighted_e2e_delay_s": 0.3670861678004535,
+    "expiration_ratio": 0.20396123050990309,
+    "truncation_ratio": 0.052675937631689845,
+    "total_energy_j": 782.4442003516087
+  }
+}

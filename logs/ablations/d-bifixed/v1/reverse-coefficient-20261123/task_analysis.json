@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "validation_sha256": "3f33384d85376de7d714598fafe33864795e02fae0b3465789ca3b2770b4f5b0",
+  "analysis_source_sha256": "e841ce90d66d6a22da547d98b010d3ebb582cc8af69076005844ab788fac2aaa",
+  "expired_by_stage": {
+    "0.10": {
+      "CPU_WAIT": 202,
+      "CPU_SERVICE": 275,
+      "UNBOUND": 24,
+      "TX_WAIT": 1
+    },
+    "0.05": {
+      "CPU_WAIT": 193,
+      "CPU_SERVICE": 283,
+      "UNBOUND": 24
+    },
+    "0": {
+      "CPU_WAIT": 179,
+      "CPU_SERVICE": 283,
+      "UNBOUND": 23,
+      "TX_WAIT": 1
+    }
+  },
+  "expired_by_queue": {
+    "0.10": {
+      "CPU executor=0 source=0": 33,
+      "CPU executor=0 source=1": 56,
+      "CPU executor=0 source=3": 14,
+      "CPU executor=1 source=0": 10,
+      "CPU executor=1 source=1": 137,
+      "CPU executor=1 source=3": 18,
+      "CPU executor=2 source=0": 3,
+      "CPU executor=2 source=1": 48,
+      "CPU executor=2 source=2": 12,
+      "CPU executor=2 source=3": 12,
+      "CPU executor=3 source=0": 10,
+      "CPU executor=3 source=1": 72,
+      "CPU executor=3 source=2": 1,
+      "CPU executor=3 source=3": 51,
+      "TX sender=2 receiver=0": 1,
+      "UNBOUND source=1": 23,
+      "UNBOUND source=3": 1
+    },
+    "0.05": {
+      "CPU executor=0 source=0": 27,
+      "CPU executor=0 source=1": 61,
+      "CPU executor=0 source=3": 14,
+      "CPU executor=1 source=0": 11,
+      "CPU executor=1 source=1": 143,
+      "CPU executor=1 source=3": 18,
+      "CPU executor=2 source=0": 3,
+      "CPU executor=2 source=1": 44,
+      "CPU executor=2 source=2": 12,
+      "CPU executor=2 source=3": 15,
+      "CPU executor=3 source=0": 9,
+      "CPU executor=3 source=1": 73,
+      "CPU executor=3 source=2": 1,
+      "CPU executor=3 source=3": 45,
+      "UNBOUND source=1": 23,
+      "UNBOUND source=3": 1
+    },
+    "0": {
+      "CPU executor=0 source=0": 26,
+      "CPU executor=0 source=1": 62,
+      "CPU executor=0 source=3": 14,
+      "CPU executor=1 source=0": 12,
+      "CPU executor=1 source=1": 138,
+      "CPU executor=1 source=3": 20,
+      "CPU executor=2 source=0": 3,
+      "CPU executor=2 source=1": 36,
+      "CPU executor=2 source=2": 15,
+      "CPU executor=2 source=3": 14,
+      "CPU executor=3 source=0": 11,
+      "CPU executor=3 source=1": 76,
+      "CPU executor=3 source=3": 35,
+      "TX sender=2 receiver=3": 1,
+      "UNBOUND source=1": 23
+    }
+  },
+  "outcome_changes": [
+    {
+      "coefficient": "0.05",
+      "reference": "0.10",
+      "status_transitions": {
+        "EXPIRED -> DONE": 26,
+        "TRUNCATED -> DONE": 3,
+        "DONE -> EXPIRED": 24,
+        "DONE -> TRUNCATED": 2
+      },
+      "rescued_by_reference_terminal_stage": {
+        "EXPIRED/CPU_WAIT": 12,
+        "TRUNCATED/CPU_WAIT": 2,
+        "TRUNCATED/CPU_SERVICE": 1,
+        "EXPIRED/CPU_SERVICE": 14
+      },
+      "lost_by_variant_terminal_stage": {
+        "EXPIRED/CPU_SERVICE": 13,
+        "EXPIRED/CPU_WAIT": 11,
+        "TRUNCATED/CPU_SERVICE": 2
+      },
+      "net_completed": 3
+    },
+    {
+      "coefficient": "0.05",
+      "reference": "0",
+      "status_transitions": {
+        "EXPIRED -> DONE": 40,
+        "DONE -> EXPIRED": 54,
+        "TRUNCATED -> DONE": 7,
+        "DONE -> TRUNCATED": 2
+      },
+      "rescued_by_reference_terminal_stage": {
+        "EXPIRED/CPU_SERVICE": 25,
+        "EXPIRED/CPU_WAIT": 15,
+        "TRUNCATED/CPU_SERVICE": 3,
+        "TRUNCATED/CPU_WAIT": 4
+      },
+      "lost_by_variant_terminal_stage": {
+        "EXPIRED/CPU_SERVICE": 25,
+        "EXPIRED/CPU_WAIT": 29,
+        "TRUNCATED/CPU_SERVICE": 1,
+        "TRUNCATED/CPU_WAIT": 1
+      },
+      "net_completed": -9
+    },
+    {
+      "coefficient": "0",
+      "reference": "0.10",
+      "status_transitions": {
+        "EXPIRED -> DONE": 74,
+        "TRUNCATED -> DONE": 5,
+        "DONE -> EXPIRED": 58,
+        "DONE -> TRUNCATED": 9
+      },
+      "rescued_by_reference_terminal_stage": {
+        "EXPIRED/CPU_WAIT": 40,
+        "TRUNCATED/CPU_WAIT": 3,
+        "TRUNCATED/CPU_SERVICE": 2,
+        "EXPIRED/CPU_SERVICE": 33,
+        "EXPIRED/TX_WAIT": 1
+      },
+      "lost_by_variant_terminal_stage": {
+        "EXPIRED/CPU_SERVICE": 35,
+        "EXPIRED/CPU_WAIT": 23,
+        "TRUNCATED/CPU_SERVICE": 5,
+        "TRUNCATED/CPU_WAIT": 4
+      },
+      "net_completed": 12
+    }
+  ],
+  "near_deadline_queue_head_slots": {
+    "0.10": {
+      "tx": {
+        "tx_queue_head_slots": 4,
+        "own_link_legal": 4,
+        "own_link_proposed_without_bits": 2,
+        "wait_with_own_link_legal": 1,
+        "own_link_served": 1
+      },
+      "cpu": {
+        "cpu_queue_head_slots": 1554,
+        "own_queue_capacity_feasible": 266,
+        "chose_own_queue": 244,
+        "actually_served": 244
+      }
+    },
+    "0.05": {
+      "tx": {},
+      "cpu": {
+        "cpu_queue_head_slots": 1556,
+        "own_queue_capacity_feasible": 259,
+        "chose_own_queue": 239,
+        "actually_served": 239
+      }
+    },
+    "0": {
+      "tx": {
+        "tx_queue_head_slots": 3,
+        "own_link_legal": 3,
+        "own_link_proposed_without_bits": 3
+      },
+      "cpu": {
+        "cpu_queue_head_slots": 1554,
+        "own_queue_capacity_feasible": 293,
+        "chose_own_queue": 275,
+        "actually_served": 275
+      }
+    }
+  },
+  "task_outcome_changes_sha256": "c0c2d82dfdb5ba159d29bd6a0440f3f4d6097f0554f2028c946a2b8a7b1723b5"
+}

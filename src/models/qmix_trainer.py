@@ -17,7 +17,7 @@ import numpy as np
 import torch
 
 from ..artifacts import atomic_write_bytes_group
-from ..config import RunConfig, _construct_run_config, require_formal_rl_enabled
+from ..config import QMIX_CROSS_BACKBONE_MODES, RunConfig, _construct_run_config, require_formal_rl_enabled
 from ..env.environment import U2UMECEnvironment
 from ..env.randomness import derive_training_episode_seed, make_rng
 from .ca_gat_mappo import ActorObservationTensorizer, CentralizedStateTensorizer, stack_actor_time
@@ -40,7 +40,7 @@ def implementation_fingerprints():
     sources += [root / "src/models" / name for name in (
         "factorized_gat_qmix.py", "qmix_replay.py", "qmix_targets.py", "qmix_recurrent.py", "qmix_trainer.py", "ca_gat_mappo.py",
         "c_feature_qmix_agent.py", "c_feature_qmix_credit.py", "c_feature_qmix_collection.py",
-        "c_feature_qmix_shared.py",
+        "c_feature_qmix_shared.py", "c_feature_qmix_cross_residual.py",
         "route_physical_relations.py", "route_candidates.py", "unified_route.py", "integrated_scheduler.py",
         "route_task_credit.py", "tx_paired_shadow.py")]
     sources += [root / "src/evaluation/tx_paired_shadow_pilot.py", root / "src/evaluation/route_oracle.py"]
@@ -75,6 +75,9 @@ def matched_contract(method_id, backbone_mode="dual_private_v1", route_event_mod
     if backbone_mode == "shared_single_v1":
         from .c_feature_qmix_shared import SHARED_ARCHITECTURE_CONTRACT
         architecture = SHARED_ARCHITECTURE_CONTRACT
+    elif backbone_mode in QMIX_CROSS_BACKBONE_MODES:
+        from .c_feature_qmix_cross_residual import cross_residual_architecture_contract
+        architecture = cross_residual_architecture_contract(backbone_mode)
     elif backbone_mode != "dual_private_v1":
         raise ValueError("unsupported C-feature QMIX backbone contract")
     if tx_pair_mode == "paired_q_off_v1" and backbone_mode != "dual_private_v1":
@@ -118,7 +121,7 @@ def validate_checkpoint_contract(data):
     if tx_pair_mode == "paired_q_off_v1" and (
             data.get("method_id") != "c_feature_credit_qmix" or optimizer_mode != LEGACY_OPTIMIZER_MODE):
         raise ValueError("TX pair supervision-only treatment requires C-feature QMIX and legacy LR")
-    if optimizer_mode != LEGACY_OPTIMIZER_MODE:
+    if optimizer_mode != LEGACY_OPTIMIZER_MODE or backbone_mode in QMIX_CROSS_BACKBONE_MODES:
         config = _construct_run_config({key: value for key, value in data["config_snapshot"].items()
                                         if key != "_metadata"})
         expected["optimizer_partition"] = optimizer_contract(config)
@@ -356,9 +359,14 @@ class QMIXTrainer:
                 for key in ("team_td_loss","responsibility_loss","route_event_loss","task_value_loss","tx_pair_loss"):
                     row[key]=None if not episode_updates else sum(update[key] for update in episode_updates)/len(episode_updates)
             if partition is not None:
+                groups = self.learner.optimizer.param_groups
+                has_cross_residual = q.c_feature_backbone_mode in QMIX_CROSS_BACKBONE_MODES
+                encoder_group = 1 if has_cross_residual else 0
                 row.update(c_feature_optimizer_mode=q.c_feature_optimizer_mode,
-                           route_encoder_learning_rate=self.learner.optimizer.param_groups[0]["lr"],
-                           route_head_learning_rate=self.learner.optimizer.param_groups[1]["lr"])
+                           route_encoder_learning_rate=groups[encoder_group]["lr"],
+                           route_head_learning_rate=groups[1]["lr"])
+                if has_cross_residual:
+                    row["route_adapter_learning_rate"] = groups[1]["lr"]
             if q.route_event_supervision_mode == "event_q_off_v1":
                 row.update(route_event_supervision_mode=q.route_event_supervision_mode,
                     route_event_supervision_coefficient=0.,

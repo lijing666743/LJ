@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "model": "D-Shared",
+  "episodes": 10,
+  "source_config_hash": "bdcbdc431c21f3499c03c16dd636ea3289a0d8570a1999c5eae60869ce53303c",
+  "checkpoint_sha256": "1081dc897af8f383939630c2448d31e19753da5eae031a6a31f7e8f01d69fbba",
+  "actor_sha256": "56426cd6e5fab9010d5844836b0473801ddafdb20644c67c4831c19469ac3c86",
+  "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\shared_evaluation.jsonl",
+  "raw_sha256": "4c05e34c5e707d4c75440b7b32d6693fe8bdc616fb68205b6e646ee2ed664339",
+  "training_steps": 0,
+  "network_updates": 0,
+  "exploration": false,
+  "historical_bridge": [
+    {
+      "seed": 2026112000,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112001,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112002,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112003,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112004,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112005,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112006,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112007,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112008,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    },
+    {
+      "seed": 2026112009,
+      "matched_fields": [
+        "external_trace_sha256",
+        "action_trace_sha256",
+        "hidden_trace_sha256",
+        "metrics"
+      ]
+    }
+  ],
+  "gate_telemetry": false
+}

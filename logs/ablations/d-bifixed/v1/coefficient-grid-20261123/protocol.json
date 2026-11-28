@@ -1,0 +1,60 @@
+{
+  "kind": "paired_frozen_development",
+  "training_seed": 42,
+  "checkpoint_steps": 40000,
+  "training_config_hash": "61703ee1d61ccce0f9116cfa70f3d5e8c6bb32817cbe56312d103be92b20e094",
+  "actor_sha256": "e6d6a5753c169a3346878e363be9a5ca909b8564ecbec54a974ab2679f437777",
+  "checkpoint_sha256": "856eff18c21454542780820a7938c1a8dd85a256b790c9646aa296c775ebb7d2",
+  "runtime_manifest_sha256": "6139303d6b4dffa45c6d675ba31e8b9d6c55dae300849efd79fddca265669ccb",
+  "script_sha256": "3afdfa4fb8db9c7f38cd5fa962e392e68301ee559b55860a4513a9e5d3990f46",
+  "scenes": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "reused_control": [
+    "0.10",
+    "0"
+  ],
+  "new_arms": [
+    [
+      "0.10",
+      "0.025"
+    ],
+    [
+      "0.05",
+      "0"
+    ],
+    [
+      "0.05",
+      "0.025"
+    ]
+  ],
+  "baseline_episodes_sha256": "795772ab399e3f6d8e5864f351cd5152431e135822af7c8a5c1328d4d3fd58aa",
+  "historical_models": [
+    "D-Fixed",
+    "D-Shared"
+  ],
+  "historical_csv_sha256": "8acc0a1984ca81e3040491fabfd9f32937e7dc9694b714d5317de021805c739b",
+  "frozen_decision_rule": "CPU float32 greedy",
+  "bootstrap_unit": "paired_scene",
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 20261123
+}

@@ -1,0 +1,11 @@
+evaluation_seed,generated,cpu_choices_changed,baseline_completed,baseline_local_completed,baseline_remote_completed,baseline_unbound_completed,baseline_expired,baseline_local_expired,baseline_remote_expired,baseline_unbound_expired,baseline_truncated,baseline_local_truncated,baseline_remote_truncated,baseline_unbound_truncated,priority_completed,priority_local_completed,priority_remote_completed,priority_unbound_completed,priority_expired,priority_local_expired,priority_remote_expired,priority_unbound_expired,priority_truncated,priority_local_truncated,priority_remote_truncated,priority_unbound_truncated,completed_delta
+2026112000,185,40,104,58,46,0,70,23,47,0,11,4,6,1,106,72,34,0,67,14,53,0,12,4,7,1,2
+2026112001,190,0,106,71,35,0,70,16,49,5,14,7,3,4,106,71,35,0,70,16,49,5,14,7,3,4,0
+2026112002,187,0,104,72,32,0,67,23,41,3,16,7,7,2,104,72,32,0,67,23,41,3,16,7,7,2,0
+2026112003,181,0,96,76,20,0,75,70,0,5,10,6,1,3,96,76,20,0,75,70,0,5,10,6,1,3,0
+2026112004,176,80,111,66,45,0,60,9,51,0,5,3,2,0,111,75,36,0,58,8,50,0,7,3,4,0,0
+2026112005,170,15,113,73,40,0,49,20,28,1,8,3,5,0,111,72,39,0,51,17,33,1,8,5,3,0,-2
+2026112006,207,42,124,73,51,0,71,31,40,0,12,5,7,0,128,80,48,0,68,22,46,0,11,4,7,0,4
+2026112007,216,106,116,72,44,0,86,25,61,0,14,6,6,2,112,71,41,0,88,21,67,0,16,7,9,0,-4
+2026112008,191,66,113,76,37,0,67,35,32,0,11,6,5,0,116,84,32,0,65,32,33,0,10,5,5,0,3
+2026112009,149,26,98,64,34,0,42,11,31,0,9,3,6,0,101,66,35,0,39,8,31,0,9,4,5,0,3

@@ -1,0 +1,49 @@
+{
+  "schema": "credit_frozen_evaluation.v1",
+  "job": {
+    "schema": "credit_frozen_job.v1",
+    "label": "C43",
+    "checkpoint": "D:\\My_project_li\\logs\\C\\seed43\\40k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a\\checkpoints\\final.pt",
+    "checkpoint_sha256": "5f4de43d4f698355edec1ae08c01c34e6a600eb5b78323049b306ce5c642d707",
+    "runtime": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023",
+    "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+    "scenes": [
+      1042
+    ],
+    "horizon": 500,
+    "expected_steps": 40000,
+    "output": "D:\\My_project_li\\logs\\development_bridge\\20261104\\known\\C43",
+    "method_suite": [
+      "ca_gat_mappo"
+    ],
+    "worker_sha256": "93359839a149f9efcf6dfdf388c79e9a2730bc6cfea9b1c0453cdc923a1e314f",
+    "purpose": "authorized_development_bridge_known",
+    "job_path": "D:\\My_project_li\\metadata\\audits\\development_bridge\\20261104\\jobs\\known-C43.json",
+    "source_configuration": "D:\\My_project_li\\logs\\C\\seed43\\40k\\ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a\\config_snapshot.yaml",
+    "source_configuration_sha256": "4ea2a8fae6d931439af16c59bf77a3960425ecf025bda1b4b38c374a505f19ba",
+    "training_seed": 43,
+    "training_config_hash": "ec33289ec8c832909c6f6cc4f6160e7a452da4097cf94efa57a8e0f02032786c",
+    "training_run_id": "ca_gat_mappo__remote_stress_v2__seed-43__cfg-ec33289ec8c8__git-eb1140cefc4a"
+  },
+  "actual_imports": {
+    "src.config": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\config.py",
+    "src.evaluation.actor_loader": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\evaluation\\actor_loader.py",
+    "src.evaluation.route_oracle": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\evaluation\\route_oracle.py",
+    "src.evaluation.runner": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\evaluation\\runner.py",
+    "src.models.ca_gat_mappo_checkpoint": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\models\\ca_gat_mappo_checkpoint.py",
+    "src.models.ca_gat_mappo_trainer": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\models\\ca_gat_mappo_trainer.py",
+    "src.env.environment": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\env\\environment.py",
+    "src.policies.heuristic_policy": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\policies\\heuristic_policy.py",
+    "src.policies.local_only_policy": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\policies\\local_only_policy.py"
+  },
+  "source_training_config_hash": "ec33289ec8c832909c6f6cc4f6160e7a452da4097cf94efa57a8e0f02032786c",
+  "source_environment_config_hash": "ec33289ec8c832909c6f6cc4f6160e7a452da4097cf94efa57a8e0f02032786c",
+  "training_seed": 43,
+  "evaluation_config_hash": "9108de871af44a8b3aff8f60241bb2d78cd4fe317b9b55bc3431aabf54754cb0",
+  "actual_executed_episodes": 1,
+  "network_updates": 0,
+  "training_calls": 0,
+  "exploration": false,
+  "agent_state_sha256_before_and_after": "199388fb736c8d3cc840865b40658248c1a98f9d471240be5f5e4b8915a3d9b9",
+  "telemetry": "No new behavior telemetry claimed"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "model": "Shared graph + dual GRU",
+  "episodes": 10,
+  "source_config_hash": "6c664094055973daa5298291a3388ec45cf9233cbda036bd93ab67d2471663e7",
+  "checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+  "actor_sha256": "edb11c670c2c17b124fc0dc8c9b08c97364a37e34f529361c2eff4e8e4c63946",
+  "raw": "D:\\My_project_li\\logs\\lw_dual_gru_campaign_20261125\\dual_gru_evaluation.jsonl",
+  "raw_sha256": "56fb824b92ad51adf74682e9de8445f1b58054fafac15ee66f5213242684215c",
+  "training_steps": 0,
+  "network_updates": 0,
+  "exploration": false,
+  "historical_bridge": [],
+  "gate_telemetry": false
+}

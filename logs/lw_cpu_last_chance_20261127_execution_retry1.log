@@ -1,0 +1,169 @@
+Verified LW seed42 40k, original task traces, and independent output paths
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 100/185 on time, baseline 102, changed 123 CPU choices
+2026112001 treated 109/190 on time, baseline 103, changed 61 CPU choices
+2026112002 treated 101/187 on time, baseline 100, changed 12 CPU choices
+2026112003 treated 96/181 on time, baseline 96, changed 0 CPU choices
+2026112004 treated 114/176 on time, baseline 110, changed 73 CPU choices
+2026112005 treated 106/170 on time, baseline 106, changed 59 CPU choices
+2026112006 treated 133/207 on time, baseline 125, changed 67 CPU choices
+2026112007 treated 119/216 on time, baseline 110, changed 165 CPU choices
+2026112008 treated 115/191 on time, baseline 116, changed 42 CPU choices
+2026112009 treated 103/149 on time, baseline 98, changed 21 CPU choices
+{
+  "status": "PASS",
+  "training_seed": 42,
+  "source_training_steps": 40000,
+  "checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+  "actor_sha256": "edb11c670c2c17b124fc0dc8c9b08c97364a37e34f529361c2eff4e8e4c63946",
+  "source_config_hash": "6c664094055973daa5298291a3388ec45cf9233cbda036bd93ab67d2471663e7",
+  "baseline_raw_sha256": "56fb824b92ad51adf74682e9de8445f1b58054fafac15ee66f5213242684215c",
+  "evaluation_source_sha256": "a84fdc00b5218dd8daef4b4ed6063b88edd291f47dc47cb9bfbe56a8471e2af5",
+  "paired_runner_sha256": "0a7ba47605f6097220577c53aaa98a0f1376462cb1051a6d03dc454898224dcf",
+  "evaluation_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "new_control_episodes": 1,
+  "reused_control_episodes": 10,
+  "new_treatment_episodes": 10,
+  "paired_tasks": 1852,
+  "training_updates": 0,
+  "exploration": false,
+  "rule": "legal local head at zero service margin; displace only idle or a legal remote head with at least one slot of margin",
+  "rate_basis": "original within-queue legal frequency preference, uninterrupted service estimate",
+  "bootstrap_seed": 20261119,
+  "bootstrap_samples": 10000,
+  "cpu_priority_counts": {
+    "local_can_wait": 1172,
+    "changed": 623,
+    "local_already_late": 905,
+    "remote_cannot_wait": 11
+  },
+  "changed_from": {
+    "remote": 623
+  },
+  "changed_before_last_three_slots": 469,
+  "changed_with_local_head_served": 623,
+  "baseline": {
+    "generated": 1852,
+    "completed": 1066,
+    "expired": 679,
+    "truncated": 107,
+    "completion_ratio": 0.5755939524838013,
+    "energy_per_completed_task_j": 0.4677532809431438,
+    "completed_task_weighted_e2e_delay_s": 0.38831144465290807,
+    "expiration_ratio": 0.3666306695464363,
+    "truncation_ratio": 0.05777537796976242,
+    "total_energy_j": 498.62499748539125
+  },
+  "priority": {
+    "generated": 1852,
+    "completed": 1096,
+    "expired": 643,
+    "truncated": 113,
+    "completion_ratio": 0.591792656587473,
+    "energy_per_completed_task_j": 0.4569330918482945,
+    "completed_task_weighted_e2e_delay_s": 0.4052554744525548,
+    "expiration_ratio": 0.34719222462203025,
+    "truncation_ratio": 0.06101511879049676,
+    "total_energy_j": 500.79866866573076
+  },
+  "completed_delta": 30,
+  "completion_rate_delta_pp": 1.6198704103671708,
+  "paired_interval_95_pp": [
+    0.3812584278857615,
+    2.7836466265206443
+  ],
+  "scene_win_tie_loss": [
+    6,
+    2,
+    2
+  ],
+  "task_deadline_groups": {
+    "51_plus": {
+      "generated": 421,
+      "baseline_completed": 213,
+      "priority_completed": 200
+    },
+    "21_to_50": {
+      "generated": 992,
+      "baseline_completed": 552,
+      "priority_completed": 575
+    },
+    "1_to_20": {
+      "generated": 439,
+      "baseline_completed": 301,
+      "priority_completed": 321
+    }
+  },
+  "location_and_outcome_counts": {
+    "baseline_completed": 1066,
+    "baseline_local_completed": 668,
+    "baseline_remote_completed": 398,
+    "baseline_unbound_completed": 0,
+    "baseline_expired": 679,
+    "baseline_local_expired": 384,
+    "baseline_remote_expired": 292,
+    "baseline_unbound_expired": 3,
+    "baseline_truncated": 107,
+    "baseline_local_truncated": 60,
+    "baseline_remote_truncated": 43,
+    "baseline_unbound_truncated": 4,
+    "priority_completed": 1096,
+    "priority_local_completed": 738,
+    "priority_remote_completed": 358,
+    "priority_unbound_completed": 0,
+    "priority_expired": 643,
+    "priority_local_expired": 294,
+    "priority_remote_expired": 346,
+    "priority_unbound_expired": 3,
+    "priority_truncated": 113,
+    "priority_local_truncated": 59,
+    "priority_remote_truncated": 50,
+    "priority_unbound_truncated": 4
+  },
+  "paired_outcome_changes": {
+    "expired_to_done": 168,
+    "done_to_expired": 132,
+    "done_to_truncated": 10,
+    "truncated_to_done": 4
+  },
+  "head_transitions": {
+    "local_head_task_id": {
+      "unique_tasks": 75,
+      "outcomes": {
+        "done_to_done": 24,
+        "expired_to_done": 40,
+        "expired_to_expired": 5,
+        "truncated_to_truncated": 1,
+        "done_to_expired": 5
+      }
+    },
+    "remote_head_task_id": {
+      "unique_tasks": 70,
+      "outcomes": {
+        "done_to_done": 37,
+        "expired_to_expired": 6,
+        "done_to_expired": 14,
+        "truncated_to_truncated": 2,
+        "expired_to_done": 10,
+        "done_to_truncated": 1
+      }
+    }
+  },
+  "sha256": {
+    "lw_cpu_last_chance_20261127_episodes.jsonl": "e5b02a8b25449e2f1baf54a916a86e0765d9dd05968d6b51461e7fa8e15a7ffc",
+    "lw_cpu_last_chance_20261127_by_scene.csv": "260b4888577a08092430c9e83905e2bbe225792ea1f93605b034e75fca2dea89",
+    "lw_cpu_last_chance_20261127_task_pairs.csv": "c4163d068b125cadd370631acdb65ec2bbcd9840a7005c82fd233dd4944285c6"
+  }
+}
+

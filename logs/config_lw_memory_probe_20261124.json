@@ -1,0 +1,35 @@
+{
+  "batch": "lw_memory_probe_20261124",
+  "purpose": "Frozen offline sensitivity of greedy proposals to removing the incoming recurrent state on archived training observations",
+  "models": ["D", "D-Shared"],
+  "replay_sources": ["D", "D-Shared"],
+  "checkpoint_plan": "logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation_plan.json",
+  "training_seed": 42,
+  "training_steps_per_checkpoint": 40000,
+  "episode_ids": [3, 10, 17, 24, 31, 38, 45, 52, 59, 66, 73, 78],
+  "sampling": "Use the twelve episode IDs in the earlier archived replay screen. Include all 500 slots in each selected training episode of each donor. Run both models on both donors.",
+  "horizon": 500,
+  "agents": 4,
+  "baseline": "Reconstruct the online model's own incoming hidden state from the episode start at its final weights, with reset at slot zero only. Preserve the recorded actor observations, including previous actions, and the recorded contracts.",
+  "interventions": {
+    "D": ["zero only the incoming Route lane", "zero only the incoming Main lane"],
+    "D-Shared": ["zero the only incoming shared lane"]
+  },
+  "counterfactual_scope": "One slot only. Always propagate the intact baseline history to the next slot.",
+  "support": "Active decisions with at least two legal alternatives. Use all legal route destinations/control actions, complete TX atoms and complete CPU atoms. Preserve the canonical tie break.",
+  "measurements": [
+    "Greedy proposal flip count and rate, with eligible decision count",
+    "Signed advantage of the baseline choice over its best other legal action before and after the intervention, compared within branch and model",
+    "Checks for unchanged cross-lane outputs, consistent legal support, and intact-history greedy reproduction"
+  ],
+  "strata": "Inclusive remaining deadline slots of the Route unbound queue head, or the most urgent eligible TX/CPU queue head for that branch. Report 1 through 3, above 3, and unknown separately. Classify before reading the proposal.",
+  "uncertainty": "Resample entire training episodes within each model and replay source, in matched pairs of near and other counts, 10000 draws. Report sparse or absent strata and their episode coverage. Do not count UAV-slots as independent replicates.",
+  "interpretation": "An effect indicates sensitivity to prior hidden state on the donor's recorded trajectory. It does not estimate the effect on on-time completion, the benefit of independent memories, or variability across training seeds.",
+  "device": "cpu",
+  "environment_steps": 0,
+  "optimizer_updates": 0,
+  "outputs": {
+    "episodes": "logs/lw_memory_probe_20261124_episodes.jsonl",
+    "summary": "logs/lw_memory_probe_20261124_summary.json"
+  }
+}

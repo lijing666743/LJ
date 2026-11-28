@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "reproduced_episodes": 10,
+  "network_updates": 0,
+  "model": "dual",
+  "checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+  "actor_sha256": "edb11c670c2c17b124fc0dc8c9b08c97364a37e34f529361c2eff4e8e4c63946",
+  "raw_sha256": "3be975fc92868c4d40e87798a9f6b5100fadd4f71a7ce0fae4e414a831b376f7"
+}

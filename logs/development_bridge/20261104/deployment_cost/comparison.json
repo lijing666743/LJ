@@ -1,0 +1,284 @@
+{
+  "status": "PASS",
+  "new_environment_episodes": 0,
+  "training_calls": 0,
+  "network_updates": 0,
+  "benchmark_source_sha256": "ed763d85813f0c8ab58e602e7c7dda69578323e0f84ff569afe81b363bf450b6",
+  "scope": "Same CPU and observation trace. Compare separate frozen checkpoint runtimes and their selected agent implementations.",
+  "report_hashes": {
+    "D42": "fdc94a03c839cbc12b8eca84e77e86e2a540ffa235ef55fe79355d1b03d664b6",
+    "Shared42": "e5e1bd51a8a3cec87a00316c2cc9d9d26f413eaea94bdfd3ece2968068451a6f",
+    "Shared43": "4aad94e3b964b5acee39b3563dd136c63e418efa1468ff860060bfb13af06194",
+    "D43": "a0d29a3b8a0fdad0360fcb0e7c9ab105180e2277b3221f222a3b5380827760af"
+  },
+  "models": [
+    {
+      "label": "D42",
+      "training_seed": 42,
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a",
+      "config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+      "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+      "runtime": "cd40k_20261023",
+      "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+      "observations_sha256": "5b4ecc45685714ca88cd7f53dc4f9ee4141b319ced76c7fba693ceaa89319053",
+      "agent_state_sha256_before_and_after": "a53e6c45d8e0fcbfb59bae78a84d181282a2836bc06f456c4cd34a8bba623c16",
+      "network_updates": 0,
+      "training_calls": 0,
+      "new_environment_episodes": 0,
+      "hardware": {
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+        "logical_cpus": 8,
+        "os": "Windows-11-10.0.26300-SP0",
+        "python": "3.13.11",
+        "torch": "2.7.1+cu118",
+        "intra_op_threads": 1,
+        "inter_op_threads": 1
+      },
+      "latency": {
+        "unit": "ms per joint action of all four UAVs",
+        "warmup_decisions": 48,
+        "unique_recorded_slots": 62,
+        "rounds": 8,
+        "samples": 496,
+        "p50_ms": 16.893549999999998,
+        "p95_ms": 27.193450000000002,
+        "raw_samples_sha256": "b8bc87191e6808f42da50a0b655e661a5836c952680dcac83313596f56a10b2a"
+      },
+      "timing_scope": "Frozen agent.actions with pre-tensorized inputs and reconstructed recurrent context. Includes model and legal action decoding. Excludes feature tensorization, environment, I/O, hidden reconstruction and checkpoint loading.",
+      "memory": {
+        "one_joint_recurrent_hidden_bytes": 4096,
+        "rss_after_releasing_full_checkpoint_bytes": 1635651584,
+        "rss_after_warmup_bytes": 668700672,
+        "rss_after_timing_bytes": 668704768,
+        "rss_scope": "Observed process working set. Includes runtime, cached allocations and observations. Not isolated deployment memory or peak memory."
+      },
+      "parameter_partitions_online_and_each_identical_geometry_target": {
+        "agent": {
+          "parameters": 504362,
+          "parameter_bytes": 2017448
+        },
+        "mixer": {
+          "parameters": 811073,
+          "parameter_bytes": 3244292
+        },
+        "route_task_value": {
+          "parameters": 318849,
+          "parameter_bytes": 1275396
+        }
+      },
+      "online_training_parameters": 1634284,
+      "online_plus_target_parameters": 3268568,
+      "historical_training_counters": {
+        "environment_steps": 40000,
+        "optimizer_updates": 1249,
+        "shadow_steps": 136814,
+        "paired_labels": 249,
+        "training_checkpoint_runtime": {
+          "torch": "2.7.1+cu118",
+          "device": "cuda"
+        }
+      }
+    },
+    {
+      "label": "Shared42",
+      "training_seed": 42,
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a",
+      "config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+      "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+      "runtime": "d_shared40k_20261024",
+      "runtime_manifest_sha256": "09c8cb589ef74730e7bb5e53f1e28636df2f36986d4a3e7fe7466a6b986491a8",
+      "observations_sha256": "5b4ecc45685714ca88cd7f53dc4f9ee4141b319ced76c7fba693ceaa89319053",
+      "agent_state_sha256_before_and_after": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+      "network_updates": 0,
+      "training_calls": 0,
+      "new_environment_episodes": 0,
+      "hardware": {
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+        "logical_cpus": 8,
+        "os": "Windows-11-10.0.26300-SP0",
+        "python": "3.13.11",
+        "torch": "2.7.1+cu118",
+        "intra_op_threads": 1,
+        "inter_op_threads": 1
+      },
+      "latency": {
+        "unit": "ms per joint action of all four UAVs",
+        "warmup_decisions": 48,
+        "unique_recorded_slots": 62,
+        "rounds": 8,
+        "samples": 496,
+        "p50_ms": 10.69465,
+        "p95_ms": 20.12095,
+        "raw_samples_sha256": "c395cf8f129afa42c0c66a69aecda4e6d13f13c11872860fbfcfc5c48ed93258"
+      },
+      "timing_scope": "Frozen agent.actions with pre-tensorized inputs and reconstructed recurrent context. Includes model and legal action decoding. Excludes feature tensorization, environment, I/O, hidden reconstruction and checkpoint loading.",
+      "memory": {
+        "one_joint_recurrent_hidden_bytes": 2048,
+        "rss_after_releasing_full_checkpoint_bytes": 1584680960,
+        "rss_after_warmup_bytes": 1551147008,
+        "rss_after_timing_bytes": 1551151104,
+        "rss_scope": "Observed process working set. Includes runtime, cached allocations and observations. Not isolated deployment memory or peak memory."
+      },
+      "parameter_partitions_online_and_each_identical_geometry_target": {
+        "agent": {
+          "parameters": 292906,
+          "parameter_bytes": 1171624
+        },
+        "mixer": {
+          "parameters": 811073,
+          "parameter_bytes": 3244292
+        },
+        "route_task_value": {
+          "parameters": 318849,
+          "parameter_bytes": 1275396
+        }
+      },
+      "online_training_parameters": 1422828,
+      "online_plus_target_parameters": 2845656,
+      "historical_training_counters": {
+        "environment_steps": 40000,
+        "optimizer_updates": 1249,
+        "shadow_steps": 136860,
+        "paired_labels": 248,
+        "training_checkpoint_runtime": {
+          "torch": "2.7.1+cu118",
+          "device": "cuda"
+        }
+      }
+    },
+    {
+      "label": "Shared43",
+      "training_seed": 43,
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a",
+      "config_hash": "5842a8b191b2e9e1f2f6bc3beadb740603dfa6fcf55365d3f97775df58f18f73",
+      "checkpoint_sha256": "57e25809f6eead7428f65d42c51feb9e2a5d8c8613632afa11b3e5334d55ab14",
+      "runtime": "credit_evidence_20261031",
+      "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+      "observations_sha256": "5b4ecc45685714ca88cd7f53dc4f9ee4141b319ced76c7fba693ceaa89319053",
+      "agent_state_sha256_before_and_after": "a44b61bdb5a5a73034c466aa6d3da17d2cff4d6aa6393915ac63f43f95669edb",
+      "network_updates": 0,
+      "training_calls": 0,
+      "new_environment_episodes": 0,
+      "hardware": {
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+        "logical_cpus": 8,
+        "os": "Windows-11-10.0.26300-SP0",
+        "python": "3.13.11",
+        "torch": "2.7.1+cu118",
+        "intra_op_threads": 1,
+        "inter_op_threads": 1
+      },
+      "latency": {
+        "unit": "ms per joint action of all four UAVs",
+        "warmup_decisions": 48,
+        "unique_recorded_slots": 62,
+        "rounds": 8,
+        "samples": 496,
+        "p50_ms": 14.12335,
+        "p95_ms": 22.962175000000002,
+        "raw_samples_sha256": "e2ca4cdc5e91e11880394b8a7c4da9e5fb3b3034039d2d89b6a099e6f53a9a77"
+      },
+      "timing_scope": "Frozen agent.actions with pre-tensorized inputs and reconstructed recurrent context. Includes model and legal action decoding. Excludes feature tensorization, environment, I/O, hidden reconstruction and checkpoint loading.",
+      "memory": {
+        "one_joint_recurrent_hidden_bytes": 2048,
+        "rss_after_releasing_full_checkpoint_bytes": 1505824768,
+        "rss_after_warmup_bytes": 1503498240,
+        "rss_after_timing_bytes": 1503502336,
+        "rss_scope": "Observed process working set. Includes runtime, cached allocations and observations. Not isolated deployment memory or peak memory."
+      },
+      "parameter_partitions_online_and_each_identical_geometry_target": {
+        "agent": {
+          "parameters": 292906,
+          "parameter_bytes": 1171624
+        },
+        "mixer": {
+          "parameters": 811073,
+          "parameter_bytes": 3244292
+        },
+        "route_task_value": {
+          "parameters": 318849,
+          "parameter_bytes": 1275396
+        }
+      },
+      "online_training_parameters": 1422828,
+      "online_plus_target_parameters": 2845656,
+      "historical_training_counters": {
+        "environment_steps": 40000,
+        "optimizer_updates": 1249,
+        "shadow_steps": 130046,
+        "paired_labels": 240,
+        "training_checkpoint_runtime": {
+          "torch": "2.7.1+cu118",
+          "device": "cuda"
+        }
+      }
+    },
+    {
+      "label": "D43",
+      "training_seed": 43,
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a",
+      "config_hash": "57723678881306cd31af85c02f6e682b4c898a812afaf7fc52ba3c18520b6cf9",
+      "checkpoint_sha256": "2b7e797a91cc72cf9c3a0fa208b4d0fcfb6bb4bc1eb97f8e6ea400d26e6e82ff",
+      "runtime": "cd40k_20261023",
+      "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+      "observations_sha256": "5b4ecc45685714ca88cd7f53dc4f9ee4141b319ced76c7fba693ceaa89319053",
+      "agent_state_sha256_before_and_after": "c6e7dd63e00b21e9547209ca044733f444a418da0e26a4ea62c20465b31bb76d",
+      "network_updates": 0,
+      "training_calls": 0,
+      "new_environment_episodes": 0,
+      "hardware": {
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+        "logical_cpus": 8,
+        "os": "Windows-11-10.0.26300-SP0",
+        "python": "3.13.11",
+        "torch": "2.7.1+cu118",
+        "intra_op_threads": 1,
+        "inter_op_threads": 1
+      },
+      "latency": {
+        "unit": "ms per joint action of all four UAVs",
+        "warmup_decisions": 48,
+        "unique_recorded_slots": 62,
+        "rounds": 8,
+        "samples": 496,
+        "p50_ms": 15.87955,
+        "p95_ms": 24.516049999999996,
+        "raw_samples_sha256": "c949e21dda6560b0fbdfd029e83a0761f429f2b7bcc97785f4edc3c79bce0b5c"
+      },
+      "timing_scope": "Frozen agent.actions with pre-tensorized inputs and reconstructed recurrent context. Includes model and legal action decoding. Excludes feature tensorization, environment, I/O, hidden reconstruction and checkpoint loading.",
+      "memory": {
+        "one_joint_recurrent_hidden_bytes": 4096,
+        "rss_after_releasing_full_checkpoint_bytes": 1668358144,
+        "rss_after_warmup_bytes": 700022784,
+        "rss_after_timing_bytes": 700026880,
+        "rss_scope": "Observed process working set. Includes runtime, cached allocations and observations. Not isolated deployment memory or peak memory."
+      },
+      "parameter_partitions_online_and_each_identical_geometry_target": {
+        "agent": {
+          "parameters": 504362,
+          "parameter_bytes": 2017448
+        },
+        "mixer": {
+          "parameters": 811073,
+          "parameter_bytes": 3244292
+        },
+        "route_task_value": {
+          "parameters": 318849,
+          "parameter_bytes": 1275396
+        }
+      },
+      "online_training_parameters": 1634284,
+      "online_plus_target_parameters": 3268568,
+      "historical_training_counters": {
+        "environment_steps": 40000,
+        "optimizer_updates": 1249,
+        "shadow_steps": 135738,
+        "paired_labels": 240,
+        "training_checkpoint_runtime": {
+          "torch": "2.7.1+cu118",
+          "device": "cuda"
+        }
+      }
+    }
+  ]
+}

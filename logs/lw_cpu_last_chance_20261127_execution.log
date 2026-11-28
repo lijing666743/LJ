@@ -1,0 +1,23 @@
+Verified LW seed42 40k, original task traces, and independent output paths
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 100/185 on time, baseline 102, changed 123 CPU choices
+2026112001 treated 109/190 on time, baseline 103, changed 61 CPU choices
+2026112002 treated 101/187 on time, baseline 100, changed 12 CPU choices
+2026112003 treated 96/181 on time, baseline 96, changed 0 CPU choices
+2026112004 treated 114/176 on time, baseline 110, changed 73 CPU choices
+2026112005 treated 106/170 on time, baseline 106, changed 59 CPU choices
+2026112006 treated 133/207 on time, baseline 125, changed 67 CPU choices
+2026112007 treated 119/216 on time, baseline 110, changed 165 CPU choices
+2026112008 treated 115/191 on time, baseline 116, changed 42 CPU choices
+2026112009 treated 103/149 on time, baseline 98, changed 21 CPU choices
+Traceback (most recent call last):
+  File "D:\My_project_li\src\diagnostics\lw_cpu_last_chance.py", line 191, in <module>
+    main()
+    ~~~~^^
+  File "D:\My_project_li\src\diagnostics\lw_cpu_last_chance.py", line 178, in main
+    "changed_with_local_head_served": sum(event["served_task_id"] == event["local_head_task_id"] for event in events),
+                                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\My_project_li\src\diagnostics\lw_cpu_last_chance.py", line 178, in <genexpr>
+    "changed_with_local_head_served": sum(event["served_task_id"] == event["local_head_task_id"] for event in events),
+                                          ~~~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'served_task_id'

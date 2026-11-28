@@ -1,3 +1,0 @@
-Resolved RunConfig: mode=rl, method_id=c_feature_credit_qmix, scenario_id=remote_stress_v2, seed=42, run_id=c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-f6083a14365b__git-eb1140cefc4a
-Runtime device provenance: requested=cuda, resolved=cuda, cuda_available=true, cuda_runtime_version=11.8
-status=completed: QMIX resume_check_passed: {"environment_steps_executed": 0, "full_state_sha256": "e5ce27ed5e6c15ffcd7fcf8e47fb89c67bd84b5cddeedffba0adc86917f56652", "optimizer_updates_executed": 0, "replayed_environment_steps": 0, "source_optimizer_updates": 993, "source_steps": 32000, "target_steps": 40000}

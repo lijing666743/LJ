@@ -11,10 +11,14 @@ import torch
 from src.config import load_run_config
 from src.training import d_lr_campaign as campaign
 
+# Use the existing immutable configuration snapshot for this retired campaign.
+FROZEN_PROFILES = (campaign.ROOT / 'metadata/reference/frozen_runtime/credit_evidence_20261031'
+                   / campaign.PROFILE_DIRECTORY)
+
 
 @pytest.fixture(scope="module")
 def configurations():
-    return campaign.load_campaign_configs(campaign.PROFILE_DIRECTORY)
+    return campaign.load_campaign_configs(FROZEN_PROFILES)
 
 
 def test_five_stages_are_only_budget_and_output_extensions(configurations):
@@ -129,7 +133,7 @@ def test_csv_jsonl_and_checkpoint_must_match(tmp_path):
 
 def test_saved_adam_rates_and_parameter_membership_are_checked():
     from src.models.qmix_trainer import QMIXTrainer
-    config = load_run_config(campaign.ROOT / campaign.PROFILE_DIRECTORY / "d-lr-seed42-engineering-256.json")
+    config = load_run_config(FROZEN_PROFILES / "d-lr-seed42-engineering-256.json")
     trainer = QMIXTrainer(config)
     # Synthetic test-only gradients create genuine Adam moments without any
     # environmental rollout or claim of scientific training performance.

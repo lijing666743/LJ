@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "training_seed": 44,
+  "training_steps_in_checkpoint": 40000,
+  "training_updates": 0,
+  "checkpoint_sha256": "d542eb9dc2a262fbf31f2686e09dc10c927700ec90c1d4a0f2a92580fe9a53c8",
+  "actor_sha256": "cc27725f14d7e7332caf825d44630dbcb4d43639e97aedf38689e5bb74dc879e",
+  "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+  "source_config_hash": "7558a006b5e9ceffc7b561ec42cce9a06733e1845e3801e831c2ab93e14c4aa9",
+  "fixed_rule_sha256": "22a2d969bd00137e32317cb6d703b9e14e2cf13bb1d57d586dfebc2fa8daabab",
+  "risk_samples_sha256": "e538fca9af76c547706c923e5dfbeafbf3247be41377439394b301e47ec9afd7",
+  "b_control_reproduced": 2026103100,
+  "lw_evaluation_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "lw_comparison_episodes": 30,
+  "lw_control_replays": 2,
+  "outcomes": {
+    "original": {
+      "generated": 1852,
+      "completed": 1013,
+      "expired": 726,
+      "truncated": 113,
+      "completion_ratio": 0.546976241900648,
+      "energy_per_completed_task_j": 0.4695484484575871,
+      "completed_task_weighted_e2e_delay_s": 0.3941559723593287,
+      "expiration_ratio": 0.39200863930885527,
+      "truncation_ratio": 0.06101511879049676,
+      "total_energy_j": 475.65257828753573
+    },
+    "physical": {
+      "generated": 1852,
+      "completed": 1048,
+      "expired": 689,
+      "truncated": 115,
+      "completion_ratio": 0.5658747300215983,
+      "energy_per_completed_task_j": 0.4592027358168039,
+      "completed_task_weighted_e2e_delay_s": 0.44841603053435114,
+      "expiration_ratio": 0.3720302375809935,
+      "truncation_ratio": 0.062095032397408205,
+      "total_energy_j": 481.2444671360105
+    },
+    "wait_history": {
+      "generated": 1852,
+      "completed": 1044,
+      "expired": 690,
+      "truncated": 118,
+      "completion_ratio": 0.5637149028077754,
+      "energy_per_completed_task_j": 0.45897710437137257,
+      "completed_task_weighted_e2e_delay_s": 0.44134099616858236,
+      "expiration_ratio": 0.37257019438444927,
+      "truncation_ratio": 0.06371490280777538,
+      "total_energy_j": 479.172096963713
+    }
+  },
+  "artifacts_sha256": {
+    "lw_shared_cpu_wait_multiseed_20261127_seed44_original.jsonl": "1666d9324aa466a6c685c030c013459a46b0fc5aa5946f5bb991fe51c1f6d9bd",
+    "lw_shared_cpu_wait_multiseed_20261127_seed44_physical.jsonl": "fbcd3ce10227dcd24740298f0678a1b2904c8c052449e6dc00751609d9a0d33e",
+    "lw_shared_cpu_wait_multiseed_20261127_seed44_wait_history.jsonl": "b671663baa3408ea0617b345861c700027ffeb6a4779e97cc380d2df22ce5678"
+  }
+}

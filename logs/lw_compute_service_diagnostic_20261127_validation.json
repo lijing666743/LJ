@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "new_frozen_episodes": 20,
+  "training_updates": 0,
+  "models": {
+    "shared": {
+      "status": "PASS",
+      "reproduced_episodes": 10,
+      "network_updates": 0,
+      "model": "shared",
+      "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+      "actor_sha256": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+      "raw_sha256": "63eb5e66ed70b0fa5fba10c5e082084d81f43f882f0448f2117540fd8c34166a"
+    },
+    "dual": {
+      "status": "PASS",
+      "reproduced_episodes": 10,
+      "network_updates": 0,
+      "model": "dual",
+      "checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+      "actor_sha256": "edb11c670c2c17b124fc0dc8c9b08c97364a37e34f529361c2eff4e8e4c63946",
+      "raw_sha256": "3be975fc92868c4d40e87798a9f6b5100fadd4f71a7ce0fae4e414a831b376f7"
+    }
+  },
+  "summary": {
+    "paired_tasks": 1852,
+    "middle_deadline_tasks": 992,
+    "middle_both_local_tasks": 423,
+    "models": {
+      "shared": {
+        "middle_local_tasks": 564,
+        "middle_local_nonempty_at_binding": 301,
+        "middle_local_backlog_at_binding_median": 1.0,
+        "middle_both_local_completed": 291,
+        "middle_both_local_eligible_queue_slots": 7492,
+        "middle_both_local_legal_head_slots": 4796,
+        "middle_both_local_head_chose_local": 3793,
+        "middle_both_local_head_chose_remote": 477,
+        "middle_both_local_head_chose_idle": 526,
+        "middle_both_local_head_with_remote_alternative": 1744,
+        "middle_both_local_service_slots": 3793,
+        "middle_both_local_service_cycles": 150636630910.74442,
+        "middle_both_local_service_frequency_hz_sum": 7877725850622.066
+      },
+      "dual": {
+        "middle_local_tasks": 608,
+        "middle_local_nonempty_at_binding": 383,
+        "middle_local_backlog_at_binding_median": 1.0,
+        "middle_both_local_completed": 261,
+        "middle_both_local_eligible_queue_slots": 8763,
+        "middle_both_local_legal_head_slots": 4922,
+        "middle_both_local_head_chose_local": 3471,
+        "middle_both_local_head_chose_remote": 816,
+        "middle_both_local_head_chose_idle": 635,
+        "middle_both_local_head_with_remote_alternative": 2081,
+        "middle_both_local_service_slots": 3471,
+        "middle_both_local_service_cycles": 139091645287.2589,
+        "middle_both_local_service_frequency_hz_sum": 7269806593144.026
+      }
+    },
+    "same_legal_local_head_slots": 3651,
+    "same_legal_local_head_choice": {
+      "shared": {
+        "local": 2875,
+        "idle": 463,
+        "remote": 313
+      },
+      "dual": {
+        "local": 2654,
+        "idle": 485,
+        "remote": 512
+      }
+    }
+  },
+  "task_metrics_sha256": "eb96dc6a6fd95b0d31e0e83046e050c578ab5d72c6582b2709507b66b60cd8c9"
+}

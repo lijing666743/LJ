@@ -1,0 +1,315 @@
+{
+  "scope": "Exploratory input coverage only, no policy predictions",
+  "source_sha256": "c7c7176bc53ddf9dca6a243b42afe88ea281d6ac18e0edef11ab9c4e06bd8765",
+  "probe_protocol_sha256": "8206d1caeaecfc897719b3c98b95895b7aa16cc59e0cd376717355f571ed6eb7",
+  "episode_ids": [
+    3,
+    10,
+    17,
+    24,
+    31,
+    38,
+    45,
+    52,
+    59,
+    66,
+    73,
+    78
+  ],
+  "sources": {
+    "D": {
+      "checkpoint_sha256": "d9cba9929cc4474f9b4e2b72489571aaa42e5daa75e385ab2d385c7e1ae8a6d6",
+      "episodes": {
+        "3": {
+          "eligible_route_decisions": 251,
+          "legal_remote_available": 229,
+          "valid_local_and_some_valid_remote": 225,
+          "at_least_two_valid_destinations": 225,
+          "mixed_margin_signs": 59,
+          "mixed_with_more_than_three_slots": 59,
+          "only_observed_nonnegative": 31,
+          "only_observed_negative": 161,
+          "no_valid_estimate": 0
+        },
+        "10": {
+          "eligible_route_decisions": 355,
+          "legal_remote_available": 251,
+          "valid_local_and_some_valid_remote": 237,
+          "at_least_two_valid_destinations": 237,
+          "mixed_margin_signs": 5,
+          "mixed_with_more_than_three_slots": 5,
+          "only_observed_nonnegative": 64,
+          "only_observed_negative": 286,
+          "no_valid_estimate": 0
+        },
+        "17": {
+          "eligible_route_decisions": 294,
+          "legal_remote_available": 116,
+          "valid_local_and_some_valid_remote": 114,
+          "at_least_two_valid_destinations": 114,
+          "mixed_margin_signs": 69,
+          "mixed_with_more_than_three_slots": 69,
+          "only_observed_nonnegative": 25,
+          "only_observed_negative": 200,
+          "no_valid_estimate": 0
+        },
+        "24": {
+          "eligible_route_decisions": 269,
+          "legal_remote_available": 269,
+          "valid_local_and_some_valid_remote": 261,
+          "at_least_two_valid_destinations": 261,
+          "mixed_margin_signs": 72,
+          "mixed_with_more_than_three_slots": 72,
+          "only_observed_nonnegative": 17,
+          "only_observed_negative": 180,
+          "no_valid_estimate": 0
+        },
+        "31": {
+          "eligible_route_decisions": 256,
+          "legal_remote_available": 167,
+          "valid_local_and_some_valid_remote": 161,
+          "at_least_two_valid_destinations": 161,
+          "mixed_margin_signs": 74,
+          "mixed_with_more_than_three_slots": 74,
+          "only_observed_nonnegative": 27,
+          "only_observed_negative": 155,
+          "no_valid_estimate": 0
+        },
+        "38": {
+          "eligible_route_decisions": 259,
+          "legal_remote_available": 259,
+          "valid_local_and_some_valid_remote": 253,
+          "at_least_two_valid_destinations": 253,
+          "mixed_margin_signs": 72,
+          "mixed_with_more_than_three_slots": 72,
+          "only_observed_nonnegative": 16,
+          "only_observed_negative": 171,
+          "no_valid_estimate": 0
+        },
+        "45": {
+          "eligible_route_decisions": 265,
+          "legal_remote_available": 265,
+          "valid_local_and_some_valid_remote": 255,
+          "at_least_two_valid_destinations": 255,
+          "mixed_margin_signs": 57,
+          "mixed_with_more_than_three_slots": 57,
+          "only_observed_nonnegative": 33,
+          "only_observed_negative": 175,
+          "no_valid_estimate": 0
+        },
+        "52": {
+          "eligible_route_decisions": 218,
+          "legal_remote_available": 54,
+          "valid_local_and_some_valid_remote": 37,
+          "at_least_two_valid_destinations": 37,
+          "mixed_margin_signs": 13,
+          "mixed_with_more_than_three_slots": 13,
+          "only_observed_nonnegative": 58,
+          "only_observed_negative": 147,
+          "no_valid_estimate": 0
+        },
+        "59": {
+          "eligible_route_decisions": 183,
+          "legal_remote_available": 183,
+          "valid_local_and_some_valid_remote": 178,
+          "at_least_two_valid_destinations": 178,
+          "mixed_margin_signs": 97,
+          "mixed_with_more_than_three_slots": 97,
+          "only_observed_nonnegative": 17,
+          "only_observed_negative": 69,
+          "no_valid_estimate": 0
+        },
+        "66": {
+          "eligible_route_decisions": 280,
+          "legal_remote_available": 274,
+          "valid_local_and_some_valid_remote": 266,
+          "at_least_two_valid_destinations": 266,
+          "mixed_margin_signs": 39,
+          "mixed_with_more_than_three_slots": 39,
+          "only_observed_nonnegative": 16,
+          "only_observed_negative": 225,
+          "no_valid_estimate": 0
+        },
+        "73": {
+          "eligible_route_decisions": 206,
+          "legal_remote_available": 178,
+          "valid_local_and_some_valid_remote": 173,
+          "at_least_two_valid_destinations": 173,
+          "mixed_margin_signs": 55,
+          "mixed_with_more_than_three_slots": 55,
+          "only_observed_nonnegative": 29,
+          "only_observed_negative": 122,
+          "no_valid_estimate": 0
+        },
+        "78": {
+          "eligible_route_decisions": 179,
+          "legal_remote_available": 129,
+          "valid_local_and_some_valid_remote": 122,
+          "at_least_two_valid_destinations": 122,
+          "mixed_margin_signs": 64,
+          "mixed_with_more_than_three_slots": 64,
+          "only_observed_nonnegative": 34,
+          "only_observed_negative": 81,
+          "no_valid_estimate": 0
+        }
+      },
+      "counts": {
+        "eligible_route_decisions": 3015,
+        "legal_remote_available": 2374,
+        "valid_local_and_some_valid_remote": 2282,
+        "at_least_two_valid_destinations": 2282,
+        "mixed_margin_signs": 676,
+        "mixed_with_more_than_three_slots": 676,
+        "only_observed_nonnegative": 367,
+        "only_observed_negative": 1972
+      }
+    },
+    "D-Shared": {
+      "checkpoint_sha256": "1081dc897af8f383939630c2448d31e19753da5eae031a6a31f7e8f01d69fbba",
+      "episodes": {
+        "3": {
+          "eligible_route_decisions": 245,
+          "legal_remote_available": 215,
+          "valid_local_and_some_valid_remote": 208,
+          "at_least_two_valid_destinations": 208,
+          "mixed_margin_signs": 73,
+          "mixed_with_more_than_three_slots": 73,
+          "only_observed_nonnegative": 41,
+          "only_observed_negative": 131,
+          "no_valid_estimate": 0
+        },
+        "10": {
+          "eligible_route_decisions": 364,
+          "legal_remote_available": 263,
+          "valid_local_and_some_valid_remote": 254,
+          "at_least_two_valid_destinations": 254,
+          "mixed_margin_signs": 3,
+          "mixed_with_more_than_three_slots": 3,
+          "only_observed_nonnegative": 53,
+          "only_observed_negative": 308,
+          "no_valid_estimate": 0
+        },
+        "17": {
+          "eligible_route_decisions": 404,
+          "legal_remote_available": 127,
+          "valid_local_and_some_valid_remote": 124,
+          "at_least_two_valid_destinations": 124,
+          "mixed_margin_signs": 75,
+          "mixed_with_more_than_three_slots": 75,
+          "only_observed_nonnegative": 22,
+          "only_observed_negative": 307,
+          "no_valid_estimate": 0
+        },
+        "24": {
+          "eligible_route_decisions": 234,
+          "legal_remote_available": 234,
+          "valid_local_and_some_valid_remote": 227,
+          "at_least_two_valid_destinations": 227,
+          "mixed_margin_signs": 70,
+          "mixed_with_more_than_three_slots": 70,
+          "only_observed_nonnegative": 14,
+          "only_observed_negative": 150,
+          "no_valid_estimate": 0
+        },
+        "31": {
+          "eligible_route_decisions": 283,
+          "legal_remote_available": 177,
+          "valid_local_and_some_valid_remote": 169,
+          "at_least_two_valid_destinations": 169,
+          "mixed_margin_signs": 86,
+          "mixed_with_more_than_three_slots": 86,
+          "only_observed_nonnegative": 25,
+          "only_observed_negative": 172,
+          "no_valid_estimate": 0
+        },
+        "38": {
+          "eligible_route_decisions": 283,
+          "legal_remote_available": 283,
+          "valid_local_and_some_valid_remote": 279,
+          "at_least_two_valid_destinations": 279,
+          "mixed_margin_signs": 61,
+          "mixed_with_more_than_three_slots": 61,
+          "only_observed_nonnegative": 12,
+          "only_observed_negative": 210,
+          "no_valid_estimate": 0
+        },
+        "45": {
+          "eligible_route_decisions": 286,
+          "legal_remote_available": 286,
+          "valid_local_and_some_valid_remote": 277,
+          "at_least_two_valid_destinations": 277,
+          "mixed_margin_signs": 61,
+          "mixed_with_more_than_three_slots": 61,
+          "only_observed_nonnegative": 36,
+          "only_observed_negative": 189,
+          "no_valid_estimate": 0
+        },
+        "52": {
+          "eligible_route_decisions": 392,
+          "legal_remote_available": 52,
+          "valid_local_and_some_valid_remote": 47,
+          "at_least_two_valid_destinations": 47,
+          "mixed_margin_signs": 11,
+          "mixed_with_more_than_three_slots": 11,
+          "only_observed_nonnegative": 62,
+          "only_observed_negative": 319,
+          "no_valid_estimate": 0
+        },
+        "59": {
+          "eligible_route_decisions": 174,
+          "legal_remote_available": 174,
+          "valid_local_and_some_valid_remote": 168,
+          "at_least_two_valid_destinations": 168,
+          "mixed_margin_signs": 88,
+          "mixed_with_more_than_three_slots": 88,
+          "only_observed_nonnegative": 17,
+          "only_observed_negative": 69,
+          "no_valid_estimate": 0
+        },
+        "66": {
+          "eligible_route_decisions": 200,
+          "legal_remote_available": 194,
+          "valid_local_and_some_valid_remote": 191,
+          "at_least_two_valid_destinations": 191,
+          "mixed_margin_signs": 36,
+          "mixed_with_more_than_three_slots": 36,
+          "only_observed_nonnegative": 11,
+          "only_observed_negative": 153,
+          "no_valid_estimate": 0
+        },
+        "73": {
+          "eligible_route_decisions": 265,
+          "legal_remote_available": 236,
+          "valid_local_and_some_valid_remote": 184,
+          "at_least_two_valid_destinations": 184,
+          "mixed_margin_signs": 56,
+          "mixed_with_more_than_three_slots": 56,
+          "only_observed_nonnegative": 53,
+          "only_observed_negative": 156,
+          "no_valid_estimate": 0
+        },
+        "78": {
+          "eligible_route_decisions": 226,
+          "legal_remote_available": 138,
+          "valid_local_and_some_valid_remote": 121,
+          "at_least_two_valid_destinations": 121,
+          "mixed_margin_signs": 70,
+          "mixed_with_more_than_three_slots": 70,
+          "only_observed_nonnegative": 40,
+          "only_observed_negative": 116,
+          "no_valid_estimate": 0
+        }
+      },
+      "counts": {
+        "eligible_route_decisions": 3356,
+        "legal_remote_available": 2379,
+        "valid_local_and_some_valid_remote": 2249,
+        "at_least_two_valid_destinations": 2249,
+        "mixed_margin_signs": 690,
+        "mixed_with_more_than_three_slots": 690,
+        "only_observed_nonnegative": 386,
+        "only_observed_negative": 2280
+      }
+    }
+  }
+}

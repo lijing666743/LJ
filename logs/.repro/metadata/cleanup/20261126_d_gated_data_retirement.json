@@ -1,0 +1,381 @@
+{
+  "status": "PASS",
+  "date_asia_shanghai": "2026-11-26",
+  "model": "D-Gated",
+  "run_key": "d_gated_seed42",
+  "scope_zh": "仅永久删除双路径单向可学习门控交叉残差的独占配置、数据、验收和检查点。",
+  "deleted_file_count": 54,
+  "deleted_checkpoint_count": 10,
+  "deleted_file_bytes": 6941952857.0,
+  "free_disk_delta_bytes": 6942044160,
+  "files": [
+    {
+      "path": "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a_metrics.csv",
+      "bytes": 16600,
+      "modified_utc_ticks": "639306467018270318",
+      "sha256": "52ce42ac194c751f7b6dff20ced3d357f22189f6d437e8a3dda71f1389cf7a5d"
+    },
+    {
+      "path": "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a_metrics.csv",
+      "bytes": 24780,
+      "modified_utc_ticks": "639306590657931322",
+      "sha256": "10db47ce743683f3f6ea9631ac2539e49cc6da8c17dedfd75986652b61e72385"
+    },
+    {
+      "path": "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a_metrics.csv",
+      "bytes": 32969,
+      "modified_utc_ticks": "639306706923089059",
+      "sha256": "73debde524e1c7d39caa687c0a83b7afd511ec56ed2f0fd7207460417e8e9768"
+    },
+    {
+      "path": "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a_metrics.csv",
+      "bytes": 41239,
+      "modified_utc_ticks": "639306838930175092",
+      "sha256": "300df213deda273e7671443b09e3972286f2492445accf49acae72d9b39f4294"
+    },
+    {
+      "path": "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a_metrics.csv",
+      "bytes": 8496,
+      "modified_utc_ticks": "639306371908533179",
+      "sha256": "67d5477cab6efd3a311e432493a962f6a6aa80a4b69fd75e9e118edba50723cf"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/16k/resume_check.json",
+      "bytes": 313,
+      "modified_utc_ticks": "639306372912209920",
+      "sha256": "09fcb772df37586449518e01be2db6af62c086d4081f9b0577afb38742fed90b"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/16k/validation.json",
+      "bytes": 3651,
+      "modified_utc_ticks": "639306467810532800",
+      "sha256": "919ff70130089fefa9310f6fc7059f88fef7983661d8662e53d13aeffdb042da"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/24k/resume_check.json",
+      "bytes": 314,
+      "modified_utc_ticks": "639306470084948936",
+      "sha256": "bc2b51e916ac0fe518c08d23b118524bf79a0bf79ca0732c0be13c2d589dfc86"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/24k/validation.json",
+      "bytes": 3656,
+      "modified_utc_ticks": "639306591852388716",
+      "sha256": "040cdfffd870bb155fecd857b5c7d702c2b7066dacc63cf28c302bb889541b05"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/32k/resume_check.json",
+      "bytes": 314,
+      "modified_utc_ticks": "639306594688193746",
+      "sha256": "b93d522830695f2ff488af6cf1ffb33cf6adc60a8835cd0c1d1c84e91a65b624"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/32k/validation.json",
+      "bytes": 3690,
+      "modified_utc_ticks": "639306707950960250",
+      "sha256": "35637d37027dfe7e898cc9140b5af3916d69cd3b14c95860cbba76d56e62d057"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/40k/resume_check.json",
+      "bytes": 314,
+      "modified_utc_ticks": "639306710826524079",
+      "sha256": "0374dec2d4121c2391868d0e29bce4d7100c90c2377348d07db54276a52c9bfd"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/40k/validation.json",
+      "bytes": 3667,
+      "modified_utc_ticks": "639306840623919407",
+      "sha256": "ca451cfca4cdbca07dc142b9c579d7ddee0df0b6061211ca74eb6c3ab7a9a3cf"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/campaign_20261118/gated/8k/validation.json",
+      "bytes": 3646,
+      "modified_utc_ticks": "639306372124187067",
+      "sha256": "67eec7154404f9a410541a27db302b7caf2744b711fdef8dd394b64609e7d352"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a/aggregate_metrics.json",
+      "bytes": 426939,
+      "modified_utc_ticks": "639306467018246295",
+      "sha256": "1ba277803c4b2a2d1dbd58fbc446c77c7115d5a0b34414c9925b109ab26d2081"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a/checkpoints/final.pt",
+      "bytes": 514975687,
+      "modified_utc_ticks": "639306467006346542",
+      "sha256": "9bb75e26b1976d29323868117ad2944bd1358184788eccfd22825edd4a1d47e8"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a/checkpoints/step_012000.pt",
+      "bytes": 392849735,
+      "modified_utc_ticks": "639306419411953754",
+      "sha256": "83c2211d946a1adfffeaf78c2c26e4bcb430309e3cc0baa43e5289aea3a21f9c"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a/config_snapshot.yaml",
+      "bytes": 11908,
+      "modified_utc_ticks": "639306467018201203",
+      "sha256": "b8ffec8c65e7ebe31a3ec6e2e9c67ae064204da1b58f88db8521312ef7f959ed"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a/raw_metrics.jsonl",
+      "bytes": 36729,
+      "modified_utc_ticks": "639306467018226163",
+      "sha256": "62aed4fe3f786df40556eedf03d68f1d4753d506a53a64b86a2fe3b9ec76849b"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a/aggregate_metrics.json",
+      "bytes": 646513,
+      "modified_utc_ticks": "639306590657889804",
+      "sha256": "0f6b084de5b98acda9f4a6023b486199d283a867749e75f5fab07f8a3584db5d"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a/checkpoints/final.pt",
+      "bytes": 756571591,
+      "modified_utc_ticks": "639306590637677543",
+      "sha256": "7ed632724760ebc5c76758f4631dfa12ef7a01b7e6777f826a1064367debf304"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a/checkpoints/step_020000.pt",
+      "bytes": 635905159,
+      "modified_utc_ticks": "639306529394888316",
+      "sha256": "7e48cdf5c0246e0c8b2eb384b698ee1d009179710796760e1c71a6664b546579"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a/config_snapshot.yaml",
+      "bytes": 11908,
+      "modified_utc_ticks": "639306590657833558",
+      "sha256": "25ea1474652f91d7c2cde2015a158fa183983efd712876932f81d60a28537f2a"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a/raw_metrics.jsonl",
+      "bytes": 55213,
+      "modified_utc_ticks": "639306590657862116",
+      "sha256": "ccd712d2e291cdc668c6219bef0475d7419862b4f77b42b040c5b49680d0fc39"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a/aggregate_metrics.json",
+      "bytes": 866083,
+      "modified_utc_ticks": "639306706923051021",
+      "sha256": "d1d9b3d383965b3886bebad47fc0633b6a9559f225b545b5c0f62750fa1da706"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a/checkpoints/final.pt",
+      "bytes": 995349959,
+      "modified_utc_ticks": "639306706909387125",
+      "sha256": "71d0ab508fdc3491fe5c0ef60d0c546b7c4a358b61b1d02be8f784662b9a90d1"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a/checkpoints/step_028000.pt",
+      "bytes": 876718791,
+      "modified_utc_ticks": "639306658038218062",
+      "sha256": "f290c492a4b0cc40ab2aaf8d9f4fb142a91dce68daf7da49ca5f9e7cbba02804"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a/config_snapshot.yaml",
+      "bytes": 11908,
+      "modified_utc_ticks": "639306706922991976",
+      "sha256": "a17a78fb8c137e192d0b39726a54fbe083bb33d5c9a0a6dee1af897016be4969"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a/raw_metrics.jsonl",
+      "bytes": 73706,
+      "modified_utc_ticks": "639306706923018168",
+      "sha256": "7571acf78f6fbd7f83e819ff02605368b671fbb974e06dc2ff2b0da2ca00e7b2"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a/aggregate_metrics.json",
+      "bytes": 1086034,
+      "modified_utc_ticks": "639306838930140534",
+      "sha256": "54335a022339c73c55ab50594bb767fea8be2b2c39313b907c19f6ef748565bc"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a/checkpoints/final.pt",
+      "bytes": 1232286087,
+      "modified_utc_ticks": "639306838919608090",
+      "sha256": "e1724f56bb40e5400f5635ab930dec352245ba3f1ec0b62d27a9fde7b0c4ad97"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a/checkpoints/step_036000.pt",
+      "bytes": 1113539015,
+      "modified_utc_ticks": "639306774853632343",
+      "sha256": "b0c0ed8a7d1fb0437d9a25aa2ffa638d02dbccd4cf07a2ebb79c38fbcb42e986"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a/config_snapshot.yaml",
+      "bytes": 11908,
+      "modified_utc_ticks": "639306838930090050",
+      "sha256": "b7917afa91bcedafcd720bba926bb57d12b39a6f4742ff20b9f555bd7623b00e"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a/raw_metrics.jsonl",
+      "bytes": 92280,
+      "modified_utc_ticks": "639306838930105300",
+      "sha256": "4ea17e42c1ca708170e15c2a38e417fa4b31a87b85db5cffceda93e9e4c536c1"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a/aggregate_metrics.json",
+      "bytes": 207360,
+      "modified_utc_ticks": "639306371908477589",
+      "sha256": "cb131b529c59affde9b0371c492f7be810a5c665fc178b5eb11da91c38914d9c"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a/checkpoints/final.pt",
+      "bytes": 270535815,
+      "modified_utc_ticks": "639306371898369256",
+      "sha256": "f979b83b43ddb27e6fda9422ca1138665370036e37252b1d5daa11cb06861663"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a/checkpoints/step_004000.pt",
+      "bytes": 148634272,
+      "modified_utc_ticks": "639306330731040049",
+      "sha256": "43aa083eaa3dbdeb0b89c0bceed8520ca6fc2423589b80a31638e33bff49519d"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a/config_snapshot.yaml",
+      "bytes": 11900,
+      "modified_utc_ticks": "639306371908431848",
+      "sha256": "86141b3713a0559ee2930473252c449b6e1938db7b512697efd9c11c4358744f"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a/raw_metrics.jsonl",
+      "bytes": 18321,
+      "modified_utc_ticks": "639306371908455604",
+      "sha256": "1044ccbca37dd045cdf77a11a341d1698218493ac2261784ccb18a7a61d213e7"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/development20/qmix-eval__f4daa5dc4b14a1ab/aggregate_metrics.json",
+      "bytes": 4624,
+      "modified_utc_ticks": "639306858500729079",
+      "sha256": "0c20ad1074941856d7f12c381e52fea05e8e46a63ea37d1ae24478716deb6a63"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/development20/qmix-eval__f4daa5dc4b14a1ab/episode_metrics.jsonl",
+      "bytes": 713435,
+      "modified_utc_ticks": "639306858500761653",
+      "sha256": "1da118205dcb7ff2d831e27b2958eb0e933d6bbfca8654b8e7b399eb81520b60"
+    },
+    {
+      "path": "logs/ablations/d-main-to-route/gated/seed42/development20/qmix-eval__f4daa5dc4b14a1ab/evaluation_manifest.json",
+      "bytes": 4733,
+      "modified_utc_ticks": "639306858500694618",
+      "sha256": "2c8fbcd10a7292018c2631bdcb841e883c94198f552e162026d08b93afb943eb"
+    },
+    {
+      "path": "logs/config_d_gated_seed42_40k.json",
+      "bytes": 11908,
+      "modified_utc_ticks": "639309965431322618",
+      "sha256": "b7917afa91bcedafcd720bba926bb57d12b39a6f4742ff20b9f555bd7623b00e"
+    },
+    {
+      "path": "logs/config_d_main_to_route_gated_seed42_40k.json",
+      "bytes": 10681,
+      "modified_utc_ticks": "639310015575319267",
+      "sha256": "54297e7ea6d51e0b955d00e4370feb637d5d731e502afa8699cf0b7e3ee3debb"
+    },
+    {
+      "path": "logs/cross_residual__d-main-to-route__campaign_20261118__gated__16k__resume_check.json",
+      "bytes": 313,
+      "modified_utc_ticks": "639310002260562769",
+      "sha256": "09fcb772df37586449518e01be2db6af62c086d4081f9b0577afb38742fed90b"
+    },
+    {
+      "path": "logs/cross_residual__d-main-to-route__campaign_20261118__gated__24k__resume_check.json",
+      "bytes": 314,
+      "modified_utc_ticks": "639310002260576780",
+      "sha256": "bc2b51e916ac0fe518c08d23b118524bf79a0bf79ca0732c0be13c2d589dfc86"
+    },
+    {
+      "path": "logs/cross_residual__d-main-to-route__campaign_20261118__gated__32k__resume_check.json",
+      "bytes": 314,
+      "modified_utc_ticks": "639310002260576780",
+      "sha256": "b93d522830695f2ff488af6cf1ffb33cf6adc60a8835cd0c1d1c84e91a65b624"
+    },
+    {
+      "path": "logs/cross_residual__d-main-to-route__campaign_20261118__gated__40k__resume_check.json",
+      "bytes": 314,
+      "modified_utc_ticks": "639310002260591807",
+      "sha256": "0374dec2d4121c2391868d0e29bce4d7100c90c2377348d07db54276a52c9bfd"
+    },
+    {
+      "path": "logs/d_main_to_route_gated_seed42_16k_training.csv",
+      "bytes": 16600,
+      "modified_utc_ticks": "639310015571937713",
+      "sha256": "52ce42ac194c751f7b6dff20ced3d357f22189f6d437e8a3dda71f1389cf7a5d"
+    },
+    {
+      "path": "logs/d_main_to_route_gated_seed42_24k_training.csv",
+      "bytes": 24780,
+      "modified_utc_ticks": "639310015571953161",
+      "sha256": "10db47ce743683f3f6ea9631ac2539e49cc6da8c17dedfd75986652b61e72385"
+    },
+    {
+      "path": "logs/d_main_to_route_gated_seed42_32k_training.csv",
+      "bytes": 32969,
+      "modified_utc_ticks": "639310015571974093",
+      "sha256": "73debde524e1c7d39caa687c0a83b7afd511ec56ed2f0fd7207460417e8e9768"
+    },
+    {
+      "path": "logs/d_main_to_route_gated_seed42_8k_training.csv",
+      "bytes": 8496,
+      "modified_utc_ticks": "639310015572010514",
+      "sha256": "67d5477cab6efd3a311e432493a962f6a6aa80a4b69fd75e9e118edba50723cf"
+    },
+    {
+      "path": "logs/train_d_gated_seed42_40k_validation.json",
+      "bytes": 3667,
+      "modified_utc_ticks": "639309950825894759",
+      "sha256": "ca451cfca4cdbca07dc142b9c579d7ddee0df0b6061211ca74eb6c3ab7a9a3cf"
+    },
+    {
+      "path": "logs/train_d_gated_seed42_40k.csv",
+      "bytes": 41239,
+      "modified_utc_ticks": "639309952063428669",
+      "sha256": "300df213deda273e7671443b09e3972286f2492445accf49acae72d9b39f4294"
+    }
+  ],
+  "removed_empty_directories": [
+    "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a/checkpoints",
+    "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a/checkpoints",
+    "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a/checkpoints",
+    "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a/checkpoints",
+    "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a/checkpoints",
+    "logs/ablations/d-main-to-route/gated/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-608bf2aacd16__git-eb1140cefc4a",
+    "logs/ablations/d-main-to-route/gated/seed42/32k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-3d472d4875f5__git-eb1140cefc4a",
+    "logs/ablations/d-main-to-route/gated/seed42/16k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-206ce06c4001__git-eb1140cefc4a",
+    "logs/ablations/d-main-to-route/gated/seed42/24k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-9a08fb24aacf__git-eb1140cefc4a",
+    "logs/ablations/d-main-to-route/gated/seed42/8k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-25ac63f5210b__git-eb1140cefc4a",
+    "logs/ablations/d-main-to-route/gated/seed42/development20/qmix-eval__f4daa5dc4b14a1ab",
+    "logs/ablations/d-main-to-route/gated/seed42/development20",
+    "logs/ablations/d-main-to-route/gated/seed42/40k",
+    "logs/ablations/d-main-to-route/gated/seed42/32k",
+    "logs/ablations/d-main-to-route/gated/seed42/24k",
+    "logs/ablations/d-main-to-route/gated/seed42/16k",
+    "logs/ablations/d-main-to-route/gated/seed42/8k",
+    "logs/ablations/d-main-to-route/gated/seed42",
+    "logs/ablations/d-main-to-route/gated",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/16k",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/24k",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/32k",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/40k",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42/8k",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated/seed42",
+    "logs/.repro/dashboard_logs/ablations/d-main-to-route/gated",
+    "logs/ablations/d-main-to-route/campaign_20261118/gated/16k",
+    "logs/ablations/d-main-to-route/campaign_20261118/gated/24k",
+    "logs/ablations/d-main-to-route/campaign_20261118/gated/32k",
+    "logs/ablations/d-main-to-route/campaign_20261118/gated/40k",
+    "logs/ablations/d-main-to-route/campaign_20261118/gated/8k",
+    "logs/ablations/d-main-to-route/campaign_20261118/gated"
+  ],
+  "retained_shared_sha256": {
+    "logs/residual_unidirectional_scenes.csv": "12578adca7c629af1b22c5dcc26e01d6691f40ee904cfa36690cd5c0660dc660",
+    "logs/residual_unidirectional_validation.json": "fb01ce1c89804cba26b3773508aa5360c701d3f238dc31b14638a0b230593f3a",
+    "logs/residual_bidirectional_scenes.csv": "8acc0a1984ca81e3040491fabfd9f32937e7dc9694b714d5317de021805c739b",
+    "logs/residual_bidirectional_validation.json": "1090e6b750f3796f65ff96dcdf91df7940ede906ff7eaeba2d9c5d710e05711b",
+    "logs/baselines_20scenes_per_scene.csv": "0659b6f047c62c40b82bc90836f7679d3a96c2660ca6a18bd46dd2ac48fef7e9",
+    "logs/config_b_shared_graph_dual_gru_seed42_40k_20261126.json": "ea6b074b5241d0592d90b6890c19348de6594b53087b4191867f8fb287dffd62",
+    "logs/ablations/d-bifixed/v1/runtime/experiments/ablations/d-main-to-route/d-main-to-route-gated-seed42-40k.json": "54297e7ea6d51e0b955d00e4370feb637d5d731e502afa8699cf0b7e3ee3debb"
+  },
+  "errors": []
+}

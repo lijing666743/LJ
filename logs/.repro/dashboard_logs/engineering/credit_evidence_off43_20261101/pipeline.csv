@@ -1,0 +1,3 @@
+variant,evaluation_scenes,generated,completed,expired,truncated,completion_ratio,total_energy_j,energy_per_completed_task_j,completed_task_weighted_e2e_delay_s
+engineering-off43-cpu,1,12,0,4,8,0.0,0.061100628866703074,,
+engineering-off43-cuda,1,12,1,3,8,0.08333333333333333,0.06817086630187372,0.06817086630187372,0.34

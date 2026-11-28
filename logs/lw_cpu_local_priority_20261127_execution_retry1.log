@@ -1,0 +1,135 @@
+Verified LW seed42 40k, ten archived scenarios, and four absent output paths
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 102/185 on time, baseline 102, changed 0 CPU choices
+2026112001 treated 103/190 on time, baseline 103, changed 0 CPU choices
+2026112002 treated 100/187 on time, baseline 100, changed 0 CPU choices
+2026112003 treated 96/181 on time, baseline 96, changed 0 CPU choices
+2026112004 treated 110/176 on time, baseline 110, changed 0 CPU choices
+2026112005 treated 106/170 on time, baseline 106, changed 0 CPU choices
+2026112006 treated 125/207 on time, baseline 125, changed 0 CPU choices
+2026112007 treated 110/216 on time, baseline 110, changed 0 CPU choices
+2026112008 treated 116/191 on time, baseline 116, changed 0 CPU choices
+2026112009 treated 98/149 on time, baseline 98, changed 0 CPU choices
+{
+  "status": "PASS",
+  "checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+  "actor_sha256": "edb11c670c2c17b124fc0dc8c9b08c97364a37e34f529361c2eff4e8e4c63946",
+  "evaluation_source_sha256": "0a7ba47605f6097220577c53aaa98a0f1376462cb1051a6d03dc454898224dcf",
+  "source_config_hash": "6c664094055973daa5298291a3388ec45cf9233cbda036bd93ab67d2471663e7",
+  "baseline_raw_sha256": "56fb824b92ad51adf74682e9de8445f1b58054fafac15ee66f5213242684215c",
+  "training_seed": 42,
+  "source_training_steps": 40000,
+  "evaluation_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "new_control_episodes": 1,
+  "reused_control_episodes": 10,
+  "new_treatment_episodes": 10,
+  "paired_tasks": 1852,
+  "training_updates": 0,
+  "exploration": false,
+  "last_slots": 3,
+  "legal_cpu_q_span_bonus_fraction": 0.05,
+  "capacity_screen": "original best legal positive local frequency with uninterrupted service",
+  "bootstrap_seed": 20261119,
+  "bootstrap_samples": 10000,
+  "baseline": {
+    "generated": 1852,
+    "completed": 1066,
+    "expired": 679,
+    "truncated": 107,
+    "completion_ratio": 0.5755939524838013,
+    "energy_per_completed_task_j": 0.4677532809431438,
+    "completed_task_weighted_e2e_delay_s": 0.38831144465290807,
+    "expiration_ratio": 0.3666306695464363,
+    "truncation_ratio": 0.05777537796976242,
+    "total_energy_j": 498.62499748539125
+  },
+  "priority": {
+    "generated": 1852,
+    "completed": 1066,
+    "expired": 679,
+    "truncated": 107,
+    "completion_ratio": 0.5755939524838013,
+    "energy_per_completed_task_j": 0.4677532809431438,
+    "completed_task_weighted_e2e_delay_s": 0.38831144465290807,
+    "expiration_ratio": 0.3666306695464363,
+    "truncation_ratio": 0.05777537796976242,
+    "total_energy_j": 498.62499748539125
+  },
+  "changed_from": {},
+  "cpu_priority_counts": {
+    "changed": 0,
+    "outside_bonus": 11,
+    "capacity_screened": 701
+  },
+  "completed_delta": 0,
+  "completion_rate_delta_pp": 0.0,
+  "paired_interval_95_pp": [
+    0.0,
+    0.0
+  ],
+  "scene_win_tie_loss": [
+    0,
+    10,
+    0
+  ],
+  "task_deadline_groups": {
+    "51_plus": {
+      "generated": 421,
+      "baseline_completed": 213,
+      "priority_completed": 213
+    },
+    "21_to_50": {
+      "generated": 992,
+      "baseline_completed": 552,
+      "priority_completed": 552
+    },
+    "1_to_20": {
+      "generated": 439,
+      "baseline_completed": 301,
+      "priority_completed": 301
+    }
+  },
+  "location_and_outcome_counts": {
+    "baseline_completed": 1066,
+    "baseline_local_completed": 668,
+    "baseline_remote_completed": 398,
+    "baseline_unbound_completed": 0,
+    "baseline_expired": 679,
+    "baseline_local_expired": 384,
+    "baseline_remote_expired": 292,
+    "baseline_unbound_expired": 3,
+    "baseline_truncated": 107,
+    "baseline_local_truncated": 60,
+    "baseline_remote_truncated": 43,
+    "baseline_unbound_truncated": 4,
+    "priority_completed": 1066,
+    "priority_local_completed": 668,
+    "priority_remote_completed": 398,
+    "priority_unbound_completed": 0,
+    "priority_expired": 679,
+    "priority_local_expired": 384,
+    "priority_remote_expired": 292,
+    "priority_unbound_expired": 3,
+    "priority_truncated": 107,
+    "priority_local_truncated": 60,
+    "priority_remote_truncated": 43,
+    "priority_unbound_truncated": 4
+  },
+  "sha256": {
+    "lw_cpu_local_priority_20261127_episodes.jsonl": "d7ad8f52266cfd8a9b8bfef30524baf9b5fcc73aebadecaba0856f53dda8b1d1",
+    "lw_cpu_local_priority_20261127_by_scene.csv": "ff58b8893068e993ea7f7b29e2077c42438edffeed5b7c77b20571f9a8f557c3",
+    "lw_cpu_local_priority_20261127_task_pairs.csv": "5f6bdfde9396565f2d75a005f59f0b00e1d3b1e7d1ef6dc345405736111c60ec"
+  }
+}
+

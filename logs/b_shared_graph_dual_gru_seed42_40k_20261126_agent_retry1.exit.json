@@ -1,0 +1,15 @@
+{
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-02e362444b93__git-eb1140cefc4a",
+  "supervisor_pid": 11856,
+  "launched_local": "2026-11-26T15:36:48.3962287+08:00",
+  "first_hourly_report_local": "2026-11-26T16:36:48.3962287+08:00",
+  "retry_reason": "Initial detached process exited before starting training; no training artifacts existed.",
+  "campaign_stdout": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_agent_retry1.stdout.log",
+  "campaign_stderr": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_agent_retry1.stderr.log",
+  "training_stdout": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_training.stdout.log",
+  "training_stderr": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_training.stderr.log",
+  "checkpoint": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__final.pt",
+  "metrics": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__raw_metrics.jsonl",
+  "ended_local": "2026-11-27T04:12:57.5030279+08:00",
+  "exit_code": 0
+}

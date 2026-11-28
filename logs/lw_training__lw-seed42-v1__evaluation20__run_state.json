@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "phase": "failed",
+  "pid": 14652,
+  "primary_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "additional_seeds": [
+    2026112010,
+    2026112011,
+    2026112012,
+    2026112013,
+    2026112014,
+    2026112015,
+    2026112016,
+    2026112017,
+    2026112018,
+    2026112019
+  ],
+  "scenes_per_condition": 20,
+  "conditions": [
+    "LW",
+    "B",
+    "L"
+  ],
+  "planned_total_episodes": 180,
+  "new_episodes_completed": 0,
+  "evaluation_episodes": 0,
+  "scheduled_at_utc": "2026-11-19T23:55:50.108170+00:00",
+  "last_observed_at_utc": "2026-11-20T01:36:50.227091+00:00",
+  "error": "Primary experiment ended in failed; see its run_state.json"
+}

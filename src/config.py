@@ -879,6 +879,11 @@ def compute_effective_route_entropy_schedule(
     )
 
 
+QMIX_FIXED_CROSS_BACKBONE = "dual_main_to_route_fixed_v1"
+QMIX_GATED_CROSS_BACKBONE = "dual_main_to_route_gated_v1"
+QMIX_CROSS_BACKBONE_MODES = (QMIX_FIXED_CROSS_BACKBONE, QMIX_GATED_CROSS_BACKBONE)
+
+
 @dataclass(frozen=True)
 class QMIXConfig:
     c_feature_backbone_mode: str = "dual_private_v1"
@@ -1251,15 +1256,15 @@ class RunConfig:
             raise ConfigError("action.cpu_frequency_levels must be (0.0, 0.25, 0.5, 1.0)")
         qmix_backbone = self.training.qmix.c_feature_backbone_mode
         if not isinstance(qmix_backbone, str) or qmix_backbone not in {
-            "dual_private_v1", "shared_single_v1"
+            "dual_private_v1", "shared_single_v1", *QMIX_CROSS_BACKBONE_MODES
         }:
             raise ConfigError("invalid training.qmix.c_feature_backbone_mode")
         # Fixed evaluation policies inherit the source configuration; this
         # architecture marker does not alter their environment or decisions.
-        if qmix_backbone == "shared_single_v1" and self.method_id not in {
+        if qmix_backbone != "dual_private_v1" and self.method_id not in {
             "c_feature_credit_qmix", "local_only", "random", "heuristic"
         }:
-            raise ConfigError("shared_single_v1 requires C-feature QMIX")
+            raise ConfigError(f"{qmix_backbone} requires C-feature QMIX")
         qmix_optimizer = self.training.qmix.c_feature_optimizer_mode
         if not isinstance(qmix_optimizer, str) or qmix_optimizer not in {
             "legacy_route_scaled_v1", "route_encoder_base_v1"

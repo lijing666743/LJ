@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "job_sha256": "f904915bdf71a57f02ba583e8a8efa8526bf5b2bf457b6fe40225948a11a51e2",
+  "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+  "summary": {
+    "generated": 135,
+    "completed": 105,
+    "expired": 17,
+    "truncated": 13,
+    "completion_ratio": 0.7777777777777778,
+    "total_energy_j": 49.354885201797785,
+    "energy_per_completed_task_j": 0.4700465257314075,
+    "completed_task_weighted_e2e_delay_s": 0.4043809523809524
+  },
+  "actual_executed_episodes": 1,
+  "network_updates": 0,
+  "training_calls": 0,
+  "artifacts_sha256": {
+    "D:\\My_project_li\\logs\\development_bridge\\20261104\\known\\D42\\episodes.jsonl": "4510da4db3f635540a45b77a213b84e2085b1beb1f8adc0a72a27ac4a24c1868",
+    "D:\\My_project_li\\logs\\development_bridge\\20261104\\known\\D42\\manifest.json": "4f999d9f056f9156f0e0121b13bd22ac543c20fe243e646c3ba99fe2a94b7020"
+  }
+}

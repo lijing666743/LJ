@@ -242,7 +242,7 @@ def audit_conditional_resume(context: ResumeContext) -> dict[str, Any]:
 
 def tool_identity() -> dict[str, Any]:
     root = Path(__file__).resolve().parents[2]
-    files = [Path(__file__), root / 'tools' / 'repair_route_sidecar_for_resume.py']
+    files = [Path(__file__), root / 'src' / 'maintenance' / 'repair_route_sidecar_for_resume.py']
     commit = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=root,
                             capture_output=True, text=True, check=True).stdout.strip()
     status = subprocess.run(['git', 'status', '--porcelain', '--', *map(str, files)],

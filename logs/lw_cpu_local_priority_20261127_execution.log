@@ -1,0 +1,15 @@
+Verified LW seed42 40k, ten archived scenarios, and four absent output paths
+Traceback (most recent call last):
+  File "D:\My_project_li\src\diagnostics\lw_cpu_local_priority.py", line 253, in <module>
+    if digest(checkpoint) != run["checkpoint_sha256"] or state_digest(runner.agent.state_dict()) != actor:
+    ^^^^^^
+  File "D:\My_project_li\src\diagnostics\lw_cpu_local_priority.py", line 223, in main
+    sys.path.insert(0, str(runtime))
+                    ^^^^^^^^^^^^^^^^
+  File "D:\My_project_li\src\diagnostics\lw_cpu_local_priority.py", line 83, in evaluate
+    events, counts = [], Counter()
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\My_project_li\src\diagnostics\lw_cpu_local_priority.py", line 83, in <genexpr>
+    events, counts = [], Counter()
+           ^^^^^^^^^^^^^^
+KeyError: 'tasks'

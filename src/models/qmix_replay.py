@@ -12,7 +12,7 @@ import numpy as np
 import torch
 from torch import Tensor
 
-from ..config import RunConfig
+from ..config import QMIX_CROSS_BACKBONE_MODES, RunConfig
 from ..env.actions import ActionProposal
 from ..env.observation import ActionMasks
 from .ca_gat_mappo import ActorTensorBatch
@@ -203,14 +203,21 @@ ROUTE_HEAD_PREFIX = "agent.backbone.action_heads.route."
 
 
 def optimizer_contract(config):
-    """Only the explicit LR ablation adds a new checkpoint contract.
-
-    Default checkpoint contracts and Adam groups retain their original shape.
-    No architecture, loss coefficient, or credit-routing decision changes here.
-    """
-    mode = config.training.qmix.c_feature_optimizer_mode
+    """Audit optimizer layout for explicit treatments while preserving legacy groups."""
+    qmix = config.training.qmix
+    mode = qmix.c_feature_optimizer_mode
     if mode == LEGACY_OPTIMIZER_MODE:
-        return None
+        if qmix.c_feature_backbone_mode not in QMIX_CROSS_BACKBONE_MODES:
+            return None
+        return {
+            "schema": "d_main_to_route_optimizer.v1",
+            "mode": mode,
+            "backbone_mode": qmix.c_feature_backbone_mode,
+            "base_lr": qmix.learning_rate,
+            "route_head_lr_scale": config.training.mappo.route_head_lr_scale,
+            "adapter_prefix": "agent.route_cross_residual.",
+            "group_order": ["base", "route_scaled"],
+        }
     if (mode != MATCHED_ROUTE_ENCODER_MODE or config.method_id != "c_feature_credit_qmix"
             or config.training.qmix.c_feature_backbone_mode != "dual_private_v1"):
         raise ValueError("Route encoder LR ablation requires dual-private C-feature QMIX")
@@ -268,10 +275,9 @@ class QMIXLearner:
         self.online = FactorizedQMIX(config).to(device)
         self.target = copy.deepcopy(self.online).requires_grad_(False).eval()
         parameters=[p for p in self.online.parameters() if p.requires_grad]
-        partition = optimizer_contract(config)
         if config.method_id=="c_feature_credit_qmix":
-            prefixes=tuple("agent.backbone."+prefix for prefix in self.online.agent.backbone.route_parameter_prefixes)
-            if partition is not None:
+            prefixes = tuple("agent." + prefix for prefix in self.online.agent.route_parameter_prefixes)
+            if config.training.qmix.c_feature_optimizer_mode == MATCHED_ROUTE_ENCODER_MODE:
                 # Only four private encoders move into the existing base group.
                 # Route scoring heads stay slow; model construction is untouched.
                 prefixes = (ROUTE_HEAD_PREFIX,)

@@ -1,0 +1,16 @@
+{
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-02e362444b93__git-eb1140cefc4a",
+  "condition": "B",
+  "training_seed": 42,
+  "training_environment_steps": 40000,
+  "supervisor_pid": 6232,
+  "launched_local": "2026-11-26T15:35:49.5282138+08:00",
+  "first_hourly_report_local": "2026-11-26T16:35:49.5282138+08:00",
+  "execution": "user_explicitly_delegated_background_training_evaluation_and_results",
+  "campaign_stdout": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_campaign.stdout.log",
+  "campaign_stderr": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_campaign.stderr.log",
+  "training_stdout": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_training.stdout.log",
+  "training_stderr": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_training.stderr.log",
+  "checkpoint": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__final.pt",
+  "metrics": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__raw_metrics.jsonl"
+}

@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "B_evaluation_seeds": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "new_frozen_episodes": 60,
+  "reused_original_episodes": 60,
+  "training_updates": 0,
+  "calibration_source": "all ten disjoint LW development scenes from the prior seed42 reference",
+  "per_training_seed": {
+    "42": {
+      "original": {
+        "generated": 2373,
+        "completed": 1784,
+        "expired": 454,
+        "truncated": 135,
+        "completion_ratio": 0.7517909818794775,
+        "energy_per_completed_task_j": 0.44528515075781205,
+        "completed_task_weighted_e2e_delay_s": 0.36566143497757847,
+        "expiration_ratio": 0.19131900547829753,
+        "truncation_ratio": 0.056890012642225034,
+        "total_energy_j": 794.3887089519367
+      },
+      "physical": {
+        "generated": 2373,
+        "completed": 1811,
+        "expired": 426,
+        "truncated": 136,
+        "completion_ratio": 0.7631689844079225,
+        "energy_per_completed_task_j": 0.44131705952369293,
+        "completed_task_weighted_e2e_delay_s": 0.3890668139149641,
+        "expiration_ratio": 0.179519595448799,
+        "truncation_ratio": 0.05731142014327855,
+        "total_energy_j": 799.2251947974079
+      },
+      "cpu_queue_changes": 1230,
+      "completed_delta": 27,
+      "completion_rate_delta_pp": 1.1378002528445006,
+      "paired_interval_95_pp": [
+        0.29410223208780367,
+        2.0764335265221727
+      ],
+      "scene_win_tie_loss": [
+        9,
+        7,
+        4
+      ],
+      "original_dual_reference_completed": 1709,
+      "physical_minus_unchanged_dual_completed": 102
+    },
+    "43": {
+      "original": {
+        "generated": 2373,
+        "completed": 1691,
+        "expired": 548,
+        "truncated": 134,
+        "completion_ratio": 0.7126000842815002,
+        "energy_per_completed_task_j": 0.4520824795975435,
+        "completed_task_weighted_e2e_delay_s": 0.3770668243642815,
+        "expiration_ratio": 0.23093131057732827,
+        "truncation_ratio": 0.05646860514117151,
+        "total_energy_j": 764.4714729994461
+      },
+      "physical": {
+        "generated": 2373,
+        "completed": 1740,
+        "expired": 497,
+        "truncated": 136,
+        "completion_ratio": 0.7332490518331226,
+        "energy_per_completed_task_j": 0.4454734361523851,
+        "completed_task_weighted_e2e_delay_s": 0.41358620689655173,
+        "expiration_ratio": 0.20943952802359883,
+        "truncation_ratio": 0.05731142014327855,
+        "total_energy_j": 775.1237789051501
+      },
+      "cpu_queue_changes": 1333,
+      "completed_delta": 49,
+      "completion_rate_delta_pp": 2.0648967551622417,
+      "paired_interval_95_pp": [
+        1.2225840842985556,
+        2.903359601824969
+      ],
+      "scene_win_tie_loss": [
+        15,
+        3,
+        2
+      ],
+      "original_dual_reference_completed": 1703,
+      "physical_minus_unchanged_dual_completed": 37
+    },
+    "44": {
+      "original": {
+        "generated": 2373,
+        "completed": 1672,
+        "expired": 570,
+        "truncated": 131,
+        "completion_ratio": 0.7045933417614834,
+        "energy_per_completed_task_j": 0.4283924471608353,
+        "completed_task_weighted_e2e_delay_s": 0.3846291866028708,
+        "expiration_ratio": 0.2402022756005057,
+        "truncation_ratio": 0.05520438263801096,
+        "total_energy_j": 716.2721716529167
+      },
+      "physical": {
+        "generated": 2373,
+        "completed": 1714,
+        "expired": 529,
+        "truncated": 130,
+        "completion_ratio": 0.7222924568057312,
+        "energy_per_completed_task_j": 0.4292788246511994,
+        "completed_task_weighted_e2e_delay_s": 0.41297549591598604,
+        "expiration_ratio": 0.22292456805731142,
+        "truncation_ratio": 0.054782975136957436,
+        "total_energy_j": 735.7839054521558
+      },
+      "cpu_queue_changes": 1358,
+      "completed_delta": 42,
+      "completion_rate_delta_pp": 1.7699115044247788,
+      "paired_interval_95_pp": [
+        0.7488739677229923,
+        2.985074626865672
+      ],
+      "scene_win_tie_loss": [
+        12,
+        6,
+        2
+      ],
+      "original_dual_reference_completed": 1721,
+      "physical_minus_unchanged_dual_completed": -7
+    }
+  },
+  "aggregate_contrast": {
+    "completed_delta": 118,
+    "mean_training_seed_completion_rate_delta_pp": 1.6575361708105072,
+    "seed_and_scene_resample_interval_95_pp": [
+      0.7536893482368752,
+      2.62297681849982
+    ]
+  },
+  "receipt_sha256": {
+    "b_shared_cpu_physical_transfer_20261127_seed42_validation.json": "f78fe3f28dca29f377f675293c99b1993f535c4a2ea35a1fe5527be5df4fa8cb",
+    "b_shared_cpu_physical_transfer_20261127_seed43_validation.json": "7d49cfc3b9f9f114b33ea0f7a77ce46badef01c40ad6d6105999fbe88e4c7cc3",
+    "b_shared_cpu_physical_transfer_20261127_seed44_validation.json": "efbe1361e0d807e3ea9699808a92c399bd90c871993106c6e32470f9455fa970"
+  },
+  "scenario_csv_sha256": "8f2bc7fb76bc607b268016659115b597de8f088d0d8ebc63192c36112b518a2f"
+}

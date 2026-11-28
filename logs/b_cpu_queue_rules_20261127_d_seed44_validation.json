@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "model": "d",
+  "training_seed": 44,
+  "training_steps": 40000,
+  "training_updates": 0,
+  "exploration": false,
+  "evaluation_seeds": [
+    2026103100,
+    2026103101,
+    2026103102,
+    2026103103,
+    2026103104,
+    2026103105,
+    2026103106,
+    2026103107,
+    2026103108,
+    2026103109,
+    2026103110,
+    2026103111,
+    2026103112,
+    2026103113,
+    2026103114,
+    2026103115,
+    2026103116,
+    2026103117,
+    2026103118,
+    2026103119
+  ],
+  "checkpoint_sha256": "7200a3210bff4b205f244a21b979c8c2dd13bed58e2f246c02053176942eaea7",
+  "actor_sha256": "93e341aa6cffc639bbbf77073bd69730839d72dff8843563a711b79901c35b7b",
+  "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+  "environment_contract_sha256": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+  "source_sha256": "655586c2d42e33f9e4f0a9b0209f9fdede13b7c77740feb2e07783b3d455adb4",
+  "raw_sha256": "04826bb815252d57a7661b2ffd167a95771255ebf67bb6aeb4f583544b877418",
+  "physical_raw_sha256": "842c2800871a24b5edd0d25a2664d29d4d30b7eac4dc48549bfdc69010ef1637",
+  "cpu_changes": {
+    "edf": 2102,
+    "llf": 3228
+  }
+}

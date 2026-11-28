@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "config_sha256": "b37a99776e4607b7639ec96697dcedd975bcbc4ee02b433b435ea103285f5d8f",
+  "config_hash": "071ff12124c995ac2398b1d39a3900e41f96f526c8970e252f2241b90e3137da",
+  "base_sha256": "2be423cf832076c2e0f41a673cac1646fc19959d59d65cf42ba152ff2968dc7f",
+  "runtime_manifest_sha256": "09c8cb589ef74730e7bb5e53f1e28636df2f36986d4a3e7fe7466a6b986491a8",
+  "entry_sha256": "92e897c4ee96caeb13a9a26fb2d6b1e24f7c6530c379b807a3cfa8a002caa853",
+  "selector_sha256": "03d4b4b134a9431710c5e6bcdde8b7f7061063453df46a8a0f5fc5395de8c3ef",
+  "ablation_sha256": "0fd063f1c4e65d3436897c25358a015f8775811913de2797f5d1d6c00f4ef914",
+  "edf_contract": {
+    "policy": "local_remote_peak_margin_0_to_10_edf_collection_v1",
+    "scope": "factual collection",
+    "idle": "retain native decision",
+    "exploration": "retain epsilon draws and unchanged queue frequencies; on a queue switch use the best legal frequency",
+    "replay": "score and store the post-EDF proposal and preserve the executor's actual result",
+    "learner": "archived off-policy targets and auxiliary losses",
+    "evaluation": "apply the same simplified EDF at inference"
+  },
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-071ff12124c9__git-eb1140cefc4a",
+  "engineering_completed_slots": 500,
+  "optimizer_updates": 0,
+  "replay_chunks": 16,
+  "edf_changes_verified": 89,
+  "replay_and_executor_match": true,
+  "existing_loss_forward_passed": true,
+  "output_paths": {
+    "config_snapshot": "D:\\My_project_li\\logs\\b_shared_edf_seed42_40k_20261127_config_snapshot.yaml",
+    "raw_metrics": "D:\\My_project_li\\logs\\b_shared_edf_seed42_40k_20261127_episodes.jsonl",
+    "aggregate_metrics": "D:\\My_project_li\\logs\\b_shared_edf_seed42_40k_20261127_aggregate_metrics.json",
+    "dashboard_csv": "D:\\My_project_li\\logs\\b_shared_edf_seed42_40k_20261127_metrics.csv",
+    "dashboard_png": "D:\\My_project_li\\plots\\b_shared_edf_seed42_40k_20261127_dashboard.png",
+    "checkpoint_directory": "D:\\My_project_li\\logs",
+    "final_checkpoint": "D:\\My_project_li\\logs\\b_shared_edf_seed42_40k_20261127_final.pt"
+  }
+}

@@ -861,3 +861,55 @@ $$
 ### 3.12.6 本章不冻结的数字项
 
 以下内容只在 Section 4/config 冻结：hidden dimension、GAT 层数与 head 数、GRU dimension、learning rate、$\gamma$、GAE $\lambda$、PPO clip epsilon、entropy/value coefficient、batch size、rollout length、update epochs、epsilon schedule、target-update interval、replay size、训练 episode 数、seed 和场景数量。它们的延后不影响本章已经冻结的输入、输出、mask、branch dependency、proposal/execution boundary、rollout、target 和 evaluation inference contract。
+
+<a id="lw-cfc-architecture"></a>
+
+## 3.13 CFC-QMIX 开发对照中的共享图编码双 GRU
+
+本节记录已执行的 LW 开发对照所用结构，基础动作接口和训练框架沿用本章前述定义。最终主方法仍待确认。[开发评估协议](4_experimental_protocol.md#lw-development-protocol)
+
+### 3.13.1 图编码与循环记忆的分离
+
+共享图编码双 GRU 在每个时隙共用一套自节点编码、邻居编码和 GAT。图编码产生的候选端点特征继续供 Route 打分。Main 和 Route 在图编码后分别使用 128 维 GRU，独立保存和重置循环状态。Main 服务 TX 和 CPU，Route 服务卸载去向。回放前缀从相同的观测序列分别重建两条状态。
+
+候选沿用现有动作头、合法动作掩码、35 维关系投影、QMIX 混合器、奖励、监督目标和损失权重。按原 D 的参数分组，Route GRU 与 Route 评分头使用 $3\times10^{-5}$，共享图编码与 Main GRU 使用 $3\times10^{-4}$。相对 D-Shared 增加 99,072 个 GRU 参数。首轮比较考察结构整体变动，分工与新增参数容量的各自贡献仍待额外对照。[参数分组](../src/models/qmix_replay.py#L279) · [首轮归档源码](../logs/.repro/metadata/reference/frozen_runtime/lw-shared-graph-dual-gru-20261125/src/models/c_feature_qmix_shared_graph.py)
+
+| 模型 | 本批训练与评估场景 | Main 和 Route 共用 GAT | 独立 GRU | Route 服务裕量更新门 |
+| --- | --- | --- | --- | --- |
+| D-Shared | LW | 是 | 否 | 否 |
+| 原 D | LW | 否 | 是 | 否 |
+| 共享图编码双 GRU | LW | 是 | 是 | 否 |
+| 服务裕量感知双 GRU | LW | 是 | 是 | 是 |
+
+MTAN 的共享特征与任务专属注意力，以及 Soft Modularization 的任务条件模块组合，提供了选择共享位置的设计参照。项目的回放诊断比较卸载与资源调度对两类历史信息的依赖。[MTAN 原论文](https://arxiv.org/abs/1803.10704) · [Soft Modularization 原论文](https://proceedings.neurips.cc/paper_files/paper/2020/hash/32cfdce9631d8c7906e8e9d6e68b514b-Abstract.html) · [回放诊断结果](5_results_template.md#lw-memory-results)
+
+<a id="route-service-margin-gate"></a>
+
+### 3.13.2 Route GRU 的服务裕量输入
+
+对 UAV 在时隙 $t$ 的合法目的地 $j$，令 $s_{t,j}=d_t-\widehat T_{t,j}$，其中 $d_t$ 是队首待路由任务剩余的截止时间，$\widehat T_{t,j}$ 复用现有物理特征的 CPU 服务、CPU 队列、传输与 TX 队列时间估计。使用演员当前能看到的本机状态、候选公开消息和链路观测。待路由任务、计算能力和所需链路速率估计均有效时才纳入。Idle 与 Defer 为控制动作，目的地集合只包含合法 Local 和 Remote。所有统计都在动作选择前计算。[原物理关系估计](../src/models/route_physical_relations.py#L95)
+
+令 $L_t$ 为合法目的地集，$V_t\subseteq L_t$ 为可有效估计的目的地集，$\Delta t=0.02\,\mathrm{s}$ 为一个时隙。令 $g(s)=\operatorname{sgn}(s)\log(1+|s|/\Delta t)$，与原物理关系层的归一化口径一致。对 $V_t\ne\varnothing$ 使用四维输入
+
+$$
+u_t=\left[\min_{j\in V_t}g(s_{t,j}),\ \max_{j\in V_t}g(s_{t,j}),\ \frac{|\{j\in V_t:s_{t,j}\ge 0\}|}{|V_t|},\ \frac{|V_t|}{|L_t|}\right].
+$$
+
+无待路由任务、没有合法目的地或没有有效服务估计时，$u_t=0$。最小值、最大值和可行比例的分母都跳过无效估计。有效候选的零裕量仍计入非负裕量。最后一维记录可估时覆盖率。
+
+### 3.13.3 Route GRU 更新门
+
+记 $x_t$ 为共用 GAT 输出，$h_{t-1}$ 为本 UAV 的 Route 历史，回合起点清零。将输入和历史分别通过原 GRU 的仿射变换，记为 $(a_r,a_z,a_n)=W_{ih}x_t+b_{ih}$ 与 $(b_r,b_z,b_n)=W_{hh}h_{t-1}+b_{hh}$。普通 GRU 的重置门、更新门、候选状态与输出为
+
+$$
+r_t=\sigma(a_r+b_r),\quad z_t=\sigma(a_z+b_z),\quad
+n_t=\tanh(a_n+r_t\odot b_n),\quad h_t=z_t\odot h_{t-1}+(1-z_t)\odot n_t.
+$$
+
+服务裕量版仅在 Route 的 $z_t$ 预激活加入广播后的标量
+
+$$z_t=\sigma(a_z+b_z+\mathbf{1}w^\top u_t).$$
+
+$w\in\mathbb R^4$ 从零初始化并按 Route 参数组学习，方向由训练确定。$\mathbf 1$ 按 128 个隐藏维广播。Main 仍使用普通 GRU。原有公共消息年龄与 CSI 年龄特征继续由现有观察和评分路径使用。新增门控只读取 $u_t$。[归档源码](../logs/.repro/metadata/reference/frozen_runtime/lw-service-margin-dual-gru-20261125/src/models/c_feature_qmix_service_margin.py)
+
+两种骨干模式分别以 `shared_graph_dual_gru_v1` 和 `service_margin_dual_gru_v1` 记录，沿用 CFC-QMIX 的方法身份。第二阶段保持公共消息年龄和 CSI 年龄的原有观测用法，新增更新项仅取合法、有效候选的服务裕量汇总。公共消息年龄作为后续研究假设保留。[四模型冻结结果](5_results_template.md#lw-four-model-results)

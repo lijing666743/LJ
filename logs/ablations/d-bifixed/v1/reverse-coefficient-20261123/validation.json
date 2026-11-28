@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "actual_evaluation_episodes": 60,
+  "optimizer_updates": 0,
+  "historical_baseline_reproduced": true,
+  "checkpoint_sha256": "856eff18c21454542780820a7938c1a8dd85a256b790c9646aa296c775ebb7d2",
+  "actor_sha256": "e6d6a5753c169a3346878e363be9a5ca909b8564ecbec54a974ab2679f437777",
+  "summary": [
+    {
+      "route_to_main": "0.10",
+      "generated": 2373,
+      "completed": 1745,
+      "expired": 502,
+      "truncated": 126,
+      "completion_ratio": 0.7353560893383903,
+      "energy_per_completed_task_j": 0.4463122604199252,
+      "completed_task_weighted_e2e_delay_s": 0.35816618911174786,
+      "expiration_ratio": 0.21154656552886641,
+      "truncation_ratio": 0.05309734513274336,
+      "total_energy_j": 778.8148944327695
+    },
+    {
+      "route_to_main": "0.05",
+      "generated": 2373,
+      "completed": 1748,
+      "expired": 500,
+      "truncated": 125,
+      "completion_ratio": 0.7366203118415507,
+      "energy_per_completed_task_j": 0.4434413267308621,
+      "completed_task_weighted_e2e_delay_s": 0.3567620137299771,
+      "expiration_ratio": 0.21070375052675938,
+      "truncation_ratio": 0.052675937631689845,
+      "total_energy_j": 775.135439125547
+    },
+    {
+      "route_to_main": "0",
+      "generated": 2373,
+      "completed": 1757,
+      "expired": 486,
+      "truncated": 130,
+      "completion_ratio": 0.7404129793510325,
+      "energy_per_completed_task_j": 0.44082371828650824,
+      "completed_task_weighted_e2e_delay_s": 0.3578599886169607,
+      "expiration_ratio": 0.20480404551201012,
+      "truncation_ratio": 0.054782975136957436,
+      "total_energy_j": 774.527273029395
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "coefficient": "0.05",
+      "reference": "0.10",
+      "completed_delta": 3,
+      "completion_delta_pp": 0.1264222503160556,
+      "paired_scene_bootstrap_ci95_pp": [
+        -0.3747072996116086,
+        0.5749873655167383
+      ],
+      "scene_wins": 5,
+      "scene_ties": 13,
+      "scene_losses": 2
+    },
+    {
+      "coefficient": "0.05",
+      "reference": "0",
+      "completed_delta": -9,
+      "completion_delta_pp": -0.37926675094816686,
+      "paired_scene_bootstrap_ci95_pp": [
+        -0.9635525764558023,
+        0.08826320254242308
+      ],
+      "scene_wins": 3,
+      "scene_ties": 13,
+      "scene_losses": 4
+    },
+    {
+      "coefficient": "0",
+      "reference": "0.10",
+      "completed_delta": 12,
+      "completion_delta_pp": 0.5056890012642224,
+      "paired_scene_bootstrap_ci95_pp": [
+        -0.04279173569816778,
+        1.1240632805995003
+      ],
+      "scene_wins": 8,
+      "scene_ties": 8,
+      "scene_losses": 4
+    }
+  ],
+  "model_summary_sha256": "11ecbb8cb8760d5f1ce899e307302d6e4aa880d975b1e90a7a825e870ae56e4e",
+  "per_scene_sha256": "583859f80410aaae569066e5ab026993ea9c588add404efccabaa7d03ff6b901"
+}

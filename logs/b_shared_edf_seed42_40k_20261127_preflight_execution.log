@@ -1,0 +1,2 @@
+epoch=1/80 steps=500 lr=0.0003 eps=0.9852 loss=None reward=-92.739 done=19/125
+Verified 89 EDF changes in 500 engineering slots, with zero updates

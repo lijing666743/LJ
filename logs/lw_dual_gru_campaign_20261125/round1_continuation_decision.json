@@ -1,0 +1,19 @@
+{
+  "proceed": true,
+  "first_round_gap_pp": 0.2159827213822894,
+  "case": "A",
+  "rate_early_exploratory": 0.14494773519163764,
+  "rate_late_exploratory": 0.5324494068387997,
+  "deadline_budget_on_time_count_difference": {
+    "deadline_budget_51_plus": 5,
+    "deadline_budget_21_to_50": 6,
+    "deadline_budget_1_to_20": -7
+  },
+  "delay_ratio": 0.9904571866206848,
+  "energy_ratio": 1.0037509368653361,
+  "substantial_secondary_regression": false,
+  "broad_clear_completion_deficit": false,
+  "prior_service_margin_coverage_present": true,
+  "rule": "A/B proceed given secondary checks. C also requires late training improvement and service-margin evidence, with no broad clear deficit.",
+  "severity_markers": "Secondary ratios are engineering screens. Broad clear deficit requires upper paired limit at most -2 pp, at least eight scene losses and no deadline-budget subgroup lead."
+}

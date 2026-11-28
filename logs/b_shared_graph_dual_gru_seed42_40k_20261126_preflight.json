@@ -1,0 +1,372 @@
+{
+  "status": "PASS",
+  "stage": "preflight_complete_awaiting_manual_training",
+  "date_asia_shanghai": "2026-11-26",
+  "condition": "B",
+  "configuration_file": "logs/config_b_shared_graph_dual_gru_seed42_40k_20261126.json",
+  "configuration_sha256": "ea6b074b5241d0592d90b6890c19348de6594b53087b4191867f8fb287dffd62",
+  "config_hash": "02e362444b9387ce8d4e9b538c5a554446af7376c49ae5c9c04e1f79f2d71c23",
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-02e362444b93__git-eb1140cefc4a",
+  "seed": 42,
+  "scenario_id": "remote_stress_v2",
+  "manual_fresh_start": true,
+  "training_environment_steps": 40000,
+  "training_episodes": 80,
+  "artifact_paths": {
+    "config_snapshot": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__config_snapshot.yaml",
+    "raw_metrics": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__raw_metrics.jsonl",
+    "aggregate_metrics": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__aggregate_metrics.json",
+    "trajectory_credit_events": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__trajectory_credit_events.jsonl",
+    "conditional_credit_trace": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__conditional_credit_trace_v1.jsonl",
+    "route_diagnostic_samples": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__route_diagnostic_samples_v1.jsonl",
+    "route_oracle_counterfactual": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__route_oracle_counterfactual_v1.jsonl",
+    "dashboard_csv": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__metrics.csv",
+    "figure_input": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__figure_input.csv",
+    "dashboard_png": "D:\\My_project_li\\plots\\lw_dual_gru_s42_02e362444b93__dashboard.png",
+    "checkpoint_directory": "D:\\My_project_li\\logs",
+    "periodic_checkpoint_prefix": "lw_dual_gru_s42_02e362444b93__",
+    "final_checkpoint": "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__final.pt"
+  },
+  "checkpoints": [
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_004000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_008000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_012000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_016000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_020000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_024000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_028000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_032000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__step_036000.pt",
+    "D:\\My_project_li\\logs\\lw_dual_gru_s42_02e362444b93__final.pt"
+  ],
+  "training_stdout": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_training.stdout.log",
+  "training_stderr": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_training.stderr.log",
+  "runtime": "logs/.repro/metadata/reference/frozen_runtime/lw-shared-graph-dual-gru-20261125",
+  "runtime_source_hashes_verified": {
+    "src/config.py": "d14c4bddcb373366553baf9de3aa0e8cf642e57d6eced2e7e217df937037aa79",
+    "src/env/__init__.py": "c8118cc330c2e54103bc6374f4bbbfcd4afc664b3d9785fd9527dfa4375fcfbb",
+    "src/env/action_history.py": "64921079b0768bdec87749b39bd5b14e0a4a93885f839c8855189da4d29864b6",
+    "src/env/actions.py": "7f6b9eeda2c6674bc4bcd1dd698f3d85c60a520a1632916e59a7e052da435d1e",
+    "src/env/channel.py": "8121e5f6bb81b88538b237d10951578482029c1df9fecf39158bde99e1bfacc2",
+    "src/env/energy.py": "aad51548bf7422a5f717b8c413380ea44e31efa2b2db89f027571b071bf96841",
+    "src/env/environment.py": "3d9a47d925fc8187a2e39c5207bc0f4632f9e1dffe6be574284bff40d77e8ff5",
+    "src/env/executor.py": "4d79fc77b225bb5fe497a70489cb4be17c3016b4b4c01510300916db2f8548a4",
+    "src/env/history.py": "4bb0536b18036fbe5a64d3269679a5ad193b98e5400c27c4fb4f8f5a62a29a9f",
+    "src/env/lifecycle.py": "0c65b4ddd202a1ebaab292d2b4f0ad77369dc97581318027a3e6ccb10b659196",
+    "src/env/metrics.py": "f79c61bc3195f93d6a7a6808471b9fff2cf9c9d765b338fc7f3c8ec573ae7ecd",
+    "src/env/mobility.py": "fa779fe22ac4179c8afcb8074946f091cdf8ee3d6a7e0909105bd0a73f0bd3ea",
+    "src/env/observation.py": "39dfd220351849a7047fdaea71d27e267bdaf06d867484b4620bc17e8df51a79",
+    "src/env/outage.py": "206124a3da29f35b88fed54d0411495626e9545e24a8a6536edfd616d042745c",
+    "src/env/public_history.py": "be87558825dc7b3b74589bc566cc14d47a66534da3c98eda09679b63115c0dab",
+    "src/env/queues.py": "c4edab7b8c458a40adf245035435a29cba4d84c3d05467a7ff5f2e8205b96767",
+    "src/env/randomness.py": "0863cc52f7e93da1469f1b74e837239256b1e77c686f6337f8001dd129beaf04",
+    "src/env/reward.py": "424957a87c6b16836cd7ec73535098b70c3da25728d476a35969b28d7cde19cf",
+    "src/env/service.py": "6d0b177c95606245971d0e7f652a08589e4aa64fe75aac8d002486ae1a970ce9",
+    "src/env/state.py": "2d62584b6f919767f6c2711c73e2ad49f37e4f8eb931a6ca12cf3b894d202523",
+    "src/env/task.py": "12a4bcf99ffc5cb42b8cdde89330498fe1d89852ed28935a02436be506df0e25",
+    "src/env/tasks.py": "b691e9fa1647c931f194333ecab2bfbbf2db5bf0965ea7b3defe1e85ae9a98bf",
+    "src/env/topology.py": "e9276c4f39aa73f57849c99c2f10cb8ff5b16fad1a2946d87be917f7c463b115",
+    "src/env/traffic.py": "cdd85684b7d271e22c233f0454b17a26c31c1e46c5cc81decea25cba6d812223",
+    "src/env/validation.py": "4076aa7caef6a6a07bea2db3e323382f0e55f9f4ab6c1cfe56e160a21b942c37",
+    "src/evaluation/route_oracle.py": "eabfa0b467342e53fff3758e7cd1b5cb143621923b06a310d38caad43fbfa0c0",
+    "src/evaluation/tx_paired_shadow_pilot.py": "8945b430dd590c10d78943b29d87079454504d73e540e885ca372bec4ba19f01",
+    "src/models/c_feature_qmix_agent.py": "868ff2124749063e12eb63683665a5927d03908d90a86eca5170edd4e824c0bf",
+    "src/models/c_feature_qmix_collection.py": "f472932f2ba4cedcf7cf030468fbea727a404a237a539a71b5f30f5f03529e67",
+    "src/models/c_feature_qmix_credit.py": "52ed31d8ba5e401c170693edc59db15ac948a86beb78a7894e942c44c84fa210",
+    "src/models/c_feature_qmix_cross_residual.py": "5607c126eb2eb0a73f5b6dba1edc703fc6de8cb58f09bd41ec2bdfac35f1d153",
+    "src/models/c_feature_qmix_shared.py": "006c95ed299f50caf81eadbe4ec2f321c3f2b2a3d008be1e3aef2f3b5148f6e6",
+    "src/models/c_feature_qmix_shared_graph.py": "a60d1e3e2d755f869464ada8221260930a22fa009aa8382b7fdaee839184c194",
+    "src/models/ca_gat_mappo.py": "8cd3b5cfd3effab56dfbb8e4bf0f750fef45d955f4b8fd0be4abc86e4af4994e",
+    "src/models/factorized_gat_qmix.py": "a69ea05f41ef0eb6e7fcc86bf0e544db713e650a4c528848c9d5a4a91adc5130",
+    "src/models/integrated_scheduler.py": "2f38b04ca1d249c8c59dfbd5e2f9bd0d710837a505929aad363fe2a0c62b5312",
+    "src/models/qmix_recurrent.py": "c394ccbf1b232e3e55de242afd38f404310d33f18f57f8a0848e618f25efb439",
+    "src/models/qmix_replay.py": "d30d9dd763be95d81f6eee0cb35a9f9135b31be7afb61746b94ebb7f1e36877b",
+    "src/models/qmix_targets.py": "881a5117974c97e739b72e98f828397c93f978bd6da99acee1292ee2f7e44ea1",
+    "src/models/qmix_trainer.py": "975a9073927da93bcc899114b4aaca4c328c8912f3b5b51f1d457452abfeacf4",
+    "src/models/route_candidates.py": "595411fa64a2e4ec9d33cf4d9b4ac5bfd7ff941c82f9d8a57544bd2f63851d36",
+    "src/models/route_physical_relations.py": "95226f1cd4511c7551dd1aa3dddf266a4fe69960a28f4110a5acd0a9d23b6f25",
+    "src/models/route_task_credit.py": "345fcbedce1b509a2efb0cd402da0bf17b6c5df2a02c52f3befeda8e5e27a3a7",
+    "src/models/tx_paired_shadow.py": "d713e1f600ae8e9027cc8ba81ca67b3c30cc52afba746ce1651eae2c20ade2c7",
+    "src/models/unified_route.py": "427dbd561abbcda38086e65bd612762fc5e37dd876d937c4b790e24471a50ab8",
+    "main.py": "a109d100fad65414b3f6119fa4074e4da2eaeae9b7726d313468a0ea9cf37295",
+    "src/artifacts.py": "d71f6f0496ec51b32c40a14fabc590628b4e9187dd5a5c64b2ab1c6e467f0aba",
+    "src/training/qmix_handlers.py": "2584b2e061fa86981fc5ee0d1ae200f54a0205b4e12daac3129600821a14b363"
+  },
+  "runtime_notes_zh": "沿用已验收双 GRU 实现，其产物前缀沿用 lw_dual_gru。B 批次用配置哈希 02e362444b93 识别。",
+  "local_git_commit": "eb1140cefc4a0ff79b8bd0c05e73c7a23528d7ba",
+  "remote_lj_main": "aae8b7ac16a4786d962ebb9e446241ee8f4fa5a6",
+  "torch_version": "2.7.1+cu118",
+  "gpu": "NVIDIA GeForce MX450",
+  "free_disk_bytes": 62542323712,
+  "actor_parameters": 391978,
+  "engineering_tests_passed": 20,
+  "new_training_environment_steps": 0,
+  "optimizer_updates": 0,
+  "new_evaluation_episodes": 0,
+  "evaluation_plan": {
+    "status": "approved_awaiting_validated_b_40k_checkpoint",
+    "scene_scope": "B 的共同开发场景",
+    "evaluation_seeds": [
+      2026103100,
+      2026103101,
+      2026103102,
+      2026103103,
+      2026103104,
+      2026103105,
+      2026103106,
+      2026103107,
+      2026103108,
+      2026103109,
+      2026103110,
+      2026103111,
+      2026103112,
+      2026103113,
+      2026103114,
+      2026103115,
+      2026103116,
+      2026103117,
+      2026103118,
+      2026103119
+    ],
+    "episode_horizon": 500,
+    "matches": [
+      {
+        "seed": 2026103100,
+        "external_trace_sha256": "5bf97e0b0c742a4a03888e9b3367f3245413ebf7df493b36c4b25d6660d70315",
+        "generated": 126
+      },
+      {
+        "seed": 2026103101,
+        "external_trace_sha256": "7ceae134d59cd1c1abaf524db104c93653d1d3c43e6e95684fed9d6bbe1692ca",
+        "generated": 129
+      },
+      {
+        "seed": 2026103102,
+        "external_trace_sha256": "6e722fc305018f972cfac98d1097a36edbf745f2fe7d2346afd9f7902e0bdd61",
+        "generated": 120
+      },
+      {
+        "seed": 2026103103,
+        "external_trace_sha256": "49097b12de0481c0e6a29c9990d32170177a06c586f7b983acafb1203c4a0c35",
+        "generated": 118
+      },
+      {
+        "seed": 2026103104,
+        "external_trace_sha256": "5cb31797f44d17b83816ee43a9835eb8519b8438cb247cfa844cc0dce11977f9",
+        "generated": 134
+      },
+      {
+        "seed": 2026103105,
+        "external_trace_sha256": "2b490a82b4a0b19bad2058b4fb6ffb06114ef6bda1dcecefae36b7ddf8679496",
+        "generated": 115
+      },
+      {
+        "seed": 2026103106,
+        "external_trace_sha256": "7c26960c8794ef934a7794fe8fc5810ba9fb2e136bdf8427615b824b686ff3e8",
+        "generated": 126
+      },
+      {
+        "seed": 2026103107,
+        "external_trace_sha256": "6556b78ceada5a9e4c2b1b7cb122a589436e0d14f784075fdb4700d888b06a06",
+        "generated": 135
+      },
+      {
+        "seed": 2026103108,
+        "external_trace_sha256": "4eb83ba5a4ae66fa91bbed64453ea021fdedecd22d394dd58a22bb7ec6351887",
+        "generated": 114
+      },
+      {
+        "seed": 2026103109,
+        "external_trace_sha256": "2d44ee28bc5091866adc55edbbabc1f29312847216f6d2c4a7a2f4363126ebb1",
+        "generated": 105
+      },
+      {
+        "seed": 2026103110,
+        "external_trace_sha256": "43ac77d7bd6fb9ce68e578107a0832d764d0ee9de211dcb73d0648449623205a",
+        "generated": 138
+      },
+      {
+        "seed": 2026103111,
+        "external_trace_sha256": "5cf61cdc241d288f458194ad1a0b15f128aca241250398372f6dea4914680f83",
+        "generated": 123
+      },
+      {
+        "seed": 2026103112,
+        "external_trace_sha256": "ce0b021cc8da44e81e18301de6f9fc2a3e9219106f8c6d0147feabb64740b58c",
+        "generated": 107
+      },
+      {
+        "seed": 2026103113,
+        "external_trace_sha256": "fe02b35e92d88e406cf5fefc75629b3571bbaa3d80405d90f087c5307875789a",
+        "generated": 130
+      },
+      {
+        "seed": 2026103114,
+        "external_trace_sha256": "1ee6267bc925baad2093eb2e61e4866abc4a8e3e48f652a66ed6c4f20b072bb7",
+        "generated": 109
+      },
+      {
+        "seed": 2026103115,
+        "external_trace_sha256": "29509e8b5a246d4c0c2cb57754e18fa79dfce2513615b67432917801080ac62f",
+        "generated": 101
+      },
+      {
+        "seed": 2026103116,
+        "external_trace_sha256": "62c713039c662e8275a0f121741ae79e291b9191cb2a0135658e8b53b3937c28",
+        "generated": 125
+      },
+      {
+        "seed": 2026103117,
+        "external_trace_sha256": "3050470d9ea515e4e05b48c6793821e96915da4005e3766626f5f33a6662b945",
+        "generated": 111
+      },
+      {
+        "seed": 2026103118,
+        "external_trace_sha256": "ceca41048de5d4afc12161183408a8a68f922b230af646345d523fd77ebaafd0",
+        "generated": 108
+      },
+      {
+        "seed": 2026103119,
+        "external_trace_sha256": "958e002b7b8925a99272120f5db9984554f7c30b2aeb8af057abc36a58c5031f",
+        "generated": 99
+      }
+    ],
+    "metric_primary": "micro-averaged on-time completions / generated tasks",
+    "metrics_secondary": [
+      "expired",
+      "truncated",
+      "completed-task-weighted e2e latency",
+      "total energy / on-time completions"
+    ],
+    "paired_report": [
+      "on-time completion rate differences",
+      "paired scenario bootstrap 95% intervals",
+      "win/tie/loss"
+    ],
+    "frozen": true,
+    "exploration": false,
+    "device": "cpu",
+    "existing_same_scenario_references": [
+      {
+        "model": "D-Shared",
+        "role": "structure_comparator",
+        "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a",
+        "training_seed": 42,
+        "training_steps": 40000,
+        "checkpoint": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+        "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+        "config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+        "raw": "logs/credit_evidence/20261031/independent_validation/responsibility42/episodes.jsonl",
+        "raw_sha256": "09f1d08a8810c481dc90c56dd2099619d68e00029d327310afa5b72d14403b55",
+        "receipt": "logs/credit_evidence/20261031/independent_validation/responsibility42/validation.json",
+        "completed": 1784,
+        "generated": 2373
+      },
+      {
+        "model": "D",
+        "role": "structure_comparator",
+        "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a",
+        "training_seed": 42,
+        "training_steps": 40000,
+        "checkpoint": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+        "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+        "config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+        "raw": "logs/development_bridge/20261104/development/D42/episodes.jsonl",
+        "raw_sha256": "a5d2d48ed0764e563fcb2801c091ae0b94d74c0d64fde8a493e1815dc31b87f2",
+        "receipt": "logs/development_bridge/20261104/development/D42/validation.json",
+        "completed": 1709,
+        "generated": 2373
+      },
+      {
+        "model": "D-Fixed",
+        "role": "structure_comparator",
+        "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-56f30f9cae37__git-eb1140cefc4a",
+        "training_seed": 42,
+        "training_steps": 40000,
+        "checkpoint": "logs/ablations/d-main-to-route/fixed/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-56f30f9cae37__git-eb1140cefc4a/checkpoints/final.pt",
+        "checkpoint_sha256": "1742df8e63434e52c13429814c367f84a98ebd9807bd861fa8b91d09c9c90b6d",
+        "config_hash": "56f30f9cae378d0550017fca1e76b0dbf2f80c1cfba96c344f961e5ee4f46f83",
+        "raw": "logs/ablations/d-main-to-route/fixed/seed42/development20/qmix-eval__9071771f8da42916/episode_metrics.jsonl",
+        "raw_sha256": "76b87b690b7919123678f5ac8cf1536efd14bb2083d4ce7b90530419a4649a6f",
+        "receipt": "logs/residual_unidirectional_validation.json",
+        "completed": 1765,
+        "generated": 2373
+      },
+      {
+        "model": "D-BiFixed",
+        "role": "structure_comparator",
+        "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-61703ee1d61c__git-eb1140cefc4a",
+        "training_seed": 42,
+        "training_steps": 40000,
+        "checkpoint": "logs/ablations/d-bifixed/v1/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-61703ee1d61c__git-eb1140cefc4a/checkpoints/final.pt",
+        "checkpoint_sha256": "856eff18c21454542780820a7938c1a8dd85a256b790c9646aa296c775ebb7d2",
+        "config_hash": "61703ee1d61ccce0f9116cfa70f3d5e8c6bb32817cbe56312d103be92b20e094",
+        "raw": "logs/ablations/d-bifixed/v1/development20/episodes.jsonl",
+        "raw_sha256": "471deb48c805c7434a9335867d6c05ecc0cd1c116fbe02c417811e4986627fad",
+        "receipt": "logs/residual_bidirectional_validation.json",
+        "completed": 1745,
+        "generated": 2373
+      },
+      {
+        "model": "C",
+        "role": "independent_algorithm_reference",
+        "run_id": "ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a",
+        "training_seed": 42,
+        "training_steps": 40000,
+        "checkpoint": "logs/C/seed42/40k_continuation/ca_gat_mappo__remote_stress_v2__seed-42__cfg-708b8aaa4d67__git-eb1140cefc4a/checkpoints/final.pt",
+        "checkpoint_sha256": "bb2cff17b356112f5c9044e26b459259e77bdb648f2a019966e1969e499a49d7",
+        "config_hash": "708b8aaa4d67e8ff24a3c8ae4c44d97f89ab79b28fc1b7927547f83c1916ba4a",
+        "raw": "logs/development_bridge/20261104/development/C42/episodes.jsonl",
+        "raw_sha256": "7be3990ca2a607da08b5bbd88d70777d874ae9dc3915d919479877c75170d28c",
+        "receipt": "logs/development_bridge/20261104/development/C42/validation.json",
+        "completed": 1707,
+        "generated": 2373
+      }
+    ],
+    "retired_references": [
+      {
+        "model": "D-Gated",
+        "run_key": "d_gated_seed42",
+        "date_asia_shanghai": "2026-11-26",
+        "reason_zh": "用户决定从后续结构对照退役双路径单向门控残差。",
+        "deletion_receipt": "logs/.repro/metadata/cleanup/20261126_d_gated_data_retirement.json"
+      }
+    ],
+    "b_comparison_section": "sections/5_results_template.md#b-development-comparison",
+    "outputs": {
+      "training": "logs/b_shared_graph_dual_gru_seed42_40k_20261126_training_validation.json",
+      "raw": "logs/b_shared_graph_dual_gru_seed42_40k_20261126_evaluation_episodes.jsonl",
+      "summary": "logs/b_shared_graph_dual_gru_seed42_40k_20261126_evaluation_model_summary.csv",
+      "scenes": "logs/b_shared_graph_dual_gru_seed42_40k_20261126_evaluation_paired_scenes.csv",
+      "contrasts": "logs/b_shared_graph_dual_gru_seed42_40k_20261126_evaluation_contrasts.csv",
+      "evaluation": "logs/b_shared_graph_dual_gru_seed42_40k_20261126_evaluation_validation.json"
+    }
+  },
+  "manual_training_command": {
+    "working_directory": "D:\\My_project_li",
+    "executable": "D:/Miniconda/python.exe",
+    "arguments": [
+      "-B",
+      "-u",
+      "-X",
+      "utf8",
+      "D:\\My_project_li\\logs\\.repro\\metadata\\reference\\frozen_runtime\\lw-shared-graph-dual-gru-20261125\\main.py",
+      "--config",
+      "D:\\My_project_li\\logs\\config_b_shared_graph_dual_gru_seed42_40k_20261126.json"
+    ]
+  },
+  "manual_campaign_launcher": {
+    "working_directory": "D:\\My_project_li",
+    "executable": "D:/Miniconda/python.exe",
+    "arguments": [
+      "-B",
+      "-u",
+      "-X",
+      "utf8",
+      "D:\\My_project_li\\src\\diagnostics\\b_dual_gru_campaign.py",
+      "train-and-evaluate"
+    ],
+    "stdout": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_campaign.stdout.log",
+    "stderr": "D:\\My_project_li\\logs\\b_shared_graph_dual_gru_seed42_40k_20261126_campaign.stderr.log"
+  }
+}

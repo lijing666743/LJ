@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "phase": "completed",
+  "process_id": 22964,
+  "scenes_per_model": 20,
+  "evaluation_episodes": 40,
+  "training_calls": 0,
+  "last_observed_at_utc": "2026-11-19T11:50:51.448704+00:00",
+  "active_variant": "gated",
+  "completed_scenes": 20,
+  "latest_scene": 2026103119,
+  "comparison": "D:\\My_project_li\\logs\\ablations\\d-main-to-route\\campaign_20261118\\development20_retry_01\\comparison.json"
+}

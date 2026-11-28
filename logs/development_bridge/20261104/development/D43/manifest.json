@@ -1,0 +1,61 @@
+{
+  "schema": "credit_frozen_evaluation.v1",
+  "job": {
+    "schema": "credit_frozen_job.v1",
+    "label": "D43",
+    "checkpoint": "D:\\My_project_li\\logs\\strong_baselines\\development\\c_feature_credit_qmix\\seed43\\40k\\c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a\\checkpoints\\final.pt",
+    "checkpoint_sha256": "2b7e797a91cc72cf9c3a0fa208b4d0fcfb6bb4bc1eb97f8e6ea400d26e6e82ff",
+    "runtime": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023",
+    "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+    "scenes": [
+      2026103100,
+      2026103101,
+      2026103102,
+      2026103103,
+      2026103104,
+      2026103105,
+      2026103106,
+      2026103107,
+      2026103108,
+      2026103109,
+      2026103110,
+      2026103111,
+      2026103112,
+      2026103113,
+      2026103114,
+      2026103115,
+      2026103116,
+      2026103117,
+      2026103118,
+      2026103119
+    ],
+    "horizon": 500,
+    "expected_steps": 40000,
+    "output": "D:\\My_project_li\\logs\\development_bridge\\20261104\\development\\D43",
+    "method_suite": [
+      "c_feature_credit_qmix"
+    ],
+    "worker_sha256": "8f01164dd5ac450a46589bd470d8eec2e330df8c5e4485457806adf39102279d",
+    "purpose": "authorized_development_bridge_development",
+    "job_path": "D:\\My_project_li\\metadata\\audits\\development_bridge\\20261104\\jobs\\development-D43.json",
+    "source_configuration": "D:\\My_project_li\\experiments\\strong-baselines\\configs\\c-feature-credit-qmix-seed43-40k.json",
+    "source_configuration_sha256": "dd600933ab31497dd240f8d572d6a810bf0f19eb1a5461edcdb3a4ccaca69f37",
+    "training_seed": 43,
+    "training_config_hash": "57723678881306cd31af85c02f6e682b4c898a812afaf7fc52ba3c18520b6cf9",
+    "training_run_id": "c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a"
+  },
+  "actual_imports": {
+    "src.config": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\config.py",
+    "src.models.qmix_trainer": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\models\\qmix_trainer.py",
+    "src.evaluation.qmix_runner": "D:\\My_project_li\\metadata\\reference\\frozen_runtime\\cd40k_20261023\\src\\evaluation\\qmix_runner.py"
+  },
+  "source_training_config_hash": "57723678881306cd31af85c02f6e682b4c898a812afaf7fc52ba3c18520b6cf9",
+  "training_seed": 43,
+  "evaluation_config_hash": "4d41fabccead690b00ca4f522ff552fc2d7689b0f9bf128d25db6ce3d78d5b85",
+  "actual_executed_episodes": 20,
+  "network_updates": 0,
+  "training_calls": 0,
+  "exploration": false,
+  "agent_state_sha256_before_and_after": "c6e7dd63e00b21e9547209ca044733f444a418da0e26a4ea62c20465b31bb76d",
+  "telemetry": "No new behavior telemetry claimed"
+}

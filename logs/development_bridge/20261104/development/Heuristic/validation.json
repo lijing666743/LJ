@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "job_sha256": "7b14471ae1c02f7579d004e6b64b822cb5dec7ed31d105f463919701b89f5b4a",
+  "checkpoint_sha256": null,
+  "summary": {
+    "generated": 2373,
+    "completed": 1536,
+    "expired": 687,
+    "truncated": 150,
+    "completion_ratio": 0.6472819216182049,
+    "total_energy_j": 399.81867697662113,
+    "energy_per_completed_task_j": 0.26029861782332103,
+    "completed_task_weighted_e2e_delay_s": 0.5240885416666666
+  },
+  "actual_executed_episodes": 20,
+  "network_updates": 0,
+  "training_calls": 0,
+  "artifacts_sha256": {
+    "D:\\My_project_li\\logs\\development_bridge\\20261104\\development\\Heuristic\\episodes.jsonl": "b459322c19a5b2995191af9d82eb01cb262f11ac567dcc54705ad5dd19d04762",
+    "D:\\My_project_li\\logs\\development_bridge\\20261104\\development\\Heuristic\\manifest.json": "a5192960c1d4b520b06daaac78329d54859d1415125738fd7c9b27378a644d66"
+  }
+}

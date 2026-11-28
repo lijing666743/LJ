@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "created_at_utc": "2026-10-30T08:58:33.924809+00:00",
-  "snapshot": "metadata\\reference\\frozen_runtime\\pre_shared_uniform_credit_20261030",
-  "manifest_sha256": "94c83f70c79add6919e29d2eb9213ab0907bb7c55760e3be97eeb6b5b6b6ccb6",
-  "files": 306,
-  "all_original_bytes_preserved": true
-}

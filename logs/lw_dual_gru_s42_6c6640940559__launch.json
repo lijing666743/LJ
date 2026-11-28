@@ -1,0 +1,21 @@
+{
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-6c6640940559__git-eb1140cefc4a",
+  "config_hash": "6c664094055973daa5298291a3388ec45cf9233cbda036bd93ab67d2471663e7",
+  "runtime_path": "D:\\My_project_li\\tmp\\lw-shared-graph-dual-gru-20261125",
+  "profile": "D:\\My_project_li\\logs\\config_lw_shared_graph_dual_gru_seed42_40k_20261125.json",
+  "pid": 30464,
+  "started_local": "2026-11-25T10:30:08.5509821+08:00",
+  "first_report_local": "2026-11-25T11:30:08.5509821+08:00",
+  "executable": "D:\\Miniconda\\python.exe",
+  "arguments": [
+    "-B",
+    "-u",
+    "-X",
+    "utf8",
+    "main.py",
+    "--config",
+    "D:\\My_project_li\\logs\\config_lw_shared_graph_dual_gru_seed42_40k_20261125.json"
+  ],
+  "stdout": "D:\\My_project_li\\logs\\lw_dual_gru_s42_6c6640940559__training.stdout.log",
+  "stderr": "D:\\My_project_li\\logs\\lw_dual_gru_s42_6c6640940559__training.stderr.log"
+}

@@ -1,0 +1,472 @@
+{
+  "status": "PASS",
+  "model": "D-Fixed",
+  "results": [
+    {
+      "model": "D-Fixed",
+      "replay_source": "D-Fixed",
+      "summary": {
+        "held_chunks": 12,
+        "stronger_descent": 9,
+        "weaker_descent": 3,
+        "ties": 0,
+        "mean_delta": 1.1723470430636279e-05,
+        "relative_delta_pct_of_baseline_absolute_descent": 0.004184626159851822
+      },
+      "crossfit": [
+        {
+          "held_episode": 3,
+          "held_first_slot": 128,
+          "training_fold": 1,
+          "team_td_loss": 0.536500096321106,
+          "predicted_reduction_weight_1": -0.002856487457904868,
+          "predicted_reduction_weight_075": -0.0028338454175167315,
+          "predicted_improvement_075_minus_1": 2.264204038813686e-05
+        },
+        {
+          "held_episode": 10,
+          "held_first_slot": 128,
+          "training_fold": 0,
+          "team_td_loss": 5.541370391845703,
+          "predicted_reduction_weight_1": -1.046161891779915,
+          "predicted_reduction_weight_075": -1.0463400264546103,
+          "predicted_improvement_075_minus_1": -0.00017813467469541205
+        },
+        {
+          "held_episode": 17,
+          "held_first_slot": 384,
+          "training_fold": 1,
+          "team_td_loss": 0.6048866510391235,
+          "predicted_reduction_weight_1": 0.23821828790323712,
+          "predicted_reduction_weight_075": 0.23826030186125574,
+          "predicted_improvement_075_minus_1": 4.201395801862199e-05
+        },
+        {
+          "held_episode": 24,
+          "held_first_slot": 384,
+          "training_fold": 0,
+          "team_td_loss": 0.5181984305381775,
+          "predicted_reduction_weight_1": -0.01806547020644943,
+          "predicted_reduction_weight_075": -0.018075652431269677,
+          "predicted_improvement_075_minus_1": -1.018222482024794e-05
+        },
+        {
+          "held_episode": 31,
+          "held_first_slot": 128,
+          "training_fold": 1,
+          "team_td_loss": 0.78305983543396,
+          "predicted_reduction_weight_1": -0.21849569295297608,
+          "predicted_reduction_weight_075": -0.21855665648705178,
+          "predicted_improvement_075_minus_1": -6.096353407570376e-05
+        },
+        {
+          "held_episode": 38,
+          "held_first_slot": 128,
+          "training_fold": 0,
+          "team_td_loss": 3.008481025695801,
+          "predicted_reduction_weight_1": 0.3441907268501965,
+          "predicted_reduction_weight_075": 0.34419792186275244,
+          "predicted_improvement_075_minus_1": 7.195012555897429e-06
+        },
+        {
+          "held_episode": 45,
+          "held_first_slot": 384,
+          "training_fold": 1,
+          "team_td_loss": 1.0593812465667725,
+          "predicted_reduction_weight_1": 0.0017361540545819064,
+          "predicted_reduction_weight_075": 0.0017661117030023197,
+          "predicted_improvement_075_minus_1": 2.9957648420413315e-05
+        },
+        {
+          "held_episode": 52,
+          "held_first_slot": 384,
+          "training_fold": 0,
+          "team_td_loss": 2.60610032081604,
+          "predicted_reduction_weight_1": 0.5316315473426976,
+          "predicted_reduction_weight_075": 0.531699337239435,
+          "predicted_improvement_075_minus_1": 6.778989673743337e-05
+        },
+        {
+          "held_episode": 59,
+          "held_first_slot": 128,
+          "training_fold": 1,
+          "team_td_loss": 1.0706613063812256,
+          "predicted_reduction_weight_1": 0.231046662290521,
+          "predicted_reduction_weight_075": 0.23121616953080587,
+          "predicted_improvement_075_minus_1": 0.00016950724028485527
+        },
+        {
+          "held_episode": 66,
+          "held_first_slot": 128,
+          "training_fold": 0,
+          "team_td_loss": 0.5362900495529175,
+          "predicted_reduction_weight_1": 0.3589430882922319,
+          "predicted_reduction_weight_075": 0.35895966251499845,
+          "predicted_improvement_075_minus_1": 1.6574222766493627e-05
+        },
+        {
+          "held_episode": 73,
+          "held_first_slot": 384,
+          "training_fold": 1,
+          "team_td_loss": 0.3596036434173584,
+          "predicted_reduction_weight_1": 0.28703897079836926,
+          "predicted_reduction_weight_075": 0.28706558838480545,
+          "predicted_improvement_075_minus_1": 2.6617586436206358e-05
+        },
+        {
+          "held_episode": 78,
+          "held_first_slot": 384,
+          "training_fold": 0,
+          "team_td_loss": 0.34464627504348755,
+          "predicted_reduction_weight_1": 0.08348391333943728,
+          "predicted_reduction_weight_075": 0.08349157781258822,
+          "predicted_improvement_075_minus_1": 7.664473150940872e-06
+        }
+      ],
+      "encoder_group": "route_encoder",
+      "event_vs_base_gradients": [
+        {
+          "episode": 3,
+          "first_slot": 128,
+          "event_labels": 9,
+          "first_norm": 1.233911339535165,
+          "second_norm": 1.2813573228199324,
+          "dot": 1.393425820782477,
+          "cosine": 0.8813119184909957
+        },
+        {
+          "episode": 10,
+          "first_slot": 128,
+          "event_labels": 17,
+          "first_norm": 3.695296482759755,
+          "second_norm": 29.129621195677316,
+          "dot": 105.3165579527181,
+          "cosine": 0.9783911845111388
+        },
+        {
+          "episode": 17,
+          "first_slot": 384,
+          "event_labels": 15,
+          "first_norm": 0.3382363102070287,
+          "second_norm": 2.780590725352634,
+          "dot": 0.09781141575357155,
+          "cosine": 0.1039997384904287
+        },
+        {
+          "episode": 24,
+          "first_slot": 384,
+          "event_labels": 9,
+          "first_norm": 2.3464777193164865,
+          "second_norm": 1.1166518003106953,
+          "dot": -2.022194778228535,
+          "cosine": -0.7717715754986045
+        },
+        {
+          "episode": 31,
+          "first_slot": 128,
+          "event_labels": 8,
+          "first_norm": 11.807538942876386,
+          "second_norm": 9.762187688428646,
+          "dot": -107.17376184933622,
+          "cosine": -0.9297837145967168
+        },
+        {
+          "episode": 38,
+          "first_slot": 128,
+          "event_labels": 14,
+          "first_norm": 10.314449415628314,
+          "second_norm": 9.230174296510073,
+          "dot": -81.41570824271739,
+          "cosine": -0.8551695977923496
+        },
+        {
+          "episode": 45,
+          "first_slot": 384,
+          "event_labels": 28,
+          "first_norm": 3.2328355572545915,
+          "second_norm": 3.519003032329045,
+          "dot": 5.513288491654351,
+          "cosine": 0.4846268400781214
+        },
+        {
+          "episode": 52,
+          "first_slot": 384,
+          "event_labels": 22,
+          "first_norm": 1.1762144191858512,
+          "second_norm": 3.0285496758486077,
+          "dot": -0.6420619347027772,
+          "cosine": -0.18024188572082242
+        },
+        {
+          "episode": 59,
+          "first_slot": 128,
+          "event_labels": 9,
+          "first_norm": 2.486665101633652,
+          "second_norm": 4.803993672302544,
+          "dot": 1.230456901940697,
+          "cosine": 0.10300224263635857
+        },
+        {
+          "episode": 66,
+          "first_slot": 128,
+          "event_labels": 8,
+          "first_norm": 1.6862360710378592,
+          "second_norm": 1.0137992539771121,
+          "dot": -0.0767597571317872,
+          "cosine": -0.04490174812648176
+        },
+        {
+          "episode": 73,
+          "first_slot": 384,
+          "event_labels": 5,
+          "first_norm": 2.9685516740196687,
+          "second_norm": 1.2044727115399019,
+          "dot": 1.1065297298227048,
+          "cosine": 0.3094721047626451
+        },
+        {
+          "episode": 78,
+          "first_slot": 384,
+          "event_labels": 4,
+          "first_norm": 4.519452670844763,
+          "second_norm": 0.8366961252392972,
+          "dot": -1.4826088324640272,
+          "cosine": -0.39207845901995436
+        }
+      ]
+    },
+    {
+      "model": "D-Fixed",
+      "replay_source": "D-Shared",
+      "summary": {
+        "held_chunks": 12,
+        "stronger_descent": 8,
+        "weaker_descent": 4,
+        "ties": 0,
+        "mean_delta": -1.88802573676948e-05,
+        "relative_delta_pct_of_baseline_absolute_descent": -0.008424958729650482
+      },
+      "crossfit": [
+        {
+          "held_episode": 3,
+          "held_first_slot": 128,
+          "training_fold": 1,
+          "team_td_loss": 1.2627036571502686,
+          "predicted_reduction_weight_1": -0.017408600758628122,
+          "predicted_reduction_weight_075": -0.017423104873487825,
+          "predicted_improvement_075_minus_1": -1.4504114859702775e-05
+        },
+        {
+          "held_episode": 10,
+          "held_first_slot": 128,
+          "training_fold": 0,
+          "team_td_loss": 6.0021772384643555,
+          "predicted_reduction_weight_1": -1.6339422626281332,
+          "predicted_reduction_weight_075": -1.6337659283785568,
+          "predicted_improvement_075_minus_1": 0.00017633424957650215
+        },
+        {
+          "held_episode": 17,
+          "held_first_slot": 384,
+          "training_fold": 1,
+          "team_td_loss": 0.6104616522789001,
+          "predicted_reduction_weight_1": -0.0330935832567517,
+          "predicted_reduction_weight_075": -0.033256141697389496,
+          "predicted_improvement_075_minus_1": -0.0001625584406377956
+        },
+        {
+          "held_episode": 24,
+          "held_first_slot": 384,
+          "training_fold": 0,
+          "team_td_loss": 1.0086627006530762,
+          "predicted_reduction_weight_1": -0.11742417414602764,
+          "predicted_reduction_weight_075": -0.11737686235561749,
+          "predicted_improvement_075_minus_1": 4.7311790410144896e-05
+        },
+        {
+          "held_episode": 31,
+          "held_first_slot": 128,
+          "training_fold": 1,
+          "team_td_loss": 0.4144690930843353,
+          "predicted_reduction_weight_1": -0.023101868278148842,
+          "predicted_reduction_weight_075": -0.023079146746840223,
+          "predicted_improvement_075_minus_1": 2.272153130861938e-05
+        },
+        {
+          "held_episode": 38,
+          "held_first_slot": 128,
+          "training_fold": 0,
+          "team_td_loss": 2.3171279430389404,
+          "predicted_reduction_weight_1": 0.13301885219773885,
+          "predicted_reduction_weight_075": 0.13306599222086804,
+          "predicted_improvement_075_minus_1": 4.7140023129195214e-05
+        },
+        {
+          "held_episode": 45,
+          "held_first_slot": 384,
+          "training_fold": 1,
+          "team_td_loss": 3.420149803161621,
+          "predicted_reduction_weight_1": -0.0321984608901138,
+          "predicted_reduction_weight_075": -0.032018008463153676,
+          "predicted_improvement_075_minus_1": 0.00018045242696012361
+        },
+        {
+          "held_episode": 52,
+          "held_first_slot": 384,
+          "training_fold": 0,
+          "team_td_loss": 3.557952404022217,
+          "predicted_reduction_weight_1": 0.3429616244044942,
+          "predicted_reduction_weight_075": 0.3430261537234263,
+          "predicted_improvement_075_minus_1": 6.452931893216538e-05
+        },
+        {
+          "held_episode": 59,
+          "held_first_slot": 128,
+          "training_fold": 1,
+          "team_td_loss": 5.300693988800049,
+          "predicted_reduction_weight_1": 0.0410508309859707,
+          "predicted_reduction_weight_075": 0.04053031329961839,
+          "predicted_improvement_075_minus_1": -0.0005205176863523062
+        },
+        {
+          "held_episode": 66,
+          "held_first_slot": 128,
+          "training_fold": 0,
+          "team_td_loss": 4.235182285308838,
+          "predicted_reduction_weight_1": 0.1653481204961142,
+          "predicted_reduction_weight_075": 0.1654430302706729,
+          "predicted_improvement_075_minus_1": 9.490977455870118e-05
+        },
+        {
+          "held_episode": 73,
+          "held_first_slot": 384,
+          "training_fold": 1,
+          "team_td_loss": 2.1401100158691406,
+          "predicted_reduction_weight_1": -0.1407627570517076,
+          "predicted_reduction_weight_075": -0.14095997323747944,
+          "predicted_improvement_075_minus_1": -0.00019721618577183471
+        },
+        {
+          "held_episode": 78,
+          "held_first_slot": 384,
+          "training_fold": 0,
+          "team_td_loss": 0.6921465992927551,
+          "predicted_reduction_weight_1": -0.00887816164396966,
+          "predicted_reduction_weight_075": -0.00884332741963581,
+          "predicted_improvement_075_minus_1": 3.4834224333849944e-05
+        }
+      ],
+      "encoder_group": "route_encoder",
+      "event_vs_base_gradients": [
+        {
+          "episode": 3,
+          "first_slot": 128,
+          "event_labels": 11,
+          "first_norm": 1.403945687314986,
+          "second_norm": 0.6450126169586098,
+          "dot": -0.4538049036933036,
+          "cosine": -0.5011303058224794
+        },
+        {
+          "episode": 10,
+          "first_slot": 128,
+          "event_labels": 27,
+          "first_norm": 4.82286853148567,
+          "second_norm": 33.49086237582938,
+          "dot": 157.71469980452406,
+          "cosine": 0.9764284380978926
+        },
+        {
+          "episode": 17,
+          "first_slot": 384,
+          "event_labels": 17,
+          "first_norm": 1.1743573944213093,
+          "second_norm": 2.7663085775966776,
+          "dot": 1.7409127270516036,
+          "cosine": 0.5358905394935931
+        },
+        {
+          "episode": 24,
+          "first_slot": 384,
+          "event_labels": 13,
+          "first_norm": 1.363777100305392,
+          "second_norm": 1.7189109995411267,
+          "dot": -1.4942831252613609,
+          "cosine": -0.6374352961016716
+        },
+        {
+          "episode": 31,
+          "first_slot": 128,
+          "event_labels": 6,
+          "first_norm": 3.2379351916092745,
+          "second_norm": 1.3449996586029696,
+          "dot": 2.7055927788655234,
+          "cosine": 0.6212581585780652
+        },
+        {
+          "episode": 38,
+          "first_slot": 128,
+          "event_labels": 20,
+          "first_norm": 10.663293291080043,
+          "second_norm": 21.50057310901057,
+          "dot": 226.51389863345014,
+          "cosine": 0.9879920819348476
+        },
+        {
+          "episode": 45,
+          "first_slot": 384,
+          "event_labels": 23,
+          "first_norm": 2.5021277906980037,
+          "second_norm": 3.209940600749857,
+          "dot": -3.293131327729037,
+          "cosine": -0.4100176648489951
+        },
+        {
+          "episode": 52,
+          "first_slot": 384,
+          "event_labels": 31,
+          "first_norm": 2.9749565171962122,
+          "second_norm": 3.2242425702197233,
+          "dot": -4.031356809550315,
+          "cosine": -0.42028404993282154
+        },
+        {
+          "episode": 59,
+          "first_slot": 128,
+          "event_labels": 8,
+          "first_norm": 3.714710992569285,
+          "second_norm": 4.478462366540279,
+          "dot": 12.71112240260706,
+          "cosine": 0.7640643571595389
+        },
+        {
+          "episode": 66,
+          "first_slot": 128,
+          "event_labels": 8,
+          "first_norm": 3.1699492828637066,
+          "second_norm": 6.587937849742937,
+          "dot": -1.9243285618354171,
+          "cosine": -0.09214619756745693
+        },
+        {
+          "episode": 73,
+          "first_slot": 384,
+          "event_labels": 9,
+          "first_norm": 2.0322563556680833,
+          "second_norm": 3.08868517646538,
+          "dot": 4.3709601745348206,
+          "cosine": 0.6963454067959899
+        },
+        {
+          "episode": 78,
+          "first_slot": 384,
+          "event_labels": 4,
+          "first_norm": 4.510520192715934,
+          "second_norm": 1.117208594273342,
+          "dot": -2.7930091266128874,
+          "cosine": -0.5542573429959695
+        }
+      ]
+    }
+  ]
+}
