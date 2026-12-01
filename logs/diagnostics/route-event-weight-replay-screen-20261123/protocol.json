@@ -1,0 +1,67 @@
+{
+  "training_seed": 42,
+  "checkpoint_steps": 40000,
+  "checkpoint_sha256": {
+    "D-Fixed": "1742df8e63434e52c13429814c367f84a98ebd9807bd861fa8b91d09c9c90b6d",
+    "D-Shared": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce"
+  },
+  "script_sha256": "928495c7651c936d41f56d42ccad68356617c758339bd80df3ed04dd04f95444",
+  "replay_chunks_per_donor": [
+    [
+      3,
+      128
+    ],
+    [
+      10,
+      128
+    ],
+    [
+      17,
+      384
+    ],
+    [
+      24,
+      384
+    ],
+    [
+      31,
+      128
+    ],
+    [
+      38,
+      128
+    ],
+    [
+      45,
+      384
+    ],
+    [
+      52,
+      384
+    ],
+    [
+      59,
+      128
+    ],
+    [
+      66,
+      128
+    ],
+    [
+      73,
+      384
+    ],
+    [
+      78,
+      384
+    ]
+  ],
+  "weights": [
+    1.0,
+    0.75
+  ],
+  "fold_rule": "alternate archived episodes between two disjoint gradient/held-out folds, then swap",
+  "metric": "first-order held-out team TD reduction under analytic clipped Adam descent; weights are never updated",
+  "new_environment_steps": 0,
+  "optimizer_updates": 0
+}

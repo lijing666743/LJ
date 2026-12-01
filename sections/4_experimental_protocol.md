@@ -1,10 +1,10 @@
-# 4 极速仿真契约
+# 4 仿真与实验协议
 
 > 状态：SECTION 4 HEURISTIC BASELINE SPECIFICATION FROZEN
 >
-> 本章是进入 Python 实现前的最小实验契约，不是实验结果、收敛证明或物理层标定报告。本文所有数值均为已冻结的 Section 2 数值、Section 3 接口数值化结果，或明确标记为 IMPLEMENTATION DEFAULT — Section 4 的实现默认值。
+> 第 4.1–4.14 节记录进入 Python 实现前的基础契约，包含第 2 章的系统数值、第 3 章接口的数值化设置及本章的实现默认值。第 4.15 节记录已执行批次的实际配置和评估协议。性能结果见[第 5 章](5_results_template.md)。
 >
-> 最后更新：2026-08-09
+> 基础契约冻结于 2026-08-09。已执行批次补录截至 2026-11-30，见第 4.15 节。
 
 ## 4.1 适用范围与来源优先级
 
@@ -787,7 +787,7 @@ QMIX 训练规则固定为 masked epsilon-greedy，评估规则固定为 masked 
 
 评估必须满足以下规则：
 
-- train seeds `{42,43,44,45,46}` 与 eval seeds `{1042,1043,1044,1045,1046}` 不重叠；
+- 基础契约的 train seeds `{42,43,44,45,46}` 与 eval seeds `{1042,1043,1044,1045,1046}` 不重叠。后续已执行批次采用各自预登记的种子，见第 4.15 节；
 - evaluation 不更新网络、不写 optimizer state、不改变 checkpoint；
 - MAPPO evaluation 使用每个有效 branch 的 masked argmax，按固定 order 形成 proposal；
 - QMIX evaluation 使用 masked greedy，按固定 order 形成 proposal；
@@ -813,3 +813,78 @@ QMIX 训练规则固定为 masked epsilon-greedy，评估规则固定为 masked 
 7. 通过 interface audit 后，才允许进入代码实现和后续 RL 训练。
 
 本章冻结的实现面为：scenario/config、action discretization、reproducibility、Gate 0、random/heuristic、metrics、logging、CLI、MAPPO hyperparameters、QMIX hyperparameters 和 evaluation。除版本值需在实现前实测外，本契约不保留关键参数二选一，也不开放新的动作分支、物理机制、状态或方法创新问题。
+
+<a id="lw-development-protocol"></a>
+
+## 4.15 已执行开发批次的补充协议
+
+本节补录后续开发实验、独立复核和规模扩展的实际场景、权重身份与测量口径。具体设置以保存的配置和验收记录为准。共同开发场景用于选型，预登记的独立复核用于对应规则的验证，最终测试范围另行确定。
+
+<a id="common-development-bridge"></a>
+
+### 4.15.1 2026-11-04 共同开发场景桥接
+
+A 阶段复用已完成的固定 40k 最终模型，采用 4 UAV、20 个开发场景（2026103100–2026103119），每场景 500 时隙。新增训练及优化更新均为零。原始桥接协议按字节归档，历史执行脚本所需的原路径与校验值可在迁移记录中查找。[桥接验收目录](../logs/development_bridge/20261104/) · [原稿与校验值](../logs/.repro/metadata/publication/20261126_sections_consolidation/manifest.json)
+
+先在旧场景 1042 分别重现 D42、D43 的完整指标、动作、隐藏轨迹和外生轨迹。通过后执行 D42、D43 各 20 个新冻结回合，并与既有 Shared ON42、ON43 各 20 条保存记录按场景配对。共同外生哈希、任务生成数和守恒检查必须一致。验收只取决于技术合同与数据一致性，性能高低不决定是否继续。
+
+首批通过后，用相同规则完成 D44、C42/43/44、Heuristic、Local 各 20 回合。每个新实例先通过旧场景验收，旧场景工程重现单独计数。完整 A 批次共 160 个新增冻结回合及 40 条复用记录。原始数据和 checkpoint 原位保存，新增输出单独写入。模型按历史运行身份加载，保留原评估器的动作和度量逻辑。
+
+完成率按完成数除以生成数计算。执行能耗为 CPU 与传输能耗之和，单位完成能耗用总能耗除以总完成数，完成时延按场景完成数加权。完成集合变化会影响能耗与时延的比较。D 与 Shared 的结构、优化及历史训练分段随既有配置而变化，结果用于固定模型在共同开发场景上的表现与成本比较。
+
+部署成本比较使用 D42/43 与 Shared ON42/43，统一 CPU、FP32、单线程和 N=4 输入规格，预热后独立顺序计时，保存原始测量与 P50/P95。区分部署 agent、训练 online 网络及其目标网络的参数量，分开报告进程内存口径与 checkpoint 大小。历史训练墙钟和 shadow 暴露只从留存记录读取。
+
+<a id="lw-replay-protocol"></a>
+
+### 4.15.2 LW 时序记忆回放诊断
+
+两套已验收的 40k 检查点各含 80 个训练回合。沿用先前回放筛查预选的 12 个回合编号（3、10、17、24、31、38、45、52、59、66、73、78），每回合取完整 500 个时隙、4 架 UAV。将两套权重分别用于两种回放，共得到 48 组模型、回放来源和回合的组合。每个模型用最终在线权重从回合起点重建自身历史。每次只改变当前时隙的入状态，下一时隙继续沿完整历史前进。当前观测包含记录下来的上一动作、队列与信道历史特征，干预时全部保留。两种来源分别统计。[预登记协议](../logs/config_lw_memory_probe_20261124.json) · [逐回合数据](../logs/lw_memory_probe_20261124_episodes.jsonl)
+
+原 D 分别清零 Route 和 Main，D-Shared 清零唯一的共享记忆。Route 比较完整合法去向及控制动作，TX 比较目的地、资源组、宽度、功率的合法组合，CPU 比较队列与频率的合法组合。分母只包含分支有效且至少有两个合法选项的 UAV 决策时隙。同分沿用模型的贪心顺序。核验包括完整历史动作复现、两种计算方式的合法支持一致，以及原 D 清零对侧记忆时本侧评分逐项相等。两套在线模型的权重校验值在运行前后一致，新增环境步和优化器更新均为零。[评分实现](../src/diagnostics/lw_memory_probe_scoring.py) · [LW 检查点与原评估身份](../logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation_plan.json)
+
+临期取含当前时隙尚余 1–3 个时隙。Route 使用未绑定队首任务，TX 和 CPU 使用本分支可选队列中最紧迫的队首任务。采用 10,000 次按完整回合的簇重采样。同一任务的候选服务裕量只使用动作前视角，有效估时的候选端点取自原物理关系估计。[诊断结果](5_results_template.md#lw-memory-results)
+
+### 4.15.3 LW 隔离训练、继续条件与工程验收
+
+两组 LW 基线和服务裕量感知双 GRU 均在 `remote_stress_v2` 的 LW 设置下独立初始化。设 4 架 UAV、每回合 500 个 20 ms 时隙，任务到达概率依 UAV 顺序为 7.005%、16.5%、3%、9.495%，阴影相关距离为 10 m。各组均使用 seed42、40,000 环境步、80 回合和 1,249 次优化器更新。按项目既有规则每 4,000 步保存检查点，任务预算、奖励、动作、辅助监督、探索和最终检查点选择均匹配。[LW 场景配置](../logs/config_lw_seed42_campaign_protocol.json) · [服务裕量版配置](../logs/lw_service_margin_dual_gru_20261125/config_lw_service_margin_dual_gru_seed42_40k.json)
+
+服务裕量版通过 25 项工程测试，含 CPU 64 步工程预算的连续与完整状态恢复对照、零初始化前向一致性、序列回放、掩码边界、目标网络同步和梯度。执行源码、实际训练配置、检查点身份和源文件校验值随该批次留存。[预检](../logs/lw_service_margin_dual_gru_20261125/preflight.json) · [训练验收](../logs/lw_dual_gru_campaign_20261125/margin_gru_training.json)
+
+### 4.15.4 LW 统一冻结评估
+
+评估使用相同的 10 个 LW 开发场景（2026112000–2026112009），关闭探索并使用带掩码的贪心决策。为补齐紧迫度遥测，重新冻结运行两组 LW 基线，逐场景核对历史动作、隐状态、外生轨迹哈希及指标。服务裕量版完成 10 个新冻结回合，并复用两组已验收的基线结果。各模型的任务外生属性与生成数量逐场景匹配，评估期间网络与优化器更新均为零。
+
+主指标按真实冻结轨迹汇总全部生成任务。跨模型紧迫分组以任务到达时的截止预算分为 1–20、21–50、51 及以上时隙，并逐任务核对外生属性。进入最后 1–3 时隙仍未终结的任务、服务裕量分组和目的地选择均由策略轨迹影响，单独报告分母和任务实际终结结果。允许同一任务在多个服务裕量分组出现。门控遥测量为更新门增量、各维保留历史比例的均值和 Route 隐状态变化的二范数。[冻结遥测](../src/diagnostics/lw_dual_gru_frozen.py)
+
+主要差值以场景配对重采样 10,000 次汇报 95% 区间。效应口径只覆盖给定训练权重与开发场景的对照。发生评估归档位置变化时，以批次验收记录和归档索引追溯。[第 5 章保留的 LW 结果](5_results_template.md#lw-four-model-results)
+
+<a id="four-uav-edf-evaluation-protocol"></a>
+
+### 4.15.5 4 UAV CPU 选队规则的开发与独立复核
+
+双限制 EDF 的训练开关对照使用 4 UAV B 场景、seed42。普通 D-Shared 和采样时开启双限制 EDF 的 D-Shared 各自独立训练 40,000 环境步。两套权重分别在开启、关闭推理改选时评估，共配对 20 个 B 开发场景（2026112800–2026112819）。各权重的开关对照均使用本次训练的同一份 40k 最终检查点。[训练开关结果](5_results_template.md#b-shared-edf-training-native-evaluation-seed42)
+
+| 冻结批次 | 使用的 40k 权重 | B 场景种子 | LW 场景种子 | 回合数 |
+| --- | --- | --- | --- | ---: |
+| 双限制 EDF 独立复核 | B 训练的 D-Shared，seed42、43、44 | 2026112900–2026112929 | 2026112940–2026112969 | 720 个新回合 |
+| 两个限制的开发消融 | 同三份 D-Shared | 2026112800–2026112819 | 2026112840–2026112859 | 360 个新回合、120 个复用回合 |
+| 只保留裕量 EDF 独立复核 | 同三份 D-Shared | 2026113000–2026113029 | 2026113040–2026113069 | 720 个新回合 |
+| 原双路径 D 的跨结构复核 | B 训练的原 D，seed42、43、44 | 2026113000–2026113029 | 2026113040–2026113069 | 540 个原 D 新回合 |
+
+上述冻结批次关闭探索和参数更新。评估 LW 时按各模型原 B 契约加载权重，再用登记的 LW 配置运行。组内按训练 seed 与场景配对，核对外生轨迹、任务到达与检查点身份。完成率以生成任务数为分母，时延同时报告各自完成集合的加权均值与共同完成任务的配对差。95% 配对区间按训练 seed 和场景共同重采样。原 D 跨结构比较复用上一批 D-Shared 的验收记录。[双限制版协议](../logs/cpu_edf_independent_20261128_protocol.json) · [裕量版协议](../logs/cpu_edf_margin_independent_20261129_protocol.json) · [原 D 协议](../logs/cpu_edf_original_d_transfer_20261129_protocol.json) · [各批次结果](5_results_template.md#cpu-edf-experiment-index)
+
+<a id="six-uav-b-evaluation-protocol"></a>
+
+### 4.15.6 6 UAV B 场景匹配训练与冻结评估
+
+6 UAV B 扩展使用 `remote_stress_v2` 配置。沿用 6 UAV 异质机型分配，以保持单机平均任务到达率与 4 UAV B 相同的方式设定六架 UAV 的逐时隙任务到达概率，依次为 0.036、0.048、0.060、0.072、0.060、0.084。每回合 500 个时隙，时隙长度 20 ms，阴影相关距离 50 m，候选邻居半径 525 m。D-Shared seed42 独立初始化并训练 40,000 环境步、80 回合，训练阶段由模型自己选队。[训练配置](../logs/b_shared_six_uav_b_seed42_40k_20261129_config.json) · [检查点验收](../logs/b_shared_six_uav_b_seed42_40k_20261129_completed.json)
+
+冻结阶段在场景 2026120100–2026120129 上共比较四组。原策略、直接 EDF 和只保留裕量 EDF 共 90 个回合。随后沿用相同 40k 检查点和场景补评 30 个跨队列 LLF 回合。所有外部规则只在评估时介入，继续保留模型的空闲决定和所选队列的最高评分合法频率。逐场景核对四组的任务身份、到达和外生轨迹。主指标为按时完成数除以生成任务数，配对区间以 10,000 次场景重采样计算，条件为本次 seed42 权重。[首批登记协议](../logs/b_shared_six_uav_b_seed42_40k_20261129_protocol.json) · [LLF 补评协议](../logs/b_shared_six_uav_b_seed42_40k_20261130_llf_protocol.json) · [第 5 章四组结果](5_results_template.md#six-uav-b-edf-plan)
+
+<a id="six-uav-lw-evaluation-protocol"></a>
+
+### 4.15.7 6 UAV LW 场景匹配训练与冻结评估
+
+相对 6 UAV B，LW 的各 UAV 到达概率乘以 1.5，阴影相关距离从 50 m 改为 10 m。其余环境、动作、奖励与训练设置沿用 B。普通 D-Shared 以 seed42 独立初始化，在 LW 训练 40,000 环境步、80 回合。训练阶段的跨队列动作由模型选择。[训练配置](../logs/lw_shared_six_uav_seed42_40k_20261130_config.json) · [训练验收](../logs/lw_shared_six_uav_seed42_40k_20261130_completed.json)
+
+四种策略共用这份 LW 检查点及种子 2026120140–2026120169 的 30 个 LW 场景。原策略、直接 EDF、`0–10` 裕量 EDF 和 LLF 各完成 30 个冻结回合，逐场景核对生成任务、外生轨迹和检查点身份。探索与参数更新均为零。以 10,000 次场景配对重采样报告完成率和共同完成任务时延差，区间条件为本次 seed42 权重。[登记协议](../logs/lw_shared_six_uav_seed42_40k_20261130_protocol.json) · [四组结果](5_results_template.md#six-uav-lw-matched)

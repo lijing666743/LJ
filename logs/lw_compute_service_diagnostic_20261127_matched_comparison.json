@@ -1,0 +1,60 @@
+{
+  "same_task_same_legal_local_head": {
+    "slots": 3651,
+    "shared": {
+      "local": 2875,
+      "idle": 463,
+      "remote": 313
+    },
+    "dual": {
+      "local": 2654,
+      "idle": 485,
+      "remote": 512
+    },
+    "choice_pairs": {
+      "local to local": 2467,
+      "idle to idle": 366,
+      "remote to local": 130,
+      "local to idle": 105,
+      "local to remote": 303,
+      "remote to remote": 169,
+      "idle to local": 57,
+      "remote to idle": 14,
+      "idle to remote": 40
+    }
+  },
+  "same_head_remote_also_legal_for_both": {
+    "slots": 1077,
+    "shared": {
+      "local": 536,
+      "remote": 233,
+      "idle": 308
+    },
+    "dual": {
+      "local": 469,
+      "idle": 304,
+      "remote": 304
+    },
+    "choice_pairs": {
+      "local to local": 402,
+      "remote to local": 62,
+      "idle to idle": 301,
+      "remote to remote": 169,
+      "local to remote": 133,
+      "idle to local": 5,
+      "remote to idle": 2,
+      "idle to remote": 2,
+      "local to idle": 1
+    }
+  },
+  "same_head_served_by_both": {
+    "paired_service_slots": 2467,
+    "shared_mean_ghz": 2.099078200400102,
+    "dual_mean_ghz": 2.0950271308444997
+  },
+  "both_locally_bound_middle_deadline_backlog": {
+    "shared_nonempty_at_binding_of_common_tasks": 234,
+    "dual_nonempty_at_binding_of_common_tasks": 248
+  },
+  "trace_validation_sha256": "b774377cae1a6be877977907c0854a8a15325b5542b71f0edd50ebeac2f9954e"
+}

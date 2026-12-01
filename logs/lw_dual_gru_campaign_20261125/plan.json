@@ -1,0 +1,54 @@
+{
+  "registered_at": "2026-11-25T08:04:06.097872+00:00",
+  "scope": [
+    "ongoing shared-graph dual GRU",
+    "service-margin Route update gate only"
+  ],
+  "seed": 42,
+  "training_steps_per_model": 40000,
+  "condition": "LW",
+  "evaluation_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "threshold_pp": {
+    "automatic_continue_drop_at_most": 2
+  },
+  "recovery_attempts_per_training": 1,
+  "severity_reference": "If loss exceeds two points, assess engineering integrity, learning, urgency groups, energy, delay and existing mechanistic evidence before deciding. Never restart a completed trial.",
+  "first_profile": "D:\\My_project_li\\logs\\config_lw_shared_graph_dual_gru_seed42_40k_20261125.json",
+  "second_profile": "D:\\My_project_li\\logs\\lw_service_margin_dual_gru_20261125\\config_lw_service_margin_dual_gru_seed42_40k.json",
+  "stage1_preflight_sha256": "17ce071bb2327b95205cc1001f0ee439ea946d959329b755ee6cf93388f90602",
+  "task_urgency": {
+    "external_deadline_budget_slots": [
+      [
+        1,
+        20
+      ],
+      [
+        21,
+        50
+      ],
+      [
+        51,
+        null
+      ]
+    ],
+    "conditional_last_three_slots": [
+      1,
+      3
+    ]
+  },
+  "comparison_source_sha256": {
+    "lw_dual_gru_campaign.py": "1d714cb9f333db37bb0e311929deb320da191dd47180083f4d3b5ecdb8debcc5",
+    "lw_dual_gru_frozen.py": "3fc4f5b3f93e525d94eddf6d766e2c330c7434632a30209af1b00c1ab09a571d"
+  }
+}

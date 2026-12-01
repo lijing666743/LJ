@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "config_sha256": "d98888206b12801b6d4974d5ab525ff6eec7d8df8b2b131f1d8b22ff2c46a03b",
+  "protocol_sha256": "ffcaeec2f3fa2b0201e505a48bf3dc74a28960e2064e5f6e971d06c97d5c8c06",
+  "config_hash": "c86d8d909e24c3d598e67d51b5e2c3d03b64c23f2679a647b49326da5284b7a0",
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c86d8d909e24__git-eb1140cefc4a",
+  "engineering_slots": 64,
+  "engineering_evaluation_arms": [
+    "original",
+    "direct_edf",
+    "margin_only",
+    "llf"
+  ],
+  "optimizer_updates": 0,
+  "replay_chunks": 2,
+  "learner_forward_passed": true,
+  "gpu": "NVIDIA GeForce MX450"
+}

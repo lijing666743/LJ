@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "reproduced_episodes": 10,
+  "network_updates": 0,
+  "model": "shared",
+  "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+  "actor_sha256": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+  "raw_sha256": "63eb5e66ed70b0fa5fba10c5e082084d81f43f882f0448f2117540fd8c34166a"
+}

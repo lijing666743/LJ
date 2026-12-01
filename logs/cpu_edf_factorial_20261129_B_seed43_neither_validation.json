@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "training_seed": 43,
+  "arm": "neither",
+  "training_steps": 40000,
+  "training_updates": 0,
+  "exploration": false,
+  "evaluation_seeds": [
+    2026112800,
+    2026112801,
+    2026112802,
+    2026112803,
+    2026112804,
+    2026112805,
+    2026112806,
+    2026112807,
+    2026112808,
+    2026112809,
+    2026112810,
+    2026112811,
+    2026112812,
+    2026112813,
+    2026112814,
+    2026112815,
+    2026112816,
+    2026112817,
+    2026112818,
+    2026112819
+  ],
+  "protocol_sha256": "6ff23e95858e4ff49aaede5d2a888547f842659c065a6132db066e0f5fc01006",
+  "job": {
+    "checkpoint_sha256": "57e25809f6eead7428f65d42c51feb9e2a5d8c8613632afa11b3e5334d55ab14",
+    "actor_sha256": "a44b61bdb5a5a73034c466aa6d3da17d2cff4d6aa6393915ac63f43f95669edb",
+    "source_config_hash": "5842a8b191b2e9e1f2f6bc3beadb740603dfa6fcf55365d3f97775df58f18f73",
+    "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+    "environment_contract_sha256": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d"
+  },
+  "slot_duration_s": 0.02,
+  "raw_sha256": "745dc7691e22ad50e01d36fb8354cf553d323d37318309671a31f38ec44c576f"
+}

@@ -1,0 +1,196 @@
+{
+  "config_sha256": "d7739c65c9407e3b517202e8092af5f30bbd9aa6bb89ea3f40044353e2aa8c24",
+  "protocol_sha256": "9a62cbb8cd7a33471c731328032e431f3be6b0c0b37c68a37d26ab5f6a082c08",
+  "config_hash": "a85c2537c3b8d17997f9549ab4feac02c910cfe8960fb6e246042ff6246151b3",
+  "checkpoint_sha256": "67663305109fcee6d44d401e407e86c1ad4afc01250f9e47012fa0505a635160",
+  "actor_sha256": "4a942990f3779b7d23e286dfde59c0f525fa963475d6f2d5b256e9cb58fb4655",
+  "environment_contract_sha256": "5d49dc12470542c6b2c0694d7613c5f3e0e7f271fe802d7282bd6641340d7889",
+  "reference_summary_sha256": "a12ae9b01239750f230513da60a8a6e552be9a0636192ab578076bda5e791f99",
+  "source_sha256": "8e271efb0c4f78be0a28959b9ebc96559f12f8c8ac4d266d609d38ea84c909d7",
+  "new_arm": "llf",
+  "reused_arms": [
+    "original",
+    "direct_edf",
+    "margin_only"
+  ],
+  "evaluation_seeds": [
+    2026120100,
+    2026120101,
+    2026120102,
+    2026120103,
+    2026120104,
+    2026120105,
+    2026120106,
+    2026120107,
+    2026120108,
+    2026120109,
+    2026120110,
+    2026120111,
+    2026120112,
+    2026120113,
+    2026120114,
+    2026120115,
+    2026120116,
+    2026120117,
+    2026120118,
+    2026120119,
+    2026120120,
+    2026120121,
+    2026120122,
+    2026120123,
+    2026120124,
+    2026120125,
+    2026120126,
+    2026120127,
+    2026120128,
+    2026120129
+  ],
+  "training_seed": 42,
+  "training_steps": 40000,
+  "new_evaluated_episodes": 30,
+  "reused_evaluated_episodes": 90,
+  "training_updates": 0,
+  "exploration": false,
+  "timing_warmup_slots_per_episode": 10,
+  "bootstrap_seed": 20261129,
+  "bootstrap_draws": 10000,
+  "rule": "Rank all legal CPU queue heads by slack at the actor-selected legal frequency, then deadline, task ID and source. Preserve idle.",
+  "status": "PASS",
+  "llf_protocol_sha256": "71e00f35081e48578b0c2a59c6fabbfdfaa3d1f27894ec782371432e534c9edc",
+  "llf_parts_sha256": {
+    "b_shared_six_uav_b_seed42_40k_20261130_llf_part_01.jsonl": "6f26ca6284f82d6f73f520763e29dd6173a82afb9015925e11563834c3b0f3b4"
+  },
+  "reused_parts_sha256": {
+    "b_shared_six_uav_b_seed42_40k_20261129_evaluation_part_01.jsonl": "9fbad25405dbcb506a713ae1df38e0b9dead6d514fde2ccbfbdae18289d31428"
+  },
+  "pooled": {
+    "original": {
+      "generated": 5419,
+      "completed": 3976,
+      "expired": 1147,
+      "truncated": 296,
+      "completion_ratio": 0.7337147075106109,
+      "energy_per_completed_task_j": 0.40636219801822365,
+      "completed_task_weighted_e2e_delay_s": 0.38638832997987926,
+      "expiration_ratio": 0.21166266838900166,
+      "truncation_ratio": 0.054622624100387526,
+      "total_energy_j": 1615.6960993204573,
+      "tx_energy_j": 10.974915161447198,
+      "cpu_energy_j": 1604.72118415901,
+      "decision_time_p50_ms": 16.00995,
+      "decision_time_p95_ms": 32.09693,
+      "timed_decisions": 14700
+    },
+    "direct_edf": {
+      "generated": 5419,
+      "completed": 4040,
+      "expired": 1065,
+      "truncated": 314,
+      "completion_ratio": 0.7455250046133973,
+      "energy_per_completed_task_j": 0.4034789511873834,
+      "completed_task_weighted_e2e_delay_s": 0.418470297029703,
+      "expiration_ratio": 0.19653072522605647,
+      "truncation_ratio": 0.05794427016054623,
+      "total_energy_j": 1630.054962797029,
+      "tx_energy_j": 11.19951967586561,
+      "cpu_energy_j": 1618.8554431211633,
+      "decision_time_p50_ms": 16.5557,
+      "decision_time_p95_ms": 32.542055,
+      "timed_decisions": 14700
+    },
+    "margin_only": {
+      "generated": 5419,
+      "completed": 4069,
+      "expired": 1036,
+      "truncated": 314,
+      "completion_ratio": 0.7508765454880975,
+      "energy_per_completed_task_j": 0.39683239343753185,
+      "completed_task_weighted_e2e_delay_s": 0.4186384861145245,
+      "expiration_ratio": 0.19117918435135633,
+      "truncation_ratio": 0.05794427016054623,
+      "total_energy_j": 1614.711008897317,
+      "tx_energy_j": 11.625251993119258,
+      "cpu_energy_j": 1603.0857569041978,
+      "decision_time_p50_ms": 16.5311,
+      "decision_time_p95_ms": 32.396069999999995,
+      "timed_decisions": 14700
+    },
+    "llf": {
+      "generated": 5419,
+      "completed": 3926,
+      "expired": 1176,
+      "truncated": 317,
+      "completion_ratio": 0.7244879128990589,
+      "energy_per_completed_task_j": 0.41774723929513413,
+      "completed_task_weighted_e2e_delay_s": 0.41935812531839023,
+      "expiration_ratio": 0.2170142092637018,
+      "truncation_ratio": 0.058497877837239344,
+      "total_energy_j": 1640.0756614726965,
+      "tx_energy_j": 11.011369357539527,
+      "cpu_energy_j": 1629.064292115157,
+      "decision_time_p50_ms": 11.4753,
+      "decision_time_p95_ms": 14.54445,
+      "timed_decisions": 14700
+    }
+  },
+  "contrasts": {
+    "llf_minus_original": {
+      "completed_delta": -50,
+      "delta_pp": -0.9226794611551947,
+      "paired_scene_interval_95_pp": [
+        -1.7769799514694484,
+        -0.11214848497548302
+      ],
+      "paired_scene_win_tie_loss": [
+        10,
+        3,
+        17
+      ],
+      "common_completed": 3629,
+      "common_delay_delta_ms": 30.410581427390465,
+      "common_delay_interval_95_ms": [
+        22.284864288739318,
+        38.836554433221096
+      ]
+    },
+    "llf_minus_direct_edf": {
+      "completed_delta": -114,
+      "delta_pp": -2.103709171433844,
+      "paired_scene_interval_95_pp": [
+        -3.05734291915925,
+        -1.2361338786198925
+      ],
+      "paired_scene_win_tie_loss": [
+        4,
+        4,
+        22
+      ],
+      "common_completed": 3781,
+      "common_delay_delta_ms": 3.0944194657498016,
+      "common_delay_interval_95_ms": [
+        -1.280606961906576,
+        6.9607281947999935
+      ]
+    },
+    "llf_minus_margin_only": {
+      "completed_delta": -143,
+      "delta_pp": -2.6388632589038568,
+      "paired_scene_interval_95_pp": [
+        -3.7003276832925454,
+        -1.6302310709776724
+      ],
+      "paired_scene_win_tie_loss": [
+        3,
+        3,
+        24
+      ],
+      "common_completed": 3747,
+      "common_delay_delta_ms": 4.9052575393648254,
+      "common_delay_interval_95_ms": [
+        -0.5414330358438699,
+        10.448257781008392
+      ]
+    }
+  },
+  "by_scene_csv_sha256": "084702ddd9166d729dd2e8298e52e73f7c6fa99d1592ee762124a934c9286954"
+}

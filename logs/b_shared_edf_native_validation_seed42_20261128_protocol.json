@@ -1,0 +1,52 @@
+{
+  "scope": "B development, same final new weights with native action selection",
+  "evaluation_seeds": [
+    2026112800,
+    2026112801,
+    2026112802,
+    2026112803,
+    2026112804,
+    2026112805,
+    2026112806,
+    2026112807,
+    2026112808,
+    2026112809,
+    2026112810,
+    2026112811,
+    2026112812,
+    2026112813,
+    2026112814,
+    2026112815,
+    2026112816,
+    2026112817,
+    2026112818,
+    2026112819
+  ],
+  "training_seed": 42,
+  "training_steps": 40000,
+  "training_updates": 0,
+  "exploration": false,
+  "new_native_external_edf": false,
+  "checkpoint_sha256_by_arm": {
+    "old_native": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+    "old_edf": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+    "new_edf": "5e9223809f3deb8cc260c5facc42942dc89aa389bb1398364752f6f037100d8b",
+    "new_native": "5e9223809f3deb8cc260c5facc42942dc89aa389bb1398364752f6f037100d8b"
+  },
+  "new_actor_digest": "b127aeeca012318398b19ff54e08e3436136d5ccdfce726a92d584eca72974a7",
+  "environment_contract_sha256": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+  "previous_protocol_sha256": "324892e54212656fa5ebf987b492b234cc51ee214140ef2b0dc59582cd92a589",
+  "previous_summary_sha256": "b4977514fca5ef34e158763121e8005fd4e7ca1cfe6a3979bdd019b52f839bb5",
+  "training_receipt_sha256": "c7fe17976a714adf6a0f7828e0d6f702ee1f69d9fb88d904af9adefd42682930",
+  "reference_raw_sha256": {
+    "old_native": "a7c1ca09564c2d3d61c6512a58f60fed3f57f7635e73e89f8991d07117b47d04",
+    "old_edf": "b4c4300399dab521d3ac2aa5ff54291983e239ddcc98299b48de414ea20c693f",
+    "new_edf": "01f99cff74e1c27b4f8a2e26ae97705f6f5bc7d9ddeee7243a3820e9bf8783e9"
+  },
+  "source_sha256": "e9bb0cc3545588846885848204b88272c1970ada5dd362c132aeebff35744a95",
+  "contrasts": [
+    "new native minus old native",
+    "new native minus new EDF",
+    "new native minus old EDF"
+  ]
+}

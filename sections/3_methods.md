@@ -1,6 +1,6 @@
 # 3 方法：CA-GAT-MAPPO 与 Factorized-Action GAT-QMIX
 
-本章在 `sections/2_system_model.md` 已冻结的系统、队列、物理层评价、七分支动作、联合执行器和信息权限之上定义学习方法。本文的主方法为 CA-GAT-MAPPO，学习型对比方法为 Factorized-Action GAT-QMIX。本章冻结的是方法和代码接口，不提前冻结 Section 4 中的网络宽度、训练超参数、随机种子、场景数量或统计协议。
+本章在第 2 章已冻结的系统、队列、物理层评价、七分支动作、联合执行器和信息权限之上定义学习方法。第 3.1–3.12 节保留 CA-GAT-MAPPO 与 Factorized-Action GAT-QMIX 的基础接口。已执行的 CFC-QMIX 结构变体见第 3.13 节，当前 CPU 调度主线采用 CFC-QMIX 权重加只保留计算裕量的 EDF，规则见第 3.14 节。网络宽度、训练超参数、随机种子、场景数量和统计协议以实际批次配置为准。[系统模型](2_system_model.md) · [实验协议](4_experimental_protocol.md)
 
 本章中的 actor 始终生成动作提案，而不是最终执行动作。对任意时隙，方法链路固定为
 
@@ -513,7 +513,7 @@ $$
 
 ## 3.7 Centralized critic
 
-主方法采用单个共享的 centralized global value：
+CA-GAT-MAPPO 采用单个共享的 centralized global value：
 
 $$
 V_\phi(s_t)=V_\phi\left(\operatorname{Enc}_{\mathrm{cent}}(s_t)\right)\in\mathbb{R}.
@@ -575,7 +575,7 @@ $$
 \rho_{i,t}(\theta)=\exp\left(\log\pi_{\theta,i}^{\mathrm{joint}}(t)-\log\pi_{\theta_{\mathrm{old}},i}^{\mathrm{joint}}(t)\right).
 $$
 
-主方法使用 clipped surrogate：
+CA-GAT-MAPPO 使用 clipped surrogate：
 
 $$
 \mathcal{L}_{\mathrm{clip}}(\theta)=\mathbb{E}_{i,t}\left[\min\left(\rho_{i,t}(\theta)\widehat A_t,\operatorname{clip}\left(\rho_{i,t}(\theta),1-\epsilon_{\mathrm{clip}},1+\epsilon_{\mathrm{clip}}\right)\widehat A_t\right)\right].
@@ -651,7 +651,7 @@ $$
 
 ### 3.10.1 基线的编码与分支 Q 值
 
-Factorized-Action GAT-QMIX 与主方法共享环境、actor-visible observation、动态候选图、固定七分支 domain、mask、deterministic executor 和 reward timing，但不共享可训练参数。为控制表示容量差异，基线采用相同的 CA-GATv2 图输入和 GRU 时序接口，再连接 branch-wise Q heads；具体层数和宽度由 Section 4/config 给出。
+Factorized-Action GAT-QMIX 与 CA-GAT-MAPPO 共享环境、actor-visible observation、动态候选图、固定七分支 domain、mask、deterministic executor 和 reward timing，两者分别训练各自的参数。为控制表示容量差异，基础 GAT-QMIX 采用相同的 CA-GATv2 图输入和 GRU 时序接口，再连接 branch-wise Q heads。具体层数和宽度由 Section 4/config 给出。
 
 令 $\mathbf{u}_i^Q(t)$ 为基线 GATv2+GRU 表征，$Q_{i,k}$ 为第 $k$ 个分支的 masked Q head。基线采用不枚举笛卡尔积的 additive factorized utility：
 
@@ -849,8 +849,8 @@ $$
 
 | 接口项 | 冻结内容 |
 |---|---|
-| Input | 与主方法相同的 actor-visible observation、动态图、masks、active indicators、recurrent state；训练 mixer 另接当前 centralized state $s_t$ |
-| Encoder | CA-GATv2 + GRU 的 agent-local representation；参数与主方法独立，capacity 由 Section 4 配置 |
+| Input | 与 CA-GAT-MAPPO 相同的 actor-visible observation、动态图、masks、active indicators、recurrent state；训练 mixer 另接当前 centralized state $s_t$ |
+| Encoder | CA-GATv2 + GRU 的 agent-local representation；参数与 CA-GAT-MAPPO 独立，capacity 由 Section 4 配置 |
 | Branch output | 七个前缀独立 Q heads；使用原条件 masks 与组内后缀最大化，保持 fixed domain、sampling/selection order 和 inactive canonical semantics |
 | Local utility | $Q_i=\sum_k b_i^{(k)}Q_{i,k}$，不枚举 flat joint action |
 | Mixer | $Q_{\mathrm{tot}}=f_\omega(Q_1,\ldots,Q_N;s_t)$；通过 non-negative mixing weights 保持 $\partial Q_{\mathrm{tot}}/\partial Q_i\ge0$ |
@@ -861,3 +861,84 @@ $$
 ### 3.12.6 本章不冻结的数字项
 
 以下内容只在 Section 4/config 冻结：hidden dimension、GAT 层数与 head 数、GRU dimension、learning rate、$\gamma$、GAE $\lambda$、PPO clip epsilon、entropy/value coefficient、batch size、rollout length、update epochs、epsilon schedule、target-update interval、replay size、训练 episode 数、seed 和场景数量。它们的延后不影响本章已经冻结的输入、输出、mask、branch dependency、proposal/execution boundary、rollout、target 和 evaluation inference contract。
+
+<a id="lw-cfc-architecture"></a>
+
+## 3.13 CFC-QMIX 开发对照中的服务裕量感知双 GRU
+
+本节记录已执行的 LW 开发对照所用结构，基础动作接口和训练框架沿用本章前述定义。最终主方法仍待确认。[开发评估协议](4_experimental_protocol.md#lw-development-protocol)
+
+### 3.13.1 图编码与循环记忆的分离
+
+共享图编码双 GRU 在每个时隙共用一套自节点编码、邻居编码和 GAT。图编码产生的候选端点特征继续供 Route 打分。Main 和 Route 在图编码后分别使用 128 维 GRU，独立保存和重置循环状态。Main 服务 TX 和 CPU，Route 服务卸载去向。回放前缀从相同的观测序列分别重建两条状态。
+
+候选沿用现有动作头、合法动作掩码、35 维关系投影、QMIX 混合器、奖励、监督目标和损失权重。按原 D 的参数分组，Route GRU 与 Route 评分头使用 $3\times10^{-5}$，共享图编码与 Main GRU 使用 $3\times10^{-4}$。相对 D-Shared 增加 99,072 个 GRU 参数，另设第 3.13.3 节的服务裕量更新项。[参数分组](../src/models/qmix_replay.py#L279) · [保留的归档源码](../logs/.repro/metadata/reference/frozen_runtime/lw-service-margin-dual-gru-20261125/src/models/c_feature_qmix_service_margin.py)
+
+| 模型 | 本批训练与评估场景 | Main 和 Route 共用 GAT | 独立 GRU | Route 服务裕量更新门 |
+| --- | --- | --- | --- | --- |
+| D-Shared | LW | 是 | 否 | 否 |
+| 原 D | LW | 否 | 是 | 否 |
+| 服务裕量感知双 GRU | LW | 是 | 是 | 是 |
+
+MTAN 的共享特征与任务专属注意力，以及 Soft Modularization 的任务条件模块组合，提供了选择共享位置的设计参照。项目的回放诊断比较卸载与资源调度对两类历史信息的依赖。[MTAN 原论文](https://arxiv.org/abs/1803.10704) · [Soft Modularization 原论文](https://proceedings.neurips.cc/paper_files/paper/2020/hash/32cfdce9631d8c7906e8e9d6e68b514b-Abstract.html) · [回放诊断结果](5_results_template.md#lw-memory-results)
+
+<a id="route-service-margin-gate"></a>
+
+### 3.13.2 Route GRU 的服务裕量输入
+
+对 UAV 在时隙 $t$ 的合法目的地 $j$，令 $s_{t,j}=d_t-\widehat T_{t,j}$，其中 $d_t$ 是队首待路由任务剩余的截止时间，$\widehat T_{t,j}$ 复用现有物理特征的 CPU 服务、CPU 队列、传输与 TX 队列时间估计。使用演员当前能看到的本机状态、候选公开消息和链路观测。待路由任务、计算能力和所需链路速率估计均有效时才纳入。Idle 与 Defer 为控制动作，目的地集合只包含合法 Local 和 Remote。所有统计都在动作选择前计算。[原物理关系估计](../src/models/route_physical_relations.py#L95)
+
+令 $L_t$ 为合法目的地集，$V_t\subseteq L_t$ 为可有效估计的目的地集，$\Delta t=0.02\,\mathrm{s}$ 为一个时隙。令 $g(s)=\operatorname{sgn}(s)\log(1+|s|/\Delta t)$，与原物理关系层的归一化口径一致。对 $V_t\ne\varnothing$ 使用四维输入
+
+$$
+u_t=\left[\min_{j\in V_t}g(s_{t,j}),\ \max_{j\in V_t}g(s_{t,j}),\ \frac{|\{j\in V_t:s_{t,j}\ge 0\}|}{|V_t|},\ \frac{|V_t|}{|L_t|}\right].
+$$
+
+无待路由任务、没有合法目的地或没有有效服务估计时，$u_t=0$。最小值、最大值和可行比例的分母都跳过无效估计。有效候选的零裕量仍计入非负裕量。最后一维记录可估时覆盖率。
+
+### 3.13.3 Route GRU 更新门
+
+记 $x_t$ 为共用 GAT 输出，$h_{t-1}$ 为本 UAV 的 Route 历史，回合起点清零。将输入和历史分别通过原 GRU 的仿射变换，记为 $(a_r,a_z,a_n)=W_{ih}x_t+b_{ih}$ 与 $(b_r,b_z,b_n)=W_{hh}h_{t-1}+b_{hh}$。普通 GRU 的重置门、更新门、候选状态与输出为
+
+$$
+r_t=\sigma(a_r+b_r),\quad z_t=\sigma(a_z+b_z),\quad
+n_t=\tanh(a_n+r_t\odot b_n),\quad h_t=z_t\odot h_{t-1}+(1-z_t)\odot n_t.
+$$
+
+服务裕量版仅在 Route 的 $z_t$ 预激活加入广播后的标量
+
+$$
+z_t=\sigma(a_z+b_z+\mathbf{1}w^\top u_t).
+$$
+
+$w\in\mathbb R^4$ 从零初始化并按 Route 参数组学习，方向由训练确定。$\mathbf 1$ 按 128 个隐藏维广播。Main 仍使用普通 GRU。原有公共消息年龄与 CSI 年龄特征继续由现有观察和评分路径使用。新增门控只读取 $u_t$。[归档源码](../logs/.repro/metadata/reference/frozen_runtime/lw-service-margin-dual-gru-20261125/src/models/c_feature_qmix_service_margin.py)
+
+服务裕量感知骨干以 `service_margin_dual_gru_v1` 记录，沿用 CFC-QMIX 的方法身份。该骨干保持公共消息年龄和 CSI 年龄的原有观测用法，新增更新项仅取合法、有效候选的服务裕量汇总。公共消息年龄作为后续研究假设保留。[保留的 LW 冻结结果](5_results_template.md#lw-four-model-results)
+
+<a id="cpu-cross-queue-rules"></a>
+
+## 3.14 CFC-QMIX 推理阶段的跨队列 CPU 调度
+
+各队列内部沿用第 2.6 节的 EDF。跨队列规则作用在网络生成提案之后、环境执行之前。对每架 UAV，只比较其本地及各来源远端 CPU 队列的合法队首。保留模型的空闲决定。若发生改选，使用模型给新队列评分最高的合法频率，由原执行器继续检查硬约束。Route 和 TX 仍由模型根据各组闭环观测决定。[队列与可见信息](2_system_model.md) · [规则实现](../src/diagnostics/cpu_edf_factorial.py) · [直接 EDF 和 LLF 实现](../src/diagnostics/b_cpu_queue_rules.py)
+
+记 $n(q)$ 为队列 $q$ 的槽初队首任务，$C_{n(q)}^{\mathrm{rem}}(t)$ 为其剩余算量，$f_i^{\max}$ 为执行节点 $i$ 的峰值 CPU 频率，$f_{i,q}^{*}(t)$ 为模型在队列 $q$ 上评分最高的合法正频率。到截止的剩余时隙包含当前时隙。若以正频率 $f$ 连续计算，计算裕量为
+
+$$
+\begin{aligned}
+d_q(t) &= t_{n(q)}^{\mathrm{ddl}}-t+1,\\
+s_q(t;f) &= d_q(t)-
+  \left\lceil \frac{C_{n(q)}^{\mathrm{rem}}(t)}{f\Delta t} \right\rceil .
+\end{aligned}
+$$
+
+其中 $d_q(t)$ 与 $s_q(t;f)$ 的单位均为时隙，$\Delta t$ 以秒计，$f$ 为每秒可完成的 CPU 周期数。$s_q(t;f)$ 表示在该频率和连续服务假设下可等待的时隙数。零裕量表示估计刚好能在截止时隙完成。负裕量表示按该频率估计的服务时长已超过剩余时间。
+
+| 规则 | 候选和排序 |
+| --- | --- |
+| 模型原策略 | 沿用 D-Shared 或原 D 自己选择的合法队列与频率 |
+| 直接跨队列 EDF | 所有合法队首按截止时间、任务编号、队列来源依次排序，取最靠前者 |
+| 双限制 EDF | 备选队列须来自本地与远端的另一侧，且队首峰值计算裕量满足 $0\le s_q(t;f_i^{\max})\le 10$。合格备选与模型原选项按 EDF 一起排序 |
+| 只保留裕量 EDF | 所有合法备选队列都可参与裕量筛选，含远端队列之间改选。仍用 $0\le s_q(t;f_i^{\max})\le 10$ 筛备选，合格备选与模型原选项按 EDF 一起排序 |
+| 跨队列 LLF | 在所有合法队首间，按 $s_q(t;f_{i,q}^{*}(t))$ 从小到大选队。裕量相同时按截止时间、任务编号、队列来源排序，负裕量也参与排序 |
+
+双限制 EDF 和只保留裕量 EDF 均将模型原选项保留在候选中。裕量筛选决定哪些备选能参与竞争，最终排序仍按截止时间。4 UAV 的双限制版做过一次规则参与训练采样的对照。当前只保留裕量的证据来自推理时加规则的冻结评估，覆盖 4 UAV 和 6 UAV 的 B、LW 场景。[双限制版训练开关对照](5_results_template.md#b-shared-edf-training-native-evaluation-seed42) · [4 UAV 结果](5_results_template.md#cpu-edf-margin-independent) · [6 UAV B 结果](5_results_template.md#six-uav-b-edf-plan) · [6 UAV LW 结果](5_results_template.md#six-uav-lw-matched)

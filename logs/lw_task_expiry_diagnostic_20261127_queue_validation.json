@@ -1,0 +1,438 @@
+{
+  "status": "PASS",
+  "condition": "LW",
+  "seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "training_seed": 42,
+  "training_steps": 40000,
+  "new_frozen_episodes": 10,
+  "reused_dual_episodes": 10,
+  "paired_tasks": 1852,
+  "network_updates": 0,
+  "exploration": false,
+  "device": "cpu",
+  "historical_reproduced_fields": [
+    "external_trace_sha256",
+    "arrival_trace_sha256",
+    "action_trace_sha256",
+    "hidden_trace_sha256",
+    "environment_contract_sha256",
+    "metrics"
+  ],
+  "shared_checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+  "dual_checkpoint_sha256": "e7dbcfd82c1fab2a6353ec61d5c9a0217ec2de012f0d940d2460fcd6c75cd073",
+  "actor_sha256": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+  "frozen_runtime_manifest_sha256": "09c8cb589ef74730e7bb5e53f1e28636df2f36986d4a3e7fe7466a6b986491a8",
+  "sources": [
+    {
+      "training_condition": "B",
+      "model": "shared",
+      "raw": "logs/complexity/cfc-qmix/complexity-v1-02/screen/D-Shared/episodes.jsonl",
+      "raw_sha256": "88832c217abdbf33e29cb44e874db103e75c73244164970e8a3f74701e7581b0"
+    },
+    {
+      "training_condition": "LW",
+      "model": "dual_gru",
+      "raw": "logs/lw_dual_gru_campaign_20261125/dual_gru_evaluation.jsonl",
+      "raw_sha256": "56fb824b92ad51adf74682e9de8445f1b58054fafac15ee66f5213242684215c"
+    }
+  ],
+  "stages": [
+    {
+      "deadline_group": "all",
+      "stage": "unbound",
+      "generated": 1852,
+      "shared_expired": 14,
+      "dual_expired": 3,
+      "dual_minus_shared_expired": -11,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "all",
+      "stage": "remote_before_cpu",
+      "generated": 1852,
+      "shared_expired": 5,
+      "dual_expired": 4,
+      "dual_minus_shared_expired": -1,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "all",
+      "stage": "cpu_no_service",
+      "generated": 1852,
+      "shared_expired": 346,
+      "dual_expired": 360,
+      "dual_minus_shared_expired": 14,
+      "shared_done_dual_expired": 120,
+      "dual_done_shared_expired": 109,
+      "shared_expired_on_local_path": 104,
+      "dual_expired_on_local_path": 168
+    },
+    {
+      "deadline_group": "all",
+      "stage": "cpu_received_service",
+      "generated": 1852,
+      "shared_expired": 292,
+      "dual_expired": 312,
+      "dual_minus_shared_expired": 20,
+      "shared_done_dual_expired": 97,
+      "dual_done_shared_expired": 86,
+      "shared_expired_on_local_path": 159,
+      "dual_expired_on_local_path": 216
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "stage": "unbound",
+      "generated": 439,
+      "shared_expired": 4,
+      "dual_expired": 2,
+      "dual_minus_shared_expired": -2,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "stage": "remote_before_cpu",
+      "generated": 439,
+      "shared_expired": 0,
+      "dual_expired": 2,
+      "dual_minus_shared_expired": 2,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "stage": "cpu_no_service",
+      "generated": 439,
+      "shared_expired": 80,
+      "dual_expired": 83,
+      "dual_minus_shared_expired": 3,
+      "shared_done_dual_expired": 35,
+      "dual_done_shared_expired": 31,
+      "shared_expired_on_local_path": 30,
+      "dual_expired_on_local_path": 61
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "stage": "cpu_received_service",
+      "generated": 439,
+      "shared_expired": 40,
+      "dual_expired": 40,
+      "dual_minus_shared_expired": 0,
+      "shared_done_dual_expired": 15,
+      "dual_done_shared_expired": 16,
+      "shared_expired_on_local_path": 30,
+      "dual_expired_on_local_path": 31
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "stage": "unbound",
+      "generated": 992,
+      "shared_expired": 7,
+      "dual_expired": 1,
+      "dual_minus_shared_expired": -6,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "stage": "remote_before_cpu",
+      "generated": 992,
+      "shared_expired": 4,
+      "dual_expired": 2,
+      "dual_minus_shared_expired": -2,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "stage": "cpu_no_service",
+      "generated": 992,
+      "shared_expired": 177,
+      "dual_expired": 197,
+      "dual_minus_shared_expired": 20,
+      "shared_done_dual_expired": 67,
+      "dual_done_shared_expired": 57,
+      "shared_expired_on_local_path": 54,
+      "dual_expired_on_local_path": 89
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "stage": "cpu_received_service",
+      "generated": 992,
+      "shared_expired": 165,
+      "dual_expired": 182,
+      "dual_minus_shared_expired": 17,
+      "shared_done_dual_expired": 61,
+      "dual_done_shared_expired": 42,
+      "shared_expired_on_local_path": 97,
+      "dual_expired_on_local_path": 136
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "stage": "unbound",
+      "generated": 421,
+      "shared_expired": 3,
+      "dual_expired": 0,
+      "dual_minus_shared_expired": -3,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "stage": "remote_before_cpu",
+      "generated": 421,
+      "shared_expired": 1,
+      "dual_expired": 0,
+      "dual_minus_shared_expired": -1,
+      "shared_done_dual_expired": 0,
+      "dual_done_shared_expired": 0,
+      "shared_expired_on_local_path": 0,
+      "dual_expired_on_local_path": 0
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "stage": "cpu_no_service",
+      "generated": 421,
+      "shared_expired": 89,
+      "dual_expired": 80,
+      "dual_minus_shared_expired": -9,
+      "shared_done_dual_expired": 18,
+      "dual_done_shared_expired": 21,
+      "shared_expired_on_local_path": 20,
+      "dual_expired_on_local_path": 18
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "stage": "cpu_received_service",
+      "generated": 421,
+      "shared_expired": 87,
+      "dual_expired": 90,
+      "dual_minus_shared_expired": 3,
+      "shared_done_dual_expired": 21,
+      "dual_done_shared_expired": 28,
+      "shared_expired_on_local_path": 32,
+      "dual_expired_on_local_path": 49
+    }
+  ],
+  "outcome_transitions": [
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "done",
+      "dual_outcome": "done",
+      "count": 860
+    },
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "done",
+      "dual_outcome": "expired",
+      "count": 217
+    },
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "done",
+      "dual_outcome": "truncated",
+      "count": 8
+    },
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "expired",
+      "dual_outcome": "done",
+      "count": 195
+    },
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "expired",
+      "dual_outcome": "expired",
+      "count": 462
+    },
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "truncated",
+      "dual_outcome": "done",
+      "count": 11
+    },
+    {
+      "deadline_group": "all",
+      "generated": 1852,
+      "shared_outcome": "truncated",
+      "dual_outcome": "truncated",
+      "count": 99
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "generated": 439,
+      "shared_outcome": "done",
+      "dual_outcome": "done",
+      "count": 250
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "generated": 439,
+      "shared_outcome": "done",
+      "dual_outcome": "expired",
+      "count": 50
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "generated": 439,
+      "shared_outcome": "expired",
+      "dual_outcome": "done",
+      "count": 47
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "generated": 439,
+      "shared_outcome": "expired",
+      "dual_outcome": "expired",
+      "count": 77
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "generated": 439,
+      "shared_outcome": "truncated",
+      "dual_outcome": "done",
+      "count": 4
+    },
+    {
+      "deadline_group": "deadline_1_to_20",
+      "generated": 439,
+      "shared_outcome": "truncated",
+      "dual_outcome": "truncated",
+      "count": 11
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "done",
+      "dual_outcome": "done",
+      "count": 450
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "done",
+      "dual_outcome": "expired",
+      "count": 128
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "done",
+      "dual_outcome": "truncated",
+      "count": 8
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "expired",
+      "dual_outcome": "done",
+      "count": 99
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "expired",
+      "dual_outcome": "expired",
+      "count": 254
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "truncated",
+      "dual_outcome": "done",
+      "count": 3
+    },
+    {
+      "deadline_group": "deadline_21_to_50",
+      "generated": 992,
+      "shared_outcome": "truncated",
+      "dual_outcome": "truncated",
+      "count": 50
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "generated": 421,
+      "shared_outcome": "done",
+      "dual_outcome": "done",
+      "count": 160
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "generated": 421,
+      "shared_outcome": "done",
+      "dual_outcome": "expired",
+      "count": 39
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "generated": 421,
+      "shared_outcome": "expired",
+      "dual_outcome": "done",
+      "count": 49
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "generated": 421,
+      "shared_outcome": "expired",
+      "dual_outcome": "expired",
+      "count": 131
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "generated": 421,
+      "shared_outcome": "truncated",
+      "dual_outcome": "done",
+      "count": 4
+    },
+    {
+      "deadline_group": "deadline_51_plus",
+      "generated": 421,
+      "shared_outcome": "truncated",
+      "dual_outcome": "truncated",
+      "count": 38
+    }
+  ],
+  "files_sha256": {
+    "lw_task_expiry_diagnostic_20261127_queue_task_pairs.csv": "88b0c3117b4e3b0be435a24a471e563760468a05c44d88db06519cf0bcc51dd7",
+    "lw_task_expiry_diagnostic_20261127_queue_expiry_stages.csv": "b83afcb03a885ba43f42b7ca3bbbd736abd9835f05585e72bdafcde08f671cb0",
+    "lw_task_expiry_diagnostic_20261127_queue_outcome_transitions.csv": "f83a3c550c7f48f942b837ed39c50272b4ea51cc8caeb0acc85a48d25db683f0"
+  },
+  "replay_receipt": "logs/lw_task_expiry_diagnostic_20261127_validation.json",
+  "replay_receipt_sha256": "04a40b34f11f00c74c5a2f68f5872e777a8d1c95c4781d14682bff56937815c9",
+  "replay_raw": "logs/lw_task_expiry_diagnostic_20261127_baseline_tasks.jsonl",
+  "replay_raw_sha256": "23367b4e94a35f975ec44617215176db68f64a0bdb3beddfcfe7402b8fa053a4",
+  "classification": "Local tasks enter the local compute queue at binding; remote tasks enter CPU after TX."
+}

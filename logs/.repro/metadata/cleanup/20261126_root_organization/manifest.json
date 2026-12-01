@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-26",
+  "category": "jetbrains_local_settings",
+  "original_directory": ".idea",
+  "current_directory": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea",
+  "file_count": 6,
+  "files": [
+    {
+      "original_path": ".idea/.gitignore",
+      "current_path": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea/.gitignore",
+      "bytes": 238,
+      "sha256": "99cf8e0c674840955d03ff19a4501c7ed49bbb2529ca9a1f6761a80108ee4ebe"
+    },
+    {
+      "original_path": ".idea/inspectionProfiles/profiles_settings.xml",
+      "current_path": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea/inspectionProfiles/profiles_settings.xml",
+      "bytes": 174,
+      "sha256": "6172c5997eeb3cd19c9ca2b5b97d6e2983cdd1fa60b2460d7bbb74055edcaa46"
+    },
+    {
+      "original_path": ".idea/inspectionProfiles/Project_Default.xml",
+      "current_path": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea/inspectionProfiles/Project_Default.xml",
+      "bytes": 411,
+      "sha256": "b0e896f380bddd7cc8c04842fff528383fef948766995614c0e06437e1e3fc3f"
+    },
+    {
+      "original_path": ".idea/My_project_li.iml",
+      "current_path": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea/My_project_li.iml",
+      "bytes": 577,
+      "sha256": "e261049bd8fad66b20cb7089fa857fc0e4b555fe0f2d48f97ff1251a5f66a918"
+    },
+    {
+      "original_path": ".idea/vcs.xml",
+      "current_path": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea/vcs.xml",
+      "bytes": 172,
+      "sha256": "62be7e0a7f84ab3c35b4d4bafb890a4951d061eadafde1a10aa3f5d0406db5df"
+    },
+    {
+      "original_path": ".idea/workspace.xml",
+      "current_path": "logs/.repro/metadata/cleanup/20261126_root_organization/.idea/workspace.xml",
+      "bytes": 12221,
+      "sha256": "9899c5c8c500449e895eb939f9c928c8e80268ba175bd039e062affb42aa6149"
+    }
+  ]
+}

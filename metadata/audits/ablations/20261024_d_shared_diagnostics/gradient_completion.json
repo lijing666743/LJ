@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "probe_count": 32,
-  "optimizer_updates": 0,
-  "environment_steps": 0,
-  "all_source_weights_unchanged": true
-}

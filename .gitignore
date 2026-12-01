@@ -68,6 +68,7 @@ tmp/
 
 # 本机生成的完整恢复压缩包、发布临时索引与上传状态，不进入普通Git。
 metadata/local_backups/
+logs/.repro/
 
 # Protected research material and local account state are not publication inputs.
 .agents/

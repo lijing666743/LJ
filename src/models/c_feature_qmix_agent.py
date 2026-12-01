@@ -66,6 +66,10 @@ class CFeatureQNetwork(nn.Module):
         self.config = config
 
     @property
+    def route_parameter_prefixes(self) -> tuple[str, ...]:
+        return tuple("backbone." + prefix for prefix in self.backbone.route_parameter_prefixes)
+
+    @property
     def heads(self):
         b = self.backbone
         return {key: (b.cpu_joint_scheduler.idle_scorer if key == "cpu_queue" else
@@ -82,13 +86,17 @@ class CFeatureQNetwork(nn.Module):
     def initial_hidden(self, batch_size=1):
         return self.backbone.initial_hidden(batch_size)
 
-    def _features(self, batch, hidden):
+    def _split_hidden(self, batch, hidden):
         batch.validate(self.spec)
         h = self.spec.gru_hidden_dimension
         if hidden.shape != (batch.self_features.shape[0], self.spec.uav_count, 2*h):
             raise ValueError("C-feature QMIX requires separate shared/Route hidden lanes")
-        shared = self.backbone._backbone_features(batch, hidden[..., :h])
-        route = self.backbone._backbone_features(batch, hidden[..., h:], private=True)
+        return hidden[..., :h], hidden[..., h:]
+
+    def _features(self, batch, hidden):
+        main_hidden, route_hidden = self._split_hidden(batch, hidden)
+        shared = self.backbone._backbone_features(batch, main_hidden)
+        route = self.backbone._backbone_features(batch, route_hidden, private=True)
         return shared, route, torch.cat((shared[1], route[1]), -1)
 
     def encode(self, batch, hidden):

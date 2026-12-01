@@ -8,11 +8,34 @@
 - 论文公式、章节材料和详细学术内容统一放入 `sections/`。
 - 真正的源代码必须放入 `src/`；`main.py` 必须保持轻量，只作为程序入口。
 - 测试代码放入 `tests/`。
-- 图片输出到 `plots/`；Dashboard CSV 输出到 `dashboard_logs/`；普通运行日志输出到 `logs/`。
+- 新实验的配置、训练数据、运行日志和 Dashboard CSV 直接平铺在现有 `logs/` 中，文件名带批次标识，启动前核对实际输出路径。不创建 `dashboard_logs/` 或其他额外实验输出目录。图片输出到现有 `plots/`。
+- 已启动和已完成的实验沿用原有配置与运行身份。历史产物归档时记录原路径、新路径和校验值。
 - 禁止伪造实验结果、指标、CSV、PNG 或其他运行产物。
 - 禁止在没有测试的情况下声称模块已经完成。
 - 每完成一个任务，都要更新 `README.md` 中的进度说明。
 - Python 文件、类和函数使用英文命名；README 和论文说明使用中文。
 - 公式使用标准 LaTeX，并为符号提供清晰定义。
 - 不得随意扩大研究范围；若需变更技术路线或任务边界，应先记录并确认。
-- 当前项目已切换至 Environment Implementation 阶段。允许开始实现 configuration、CLI、registry、runner、task lifecycle、queues、mobility、topology、channel、stale CSI/history、interference measurement、deterministic executor、communication service、CPU service、energy accounting、observation、reward、reset、step、metrics、Gate 0 tests、environment sanity、random policy 和 heuristic policy；Gate 0 通过前不得启动正式 RL training，不得声称 MAPPO/QMIX 已完成或生成正式训练结果。
+- 环境、接口或学习逻辑发生变更时，运行与变更有关的验证和回归；不得把已经验收的实现和历史训练误判为尚未完成。
+
+## 当前阶段与已完成范围（2026-12-01）
+
+2026-11-02 的历史验收覆盖现行系统模型、既有 C/D 算法实现及当时已授权的批次，统计范围为 10 种 40k 学习配置、17 次训练、680,000 个训练步、1,360 回合。[历史验收原稿](logs/.repro/metadata/local_backups/log_support_20261123/maintenance/project_consistency_20261102/review_branch/sections/results/20261102_EXPERIMENT_INVENTORY_VERIFIED.md)
+
+截至 2026-11-30，按第 5 章沿用的批次索引口径，累计完成 28 次 40k 正式训练、1,120,000 个环境步，截至 2026-12-01 清理后保留 23 次正式训练档案。取消实验、工程短步、冻结诊断和旧结果复用不得重复计作完整训练。[正式训练盘点](sections/5_results_template.md#formal-training-inventory)
+
+当前处于结果分析与论文整理阶段。推理阶段的 `0–10` 裕量 EDF 以 4 UAV 独立冻结复核为主证据。4 UAV 机制补评及 6 UAV B、LW 各自的匹配训练和四组冻结评估均已完成。正式稿的方法、规模与最终测试协议仍待确认。实验身份与结果以各批次的登记协议和验收记录为准。[当前进度](README.md#当前进度2026-12-01) · [CPU 选队批次索引](sections/5_results_template.md#cpu-edf-experiment-index)
+
+## 后续训练、评估与结果保护
+
+- 已有源码身份、训练seed、run_id、配置hash、checkpoint、CSV/JSON及原始评估结果必须保留，不得自动重跑、覆盖或为满足审查而重新生成。
+- 新的正式训练必须经过用户明确授权，并由用户在本地手动启动。Codex负责代码检查、问题诊断、配置审查、必要测试及提供准确运行命令；不得自行启动正式训练、自动续训或新的模型参数更新。
+- 新的模型评估同样需要独立授权与已批准协议。仅做文档、档案同步或只读审查时，不启动新评估、模型参数更新、生成测试轨迹或批量模型复制。
+- 不修改核心环境、模型、训练与评估实现，不改变已完成实验配置。本轮只允许已授权的说明修订和只读审计；已知问题与未知状态必须如实标记。
+- 论文主方法、系统规模与最终测试协议尚待用户确认。确认前不修改冻结的 `sections/2_system_model.md`、`sections/3_methods.md` 和 `sections/4_experimental_protocol.md`，不重新命名历史实验或改变method_id。
+- 已用于方法选择的1042—1046及2026103100—2026103119场景属于开发证据，不能重新命名为未见最终测试集。最终holdout只在方法、超参数和模型选择规则冻结后使用。
+- 模型盘点不等于备份；仅检查final.pt存在也不等于证明能够完整续训。复制前必须确认目标路径、可用空间、必要状态和外部依赖，复制后须独立校验；本轮不移动、删除、覆盖或大量复制模型。
+
+## 工作区和Git边界
+
+开始工作先记录分支、HEAD、工作区状态与远端main。保留用户未提交修改，不自动清理、reset、stash或覆盖。原实验工作区的HEAD与索引应保持不变；可从最新main在独立副本建立与当前任务对应的 `codex/` 工作分支，只同步明确授权的文件。推送须处于用户明确授权的同步范围内；合并main需单独批准，不得自行直接合并。

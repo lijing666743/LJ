@@ -1,0 +1,27 @@
+{
+  "directories": {
+    "experiments": {
+      "current_path": "logs/.repro/experiments",
+      "files": 148,
+      "bytes": 1589274,
+      "tree_sha256": "89325668c5021d6b940e4c0a092d8ecc325686488141f282abdb2107412118ed"
+    },
+    "dashboard_logs": {
+      "current_path": "logs/.repro/dashboard_logs",
+      "files": 263,
+      "bytes": 405093866,
+      "tree_sha256": "2516040318da4f0acfe99165b6d26f52583d54ac122ac1428b123c2153c5f50f"
+    },
+    "metadata": {
+      "current_path": "logs/.repro/metadata",
+      "files": 5076,
+      "bytes": 1308941839,
+      "tree_sha256": "d857874e5541f83d707c45d9fc1d59b5556cdc57a5a21c58992b8d2673c2e69e"
+    }
+  },
+  "file_index": "logs/experiment_file_index.csv",
+  "read_existing_results": "logs/experiment_batches.json",
+  "legacy_command_wrapper": "src/maintenance/run_with_original_paths.py",
+  "note": "Trees relocated within the workspace; hashes cover original names and bytes. Original manifest paths remain valid while using the legacy command wrapper.",
+  "subsequent_test_cleanup": "logs/unrelated_test_artifacts_cleanup.json"
+}

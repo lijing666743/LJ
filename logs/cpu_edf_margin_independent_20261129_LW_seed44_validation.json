@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "condition": "LW",
+  "training_seed": 44,
+  "training_updates": 0,
+  "exploration": false,
+  "actor_sha256": "cc27725f14d7e7332caf825d44630dbcb4d43639e97aedf38689e5bb74dc879e",
+  "checkpoint_sha256": "d542eb9dc2a262fbf31f2686e09dc10c927700ec90c1d4a0f2a92580fe9a53c8",
+  "protocol_sha256": "3330326915b51b0ed578ea829e259c3c6e8fc9209b1ca25588bc253164fa0547",
+  "new_frozen_episodes": 120,
+  "segments_sha256": {
+    "cpu_edf_margin_independent_20261129_LW_seed44_part01.jsonl": "1af505fa317d8d8858a3861f543ccc69ec41d2c23fdb2d0e8928f3dc2a83067e"
+  }
+}

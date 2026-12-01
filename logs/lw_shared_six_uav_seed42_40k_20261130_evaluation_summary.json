@@ -1,0 +1,208 @@
+{
+  "config_sha256": "d98888206b12801b6d4974d5ab525ff6eec7d8df8b2b131f1d8b22ff2c46a03b",
+  "protocol_sha256": "ffcaeec2f3fa2b0201e505a48bf3dc74a28960e2064e5f6e971d06c97d5c8c06",
+  "config_hash": "c86d8d909e24c3d598e67d51b5e2c3d03b64c23f2679a647b49326da5284b7a0",
+  "checkpoint_sha256": "d7c83ac90bb925be8ed4e070449c2a4e6bfd279e73c76c67d777c95e8c7ed838",
+  "actor_sha256": "0ebf8790d73bc3669b4d9a76f8fbb629d9aed6bad58d747f29d17c00585bc9d6",
+  "environment_contract_sha256": "f1f6b3fe4546175f99f51ba6f6f149c6ab6af538a59d46aed20c5c4a33239f6d",
+  "parts_sha256": {
+    "lw_shared_six_uav_seed42_40k_20261130_evaluation_part_01.jsonl": "b74851a98db75eb05c5242764efe0ca244dda9ea8073470079e5e83a20f234b1"
+  },
+  "status": "PASS",
+  "condition": "six-UAV LW matched training and evaluation",
+  "training_seed": 42,
+  "training_updates": 0,
+  "exploration": false,
+  "evaluated_episodes": 120,
+  "pooled": {
+    "original": {
+      "generated": 8076,
+      "completed": 4645,
+      "expired": 2910,
+      "truncated": 521,
+      "completion_ratio": 0.5751609707776126,
+      "energy_per_completed_task_j": 0.3982210255315703,
+      "completed_task_weighted_e2e_delay_s": 0.4016232508073197,
+      "expiration_ratio": 0.3603268945022288,
+      "truncation_ratio": 0.0645121347201585,
+      "total_energy_j": 1849.736663594144,
+      "tx_energy_j": 25.035150417288275,
+      "cpu_energy_j": 1824.7015131768558,
+      "queue_changes": 0,
+      "decision_time_p50_ms": 11.4772,
+      "decision_time_p95_ms": 13.65124,
+      "timed_decisions": 14700
+    },
+    "direct_edf": {
+      "generated": 8076,
+      "completed": 4551,
+      "expired": 2977,
+      "truncated": 548,
+      "completion_ratio": 0.5635215453194651,
+      "energy_per_completed_task_j": 0.4131965743874318,
+      "completed_task_weighted_e2e_delay_s": 0.451206328279499,
+      "expiration_ratio": 0.3686230807330362,
+      "truncation_ratio": 0.06785537394749876,
+      "total_energy_j": 1880.4576100372021,
+      "tx_energy_j": 29.45008700810594,
+      "cpu_energy_j": 1851.0075230290963,
+      "queue_changes": 16741,
+      "decision_time_p50_ms": 11.6439,
+      "decision_time_p95_ms": 13.656165,
+      "timed_decisions": 14700
+    },
+    "margin_only": {
+      "generated": 8076,
+      "completed": 5089,
+      "expired": 2452,
+      "truncated": 535,
+      "completion_ratio": 0.6301386825160971,
+      "energy_per_completed_task_j": 0.37111839430882065,
+      "completed_task_weighted_e2e_delay_s": 0.47157398310080567,
+      "expiration_ratio": 0.30361565131253093,
+      "truncation_ratio": 0.06624566617137197,
+      "total_energy_j": 1888.6215086375882,
+      "tx_energy_j": 28.154116361871264,
+      "cpu_energy_j": 1860.467392275717,
+      "queue_changes": 10111,
+      "decision_time_p50_ms": 11.6133,
+      "decision_time_p95_ms": 13.639124999999998,
+      "timed_decisions": 14700
+    },
+    "llf": {
+      "generated": 8076,
+      "completed": 3973,
+      "expired": 3542,
+      "truncated": 561,
+      "completion_ratio": 0.491951461119366,
+      "energy_per_completed_task_j": 0.47518344292146614,
+      "completed_task_weighted_e2e_delay_s": 0.4572514472690662,
+      "expiration_ratio": 0.4385834571570084,
+      "truncation_ratio": 0.06946508172362556,
+      "total_energy_j": 1887.903818726985,
+      "tx_energy_j": 29.33209954230818,
+      "cpu_energy_j": 1858.5717191846768,
+      "queue_changes": 21882,
+      "decision_time_p50_ms": 11.6619,
+      "decision_time_p95_ms": 13.712204999999997,
+      "timed_decisions": 14700
+    }
+  },
+  "contrasts": {
+    "direct_edf_minus_original": {
+      "completed_delta": -94,
+      "delta_pp": -1.1639425458147599,
+      "paired_scene_interval_95_pp": [
+        -2.1779592062414523,
+        -0.08688584157001518
+      ],
+      "paired_scene_win_tie_loss": [
+        10,
+        0,
+        20
+      ],
+      "common_completed": 3586,
+      "common_delay_delta_ms": 62.097044060234246,
+      "common_delay_interval_95_ms": [
+        50.98648840381992,
+        72.66562671823318
+      ]
+    },
+    "margin_only_minus_original": {
+      "completed_delta": 444,
+      "delta_pp": 5.49777117384844,
+      "paired_scene_interval_95_pp": [
+        4.4508083991846785,
+        6.61278595903173
+      ],
+      "paired_scene_win_tie_loss": [
+        30,
+        0,
+        0
+      ],
+      "common_completed": 3990,
+      "common_delay_delta_ms": 67.71428571428571,
+      "common_delay_interval_95_ms": [
+        55.880855892365055,
+        79.41404856714882
+      ]
+    },
+    "llf_minus_original": {
+      "completed_delta": -672,
+      "delta_pp": -8.320950965824666,
+      "paired_scene_interval_95_pp": [
+        -9.956930971288944,
+        -6.6658022464523885
+      ],
+      "paired_scene_win_tie_loss": [
+        1,
+        0,
+        29
+      ],
+      "common_completed": 3234,
+      "common_delay_delta_ms": 69.78973407544837,
+      "common_delay_interval_95_ms": [
+        56.42322814838086,
+        82.29224519000138
+      ]
+    },
+    "margin_only_minus_direct_edf": {
+      "completed_delta": 538,
+      "delta_pp": 6.6617137196632,
+      "paired_scene_interval_95_pp": [
+        5.290764853112279,
+        8.04274485137649
+      ],
+      "paired_scene_win_tie_loss": [
+        29,
+        0,
+        1
+      ],
+      "common_completed": 4020,
+      "common_delay_delta_ms": -1.2338308457711442,
+      "common_delay_interval_95_ms": [
+        -6.983313980117411,
+        4.569984272916551
+      ]
+    },
+    "margin_only_minus_llf": {
+      "completed_delta": 1116,
+      "delta_pp": 13.818722139673106,
+      "paired_scene_interval_95_pp": [
+        11.702906548569752,
+        15.823788543773006
+      ],
+      "paired_scene_win_tie_loss": [
+        30,
+        0,
+        0
+      ],
+      "common_completed": 3579,
+      "common_delay_delta_ms": -19.172953338921488,
+      "common_delay_interval_95_ms": [
+        -26.953592156419003,
+        -11.316156859452756
+      ]
+    },
+    "direct_edf_minus_llf": {
+      "completed_delta": 578,
+      "delta_pp": 7.157008420009906,
+      "paired_scene_interval_95_pp": [
+        5.892573891386301,
+        8.370832153582652
+      ],
+      "paired_scene_win_tie_loss": [
+        29,
+        0,
+        1
+      ],
+      "common_completed": 3505,
+      "common_delay_delta_ms": -18.310984308131243,
+      "common_delay_interval_95_ms": [
+        -22.491173198365374,
+        -14.4200864614748
+      ]
+    }
+  },
+  "by_scene_csv_sha256": "b2f9ab900fbb3a53ba134c839fceb077867f9178d82f014a0153a14e61ad9b9d"
+}

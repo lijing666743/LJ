@@ -1,18 +1,20 @@
-﻿# 2 系统模型与问题建模
+# 2 系统模型与问题建模
 
 ## 2.1 系统概述
 
-​      本文考虑由 $N$ 架 UAV 组成的动态异构多 UAV U2U-MEC 系统。UAV 既可以产生任务，也可以作为 U2U 发送节点、接收节点、本地计算节点或远程协同计算节点。系统在外生移动、动态候选邻居、资源异构、业务负载异构、建筑物遮挡、同频干扰、不完美 CSI、跨时隙队列和任务截止期共同存在的条件下运行。研究对象是单跳协同卸载与资源编排：任务只能从源 UAV 直接传输到一个目的 UAV，不能拆分到多个目的地，也不允许经由第三架 UAV 多跳转发。
+本文考虑由 $N$ 架 UAV 组成的动态异构多 UAV U2U-MEC 系统。UAV 既可以产生任务，也可以作为 U2U 发送节点、接收节点、本地计算节点或远程协同计算节点。系统在外生移动、动态候选邻居、资源异构、业务负载异构、建筑物遮挡、同频干扰、不完美 CSI、跨时隙队列和任务截止期共同存在的条件下运行。研究对象是单跳协同卸载与资源编排：任务只能从源 UAV 直接传输到一个目的 UAV，不能拆分到多个目的地，也不允许经由第三架 UAV 多跳转发。
 
-​      系统时间被离散为长度为 $\Delta t$ 的时隙，时隙 $t$ 对应连续时间区间 $[t\Delta t,(t+1)\Delta t)$。槽初表示该区间开始的边界，槽内只对槽初已经存在的队列执行传输和计算服务，槽末表示本槽服务完成后的边界并承载到达、绑定、转队和完成等事件。新任务在时隙 $t_n^{\mathrm{arr}}$ 的槽末生成并到达，记录其到达事件所属时隙索引 $t_n^{\mathrm{arr}}$，因此在 $t_n^{\mathrm{arr}}+1$ 的槽初才首次进入 actor 可见的未绑定队列并允许 route；本槽 route 决策在槽末绑定目的地，任务从下一时隙起才可接受传输或 CPU 服务。传输完成任务同样在槽末转入 CPU 队列，并在下一时隙首次计算。该安排保留传输中断、排队等待、CPU 竞争和截止期违约的端到端因果关系。任务结果回传暂不单独建模，因此远程计算完成表示任务服务过程结束；若后续研究需要刻画结果数据回传，可在主模型通过附加的反向服务队列扩展，但不改变本章的单跳输入卸载接口。
+系统时间被离散为长度为 $\Delta t$ 的时隙，时隙 $t$ 对应连续时间区间 $[t\Delta t,(t+1)\Delta t)$。槽初表示该区间开始的边界，槽内只对槽初已经存在的队列执行传输和计算服务，槽末表示本槽服务完成后的边界并承载到达、绑定、转队和完成等事件。新任务在时隙 $t_n^{\mathrm{arr}}$ 的槽末生成并到达，记录其到达事件所属时隙索引 $t_n^{\mathrm{arr}}$，因此在 $t_n^{\mathrm{arr}}+1$ 的槽初才首次进入 actor 可见的未绑定队列并允许 route；本槽 route 决策在槽末绑定目的地，任务从下一时隙起才可接受传输或 CPU 服务。传输完成任务同样在槽末转入 CPU 队列，并在下一时隙首次计算。该安排保留传输中断、排队等待、CPU 竞争和截止期违约的端到端因果关系。任务结果回传暂不单独建模，因此远程计算完成表示任务服务过程结束；若后续研究需要刻画结果数据回传，可在主模型通过附加的反向服务队列扩展，但不改变本章的单跳输入卸载接口。
 
-​      本章的主模型包括 UAV 状态、任务生命周期、EDF 队列、外生移动、轻量 U2U 物理层评价、固定资源组、跨时隙传输和计算服务、主动通信及 CPU 能耗、七分支离散动作、半双工与节点独占无线调度的联合解析和 Dec-POMDP 信息边界。第三 UAV 软遮挡、高保真传播回放、UAV 数量 OOD 和离散硬件类型属于主实验通过后再考虑的可选扩展；连续资源动作同样不进入主模型。它们不改变主模型中任务不可多目的地拆分、单跳、固定高度、固定资源组和槽边界等冻结规则。
+本章的主模型包括 UAV 状态、任务生命周期、EDF 队列、外生移动、轻量 U2U 物理层评价、固定资源组、跨时隙传输和计算服务、主动通信及 CPU 能耗、七分支离散动作、半双工与节点独占无线调度的联合解析和 Dec-POMDP 信息边界。第三 UAV 软遮挡、高保真传播回放、跨 UAV 数量直接迁移和离散硬件类型属于可选扩展；连续资源动作同样不进入主模型。它们不改变主模型中任务不可多目的地拆分、单跳、固定高度、固定资源组和槽边界等冻结规则。
 
-​      本章刻意限定建模声明边界。该模型不是完整飞控系统，不包含六自由度飞行动力学、旋翼推力、姿态控制或飞控回路；不是完整通信协议栈，不包含包级重传、HARQ、随机接入和控制信令细节；不是实测信道、NS-3 包级联动或实时射线追踪系统。无线部分属于 modeled physical-layer evaluation：它用几何遮挡、路径损耗、相关阴影、槽级衰落、不完美 CSI 和同频干扰生成可解释的链路评价量，用于比较卸载和资源编排行为，而不宣称替代实测或高保真物理层仿真。
+已完成实验以 4 UAV 为主，并在 6 UAV B、LW 场景分别完成从零训练与冻结对照。两种规模均使用本章的队列、时隙和硬约束定义，具体数量和环境参数由各自批次配置给出。[6 UAV B 实验协议](4_experimental_protocol.md#six-uav-b-evaluation-protocol) · [6 UAV LW 实验协议](4_experimental_protocol.md#six-uav-lw-evaluation-protocol)
+
+本章刻意限定建模声明边界。该模型不是完整飞控系统，不包含六自由度飞行动力学、旋翼推力、姿态控制或飞控回路；不是完整通信协议栈，不包含包级重传、HARQ、随机接入和控制信令细节；不是实测信道、NS-3 包级联动或实时射线追踪系统。无线部分属于 modeled physical-layer evaluation：它用几何遮挡、路径损耗、相关阴影、槽级衰落、不完美 CSI 和同频干扰生成可解释的链路评价量，用于比较卸载和资源编排行为，而不宣称替代实测或高保真物理层仿真。
 
 ## 2.2 符号与基本定义
 
-​      系统采用离散时隙、有限 UAV 集合和显式任务记录。下表集中给出跨小节重复使用的符号；首次出现时仍在局部文字中补充其物理含义和单位。
+系统采用离散时隙、有限 UAV 集合和显式任务记录。下表集中给出跨小节重复使用的符号；首次出现时仍在局部文字中补充其物理含义和单位。
 
 | 分组 | 符号 | 含义 | 单位或定义域 |
 |---|---|---|---|
@@ -163,7 +165,7 @@ $$
 
 route 决策在槽末生效并使任务进入 local 或 tx 队列时，任务才完成目的地绑定；绑定后目的地字段保持不变。
 
-​      默认参数用于编码初始接口和 Gate P 数值可行性检查前的可复现实验起点。它们不等同于已完成的物理层标定结果。
+默认参数用于编码初始接口和 Gate P 数值可行性检查前的可复现实验起点。它们不等同于已完成的物理层标定结果。
 
 | 参数 | 编码初始值 | 单位 | 状态 |
 |---|---:|---|---|
@@ -193,7 +195,7 @@ route 决策在槽末生效并使任务进入 local 或 tx 队列时，任务才
 | $R_{\mathrm{cand}}$ | $500$ | m | Gate P 待校准 |
 | $a^{\mathrm{CSI}}$ | $0$ | slot | 敏感性参数，主场景可设为 $\{0,3,5\}$ |
 
-​      “已冻结”表示本章不得改变其语义；“Gate P 待校准”在本章仅表示通过仿真链路预算、deadline 和能量 pilot 进行数值可行性检查与仿真尺度冻结，不表示现场测量、射线追踪或物理传播模型标定；“敏感性参数”表示在主模型结构不变的前提下考察结论对数值设置的依赖性，在实验结果产生前不据此声称鲁棒性。
+“已冻结”表示本章不得改变其语义；“Gate P 待校准”在本章仅表示通过仿真链路预算、deadline 和能量 pilot 进行数值可行性检查与仿真尺度冻结，不表示现场测量、射线追踪或物理传播模型标定；“敏感性参数”表示在主模型结构不变的前提下考察结论对数值设置的依赖性，在实验结果产生前不据此声称鲁棒性。
 
 ## 2.3 UAV平台与节点功能模型
 
@@ -574,6 +576,8 @@ t_n^{\mathrm{ddl}}-t+1.
 $$
 
 余量越小表示任务越紧迫；在最后允许服务的时隙 $t=t_n^{\mathrm{ddl}}$，slack 等于 $1$，活动任务不应出现 $0$ 或负数 slack。相同 slack 时采用固定任务标识作为可复现的 tie-break，不把随机打散引入队列语义。
+
+每条队列内部的 EDF 负责确定队首。同一执行节点的 CPU 需要在本地队列与各来源远端 CPU 队列之间选择时，候选是各合法队首。冻结评估中的跨队列 EDF、计算裕量 EDF 和 LLF 作用于这一层的选队，队列内部顺序仍按本节定义。[跨队列规则](3_methods.md#cpu-cross-queue-rules)
 
 route 只处理槽初 $Q_i^{\mathrm{unb}}(t)$ 中的最高优先级任务，并在 local、defer 或当前候选远程 UAV 中选择；选择 local 或远程目的地时，route 决策在槽末生效并一次性绑定目的地，不直接产生本槽传输服务。tx_select 只从槽初已有的 $Q_{i\rightarrow j}^{\mathrm{tx}}(t)$ 中选择一个非空传输队列，并负责本槽服务预算分配；该动作只服务已绑定的传输队列，不参与目的地选择或改变 $d_n^{\mathrm{dst}}$。两者即使在同一槽分别输出，也不能使新路由任务获得本槽传输服务。
 
@@ -2206,11 +2210,11 @@ truncated 仅是 episode 终止时的删失统计标签，不加入任务物理�
 
 本章的公式定义服务接口、约束和评价量，不证明任务完成率的理论最优边界，不证明策略对未测试规模或未测试分布的泛化，也不把经验趋势写成定理。任何数值、曲线、显著性或算法优越性结论都必须留给真实程序运行后的结果章节。
 
-历史干扰摘要是接收端经既有控制消息广播的抽象槽级控制信息，不展开完整控制信令协议、测量误差硬件或信令能耗；$\widehat\Gamma_{ij,r}^{\mathrm{hist}}(t)$ 是历史干扰链路质量代理量，不代表当前真实 SINR。计划测试应覆盖当前干扰信息泄漏、历史量只使用 $t-1$ 或更早数据、无历史时的缺省值与 mask、AoI 更新以及 actor 观测不含当前真实 SINR 等信息边界，但这些测试目前尚未实现，也不构成已完成的测试结果。
+历史干扰摘要是接收端经既有控制消息广播的抽象槽级控制信息，不展开完整控制信令协议、测量误差硬件或信令能耗；$\widehat\Gamma_{ij,r}^{\mathrm{hist}}(t)$ 是历史干扰链路质量代理量，不代表当前真实 SINR。Gate 0 环境回归已有针对当前真值不可见和历史 CSI、干扰观测因果性的用例，历史量只使用 $t-1$ 或更早的数据。历史量缺省、mask 和 AoI 更新等细项仍按本节的检查要求追溯。[Gate 0 测试](../tests/test_environment_gate0.py)
 
 ### 2.15.3 系统规则到代码和测试的映射
 
-下表只描述后续实现与测试应覆盖的接口，不声称这些模块当前已经实现。由于项目初始化阶段不编写系统实现代码，本表中的文件名是规划映射。本节的时间边界不变量是：槽末到达的任务下一槽可 route，槽末绑定或转队的任务下一槽可服务，deadline 时隙服务结束后再结算。计划测试应覆盖这些 off-by-one 与槽边界用例；以下仅为测试要求，不代表测试已经实现。
+本节列出系统接口的现行代码位置和对应检查要求。槽末到达的任务下一槽可 route，槽末绑定或转队的任务下一槽可服务，deadline 时隙服务结束后再结算。Gate 0 用例见环境回归文件，具体批次验收以对应的运行记录为准。[Gate 0 测试](../tests/test_environment_gate0.py)
 
 outage 口径的计划测试至少包括：
 
@@ -2330,28 +2334,28 @@ P1-04 计划测试还应覆盖以下物理层可执行性边界（仅新增测�
 - reset 后历史干扰估计、mask、消息 AoI、CSI mask 和历史质量代理均有合法初值，slot 0 不访问负索引；
 - 若测量或 AoI 过程包含随机性，固定 seed 下应可复现。
 
-| 系统规则 | 形式化对象或不变量 | 计划实现位置 | 计划测试或 Gate |
+| 系统规则 | 形式化对象或不变量 | 实现位置 | 检查要求或 Gate |
 |---|---|---|---|
 | 任务记录与生命周期 | $\tau_n$、$\mathcal S_{\mathrm{task}}$、$\mathcal T_{\mathrm{task}}$；unbound→local/tx 时一次性绑定目的地，且 local、tx、cpu 状态下目的地不可变 | src/env/tasks.py | 目的地标记与任务生命周期测试，Gate 0 |
 | bit 守恒 | local 绑定后 $D_n^{\mathrm{rem}}=0$；远程任务按实际传输服务递减且不为负 | src/env/queues.py | local 绑定清零与远程 bit 守恒测试，Gate 0 |
 | cycle 守恒 | $C_n^{\mathrm{rem}}$ 按实际 CPU 服务递减且不为负 | src/env/queues.py | cycle 守恒测试，Gate 0 |
 | 状态机合法性 | 只允许 $\mathcal T_{\mathrm{task}}$ 中的转移 | src/env/tasks.py | 零非法状态转移测试，Gate 0 |
-| route/tx 分离 | route 仅操作 $Q_i^{\mathrm{unb}}$ 并一次性绑定；tx_select 仅操作 $Q_{i\rightarrow j}^{\mathrm{tx}}$ 且不改变目的地 | src/env/action_space.py，src/env/queues.py | 同槽因果测试，Gate 0 |
-| 槽边界 | 新路由、新到达和传输完成任务下一槽才可服务 | src/env/u2u_mec_env.py | 槽序列测试，Gate 0 |
+| route/tx 分离 | route 仅操作 $Q_i^{\mathrm{unb}}$ 并一次性绑定；tx_select 仅操作 $Q_{i\rightarrow j}^{\mathrm{tx}}$ 且不改变目的地 | src/env/actions.py，src/env/queues.py | 同槽因果测试，Gate 0 |
+| 槽边界 | 新路由、新到达和传输完成任务下一槽才可服务 | src/env/environment.py | 槽序列测试，Gate 0 |
 | 固定高度 | $\mathbf q_i(t)=[x_i(t),y_i(t),H]^{\mathrm T}$ | src/env/mobility.py | 高度不变测试，Gate 0 |
 | 动态候选邻居 | $\mathcal N_i(t)$ 与三维距离阈值 | src/env/topology.py | 邻居边界测试，Gate 1 |
-| 建筑物遮挡 | 存在量词几何相交判定 | src/env/buildings.py | 遮挡几何测试，Gate 1 |
-| 固定资源组 | $\mathcal G_1,\ldots,\mathcal G_5$ 及宽度 mask | src/env/resource_groups.py | 资源组边界测试，Gate 0 |
+| 建筑物遮挡 | 存在量词几何相交判定 | src/env/channel.py | 遮挡几何测试，Gate 1 |
+| 固定资源组 | $\mathcal G_1,\ldots,\mathcal G_5$ 及宽度 mask | src/config.py，src/env/actions.py | 资源组边界测试，Gate 0 |
 | SINR 与有效速率 | $\mathrm{SINR}_{ij,r}$、$R_{ij}^{\mathrm{eff}}$ | src/env/channel.py | 干扰和速率单元测试，Gate 1 |
-| RU、噪声与历史干扰 | $B_{\mathrm{RU}}$、$P_{\mathrm{noise,RU}}$、$I_{ij,r}^{\mathrm{meas}}$、$\widehat I_{j,r}^{\mathrm{hist}}$、AoI | src/env/channel.py，src/agents/observation.py | P1-04 测量、单位链、时序、mask 和 freshness 计划测试，Gate 1 |
+| RU、噪声与历史干扰 | $B_{\mathrm{RU}}$、$P_{\mathrm{noise,RU}}$、$I_{ij,r}^{\mathrm{meas}}$、$\widehat I_{j,r}^{\mathrm{hist}}$、AoI | src/env/channel.py，src/env/observation.py | P1-04 测量、单位链、时序、mask 和 freshness 计划测试，Gate 1 |
 | outage 统计 | 仅对 $y_{ij}=1$、$p_i^{\mathrm{exec}}(t)>0$、实际资源占用非空且队列剩余 bit 大于零的实际传输尝试统计；其余为 NA | src/env/channel.py，src/evaluation/ | outage 口径测试，Gate 1 |
 | 能量守恒 | $\overline E_i^{\mathrm{act,cand}}(t;\ell^\star)\le E_i^{\mathrm{res}}(t)$；$E_i^{\mathrm{res}}(t+1)=E_i^{\mathrm{res}}(t)-E_i^{\mathrm{act}}(t)$ | src/env/energy.py | candidate 预留硬约束、executed 实际能耗守恒与非负测试，Gate 0 |
 | 实际服务与能耗 | $\tau_{ij}^{\mathrm{tx}}$、$\tau_i^{\mathrm{cpu}}$；提前完成后按实际活跃时间扣除，executed power 的 outage 尝试按整槽计 | src/env/energy.py，src/env/queues.py | 提前完成能耗、executed-power outage 整槽发射尝试、实际能耗不超过 candidate 预留、剩余能量按实际能耗更新，均为计划测试，Gate 0 |
-| 离散能量降档 | $1.0\rightarrow0.5\rightarrow0.25\rightarrow0$ | src/env/energy.py，src/agents/action_mask.py | 档位闭集测试，Gate 0 |
-| 联合半双工（半双工 + 节点独占无线调度） | 同一 UAV 不得同时发送和接收，且每个时隙至多关联一条最终接受无线边；端点不相交的边可并发 | src/env/half_duplex_resolver.py | 共享端点冲突、端点不相交并发与 RU 重叠干扰测试，Gate 0 |
-| 信息权限 | actor 只使用 $o_i(t)$，禁止读取真实遮挡、当前真实信道/SINR/干扰、当前联合动作结果、未来位置、真实 $\lambda_i$ 和完整私有队列 | src/agents/observation.py | 信息泄漏、历史量时序、缺省值与 mask、AoI 更新测试，Gate 0 |
-| Gate P 数值可行性检查 | 仿真链路预算、deadline 与能量处于非退化区间；不构成外部传播标定 | configs/ 与 experiments/（待建） | Gate P pilot |
-| Gate 0 环境正确 | 任务、bit、cycle、energy 守恒；route/tx 分离；槽因果正确 | tests/（待建） | Gate 0 |
+| 离散能量降档 | $1.0\rightarrow0.5\rightarrow0.25\rightarrow0$ | src/env/energy.py，src/env/observation.py | 档位闭集测试，Gate 0 |
+| 联合半双工（半双工 + 节点独占无线调度） | 同一 UAV 不得同时发送和接收，且每个时隙至多关联一条最终接受无线边；端点不相交的边可并发 | src/env/executor.py | 共享端点冲突、端点不相交并发与 RU 重叠干扰测试，Gate 0 |
+| 信息权限 | actor 只使用 $o_i(t)$，禁止读取真实遮挡、当前真实信道/SINR/干扰、当前联合动作结果、未来位置、真实 $\lambda_i$ 和完整私有队列 | src/env/observation.py | 信息泄漏、历史量时序、缺省值与 mask、AoI 更新测试，Gate 0 |
+| Gate P 数值可行性检查 | 仿真链路预算、deadline 与能量处于非退化区间；不构成外部传播标定 | src/config.py | Gate P pilot |
+| Gate 0 环境正确 | 任务、bit、cycle、energy 守恒；route/tx 分离；槽因果正确 | tests/test_environment_gate0.py | Gate 0 |
 
 ### 2.15.4 本章与后续章节的关系
 

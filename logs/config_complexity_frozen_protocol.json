@@ -1,0 +1,79 @@
+{
+  "schema": "cfc_qmix_complexity_frozen_screen.v1",
+  "method_id": "c_feature_credit_qmix",
+  "training_seed": 42,
+  "training_steps": 40000,
+  "uav_count": 4,
+  "episode_horizon": 500,
+  "scenario_id": "remote_stress_v2",
+  "screen_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "engineering_seeds": [
+    2026111900,
+    2026111901,
+    2026111902
+  ],
+  "bridge_seed": 2026103100,
+  "conditions": {
+    "B": {},
+    "L": {
+      "arrival_probabilities": [
+        0.07005,
+        0.165,
+        0.03,
+        0.09495
+      ]
+    },
+    "W": {
+      "shadowing_correlation_distance_m": 10
+    },
+    "LW": {
+      "arrival_probabilities": [
+        0.07005,
+        0.165,
+        0.03,
+        0.09495
+      ],
+      "shadowing_correlation_distance_m": 10
+    }
+  },
+  "models": {
+    "D-Shared": {
+      "runtime": "shared",
+      "mode": "shared_single_v1",
+      "config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+      "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+      "checkpoint": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+      "reference": "logs/credit_evidence/20261031/independent_validation/responsibility42/episodes.jsonl",
+      "reference_sha256": "09f1d08a8810c481dc90c56dd2099619d68e00029d327310afa5b72d14403b55"
+    },
+    "D": {
+      "runtime": "d",
+      "mode": "dual_private_v1",
+      "config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+      "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+      "checkpoint": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+      "reference": "logs/development_bridge/20261104/development/D42/episodes.jsonl",
+      "reference_sha256": "a5d2d48ed0764e563fcb2801c091ae0b94d74c0d64fde8a493e1815dc31b87f2"
+    },
+    "D-Fixed": {
+      "runtime": "live",
+      "mode": "dual_main_to_route_fixed_v1",
+      "config_hash": "56f30f9cae378d0550017fca1e76b0dbf2f80c1cfba96c344f961e5ee4f46f83",
+      "checkpoint_sha256": "1742df8e63434e52c13429814c367f84a98ebd9807bd861fa8b91d09c9c90b6d",
+      "checkpoint": "logs/ablations/d-main-to-route/fixed/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-56f30f9cae37__git-eb1140cefc4a/checkpoints/final.pt",
+      "reference": "logs/ablations/d-main-to-route/fixed/seed42/development20/qmix-eval__9071771f8da42916/episode_metrics.jsonl",
+      "reference_sha256": "76b87b690b7919123678f5ac8cf1536efd14bb2083d4ce7b90530419a4649a6f"
+    }
+  }
+}

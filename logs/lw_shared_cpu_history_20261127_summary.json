@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "scope": "B-trained seed42 40k D-Shared on ten saved LW scenarios",
+  "new_rollouts": 0,
+  "training_updates": 0,
+  "sources_sha256": {
+    "logs/lw_task_expiry_diagnostic_20261127_baseline_tasks.jsonl": "23367b4e94a35f975ec44617215176db68f64a0bdb3beddfcfe7402b8fa053a4",
+    "logs/lw_shared_cpu_last_chance_20261127_episodes.jsonl": "5974b0ab23df48209e1c276a34bd884ed897fed64bd41e60d249b4cd928a71db",
+    "logs/lw_shared_cpu_repeat_guard_20261127_episodes.jsonl": "c06f50a24f915c9a8ae707eb24b8ee7eacb3b0ad2c49769bb9e0b3cda7c63042",
+    "logs/lw_compute_service_diagnostic_20261127_shared_trace.jsonl": "63eb5e66ed70b0fa5fba10c5e082084d81f43f882f0448f2117540fd8c34166a"
+  },
+  "source_configuration_file_sha256": "d6840bda9f988920984102a74caee17a190540ea7d05e6400e0309fbe45479c0",
+  "analysis_source_sha256": "3c42385ac13d15e0b138e2dae2c7777c7ec3ab0991065e094ef6ac55b2c19030",
+  "coverage": {
+    "verified_slot_uav_records": 20000,
+    "positive_cpu_service_events": 14612,
+    "slots_with_both_queues_legal": 4255,
+    "verified_task_cycle_ledgers": 1852,
+    "verified_local_remote_pairs": 3992
+  },
+  "slot_duration_s": 0.02,
+  "hardware_peak_cycles_per_slot": [
+    39447427.60048,
+    28680546.925352003,
+    79951908.74936,
+    39979022.89124
+  ],
+  "intervention_coverage": {
+    "local_priority": 375,
+    "repeat_guard": 49
+  },
+  "risk_target": "factual on-time completion under the original policy, excluding truncations",
+  "history_window_slots": 8,
+  "history_shrinkage_pseudocount": 8,
+  "first_competition": {
+    "terminal_samples": 754,
+    "done": 455,
+    "excluded_truncations": 32,
+    "models": {
+      "physical": {
+        "brier": 0.14613171246302234,
+        "brier_improvement": 0.0,
+        "paired_95_interval": [
+          0.0,
+          0.0
+        ],
+        "scene_brier_better_tied_worse": [
+          0,
+          10,
+          0
+        ]
+      },
+      "since_last_grant": {
+        "brier": 0.1454370181345046,
+        "brier_improvement": 0.0006946943285177471,
+        "paired_95_interval": [
+          -0.0020709974018987953,
+          0.0027597933760030117
+        ],
+        "scene_brier_better_tied_worse": [
+          6,
+          0,
+          4
+        ]
+      },
+      "waiting_or_queue_age": {
+        "brier": 0.1417609370693379,
+        "brier_improvement": 0.004370775393684469,
+        "paired_95_interval": [
+          0.0029655145462860032,
+          0.00550391475620827
+        ],
+        "scene_brier_better_tied_worse": [
+          9,
+          0,
+          1
+        ]
+      },
+      "recent_grants": {
+        "brier": 0.14669449583398697,
+        "brier_improvement": -0.0005627833709646229,
+        "paired_95_interval": [
+          -0.003028671590499599,
+          0.001302979423474312
+        ],
+        "scene_brier_better_tied_worse": [
+          5,
+          0,
+          5
+        ]
+      }
+    }
+  },
+  "first_competition_with_peak_margin_0_to_10": {
+    "terminal_samples": 316,
+    "done": 143,
+    "excluded_truncations": 13,
+    "models": {
+      "physical": {
+        "brier": 0.21880448454393772,
+        "brier_improvement": 0.0,
+        "paired_95_interval": [
+          0.0,
+          0.0
+        ],
+        "scene_brier_better_tied_worse": [
+          0,
+          10,
+          0
+        ]
+      },
+      "since_last_grant": {
+        "brier": 0.21827767026872877,
+        "brier_improvement": 0.0005268142752089772,
+        "paired_95_interval": [
+          -0.0029567499796195546,
+          0.004279772770832796
+        ],
+        "scene_brier_better_tied_worse": [
+          4,
+          1,
+          5
+        ]
+      },
+      "waiting_or_queue_age": {
+        "brier": 0.21013761606394474,
+        "brier_improvement": 0.008666868479992984,
+        "paired_95_interval": [
+          -0.0020970738930523787,
+          0.019881537186902765
+        ],
+        "scene_brier_better_tied_worse": [
+          6,
+          1,
+          3
+        ]
+      },
+      "recent_grants": {
+        "brier": 0.21861085619654771,
+        "brier_improvement": 0.00019362834739000267,
+        "paired_95_interval": [
+          -0.0028710932454488023,
+          0.0032173958733309575
+        ],
+        "scene_brier_better_tied_worse": [
+          5,
+          1,
+          4
+        ]
+      }
+    }
+  },
+  "sha256": {
+    "lw_shared_cpu_history_20261127_baseline_decision_pairs.csv": "1cf12eb2848baa79427f4904b2a18b10250f1219435a002d5628cd59bfcda4f9",
+    "lw_shared_cpu_history_20261127_intervention_context.csv": "446734d626549e0050e2f299938b1a21dd847356b9144023d3e02dd9eea87dd0",
+    "lw_shared_cpu_history_20261127_task_risk.csv": "e538fca9af76c547706c923e5dfbeafbf3247be41377439394b301e47ec9afd7"
+  }
+}

@@ -1,0 +1,310 @@
+Verified the D-Shared checkpoint and nine reference scenes per fold
+Starting physical comparison arm
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 110/185 on time, baseline 104, changed 143 CPU choices
+2026112001 treated 103/190 on time, baseline 106, changed 119 CPU choices
+2026112002 treated 101/187 on time, baseline 104, changed 37 CPU choices
+2026112003 treated 96/181 on time, baseline 96, changed 0 CPU choices
+2026112004 treated 120/176 on time, baseline 111, changed 165 CPU choices
+2026112005 treated 113/170 on time, baseline 113, changed 104 CPU choices
+2026112006 treated 136/207 on time, baseline 124, changed 174 CPU choices
+2026112007 treated 108/216 on time, baseline 116, changed 220 CPU choices
+2026112008 treated 122/191 on time, baseline 113, changed 225 CPU choices
+2026112009 treated 102/149 on time, baseline 98, changed 50 CPU choices
+Starting wait_history comparison arm
+2026112000 control matches the archived trajectory and tasks
+2026112000 treated 112/185 on time, baseline 104, changed 120 CPU choices
+2026112001 treated 105/190 on time, baseline 106, changed 110 CPU choices
+2026112002 treated 103/187 on time, baseline 104, changed 42 CPU choices
+2026112003 treated 96/181 on time, baseline 96, changed 0 CPU choices
+2026112004 treated 113/176 on time, baseline 111, changed 168 CPU choices
+2026112005 treated 114/170 on time, baseline 113, changed 77 CPU choices
+2026112006 treated 138/207 on time, baseline 124, changed 141 CPU choices
+2026112007 treated 117/216 on time, baseline 116, changed 309 CPU choices
+2026112008 treated 120/191 on time, baseline 113, changed 206 CPU choices
+2026112009 treated 101/149 on time, baseline 98, changed 56 CPU choices
+{
+  "status": "PASS",
+  "training_seed": 42,
+  "source_training_steps": 40000,
+  "training_updates": 0,
+  "exploration": false,
+  "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+  "source_config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+  "actor_sha256": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+  "evaluation_source_sha256": "22a2d969bd00137e32317cb6d703b9e14e2cf13bb1d57d586dfebc2fa8daabab",
+  "risk_implementation_sha256": "3c42385ac13d15e0b138e2dae2c7777c7ec3ab0991065e094ef6ac55b2c19030",
+  "baseline_raw_sha256": "23367b4e94a35f975ec44617215176db68f64a0bdb3beddfcfe7402b8fa053a4",
+  "risk_samples_sha256": "e538fca9af76c547706c923e5dfbeafbf3247be41377439394b301e47ec9afd7",
+  "evaluation_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "new_control_checks": 2,
+  "new_treatment_episodes": 20,
+  "paired_tasks": 1852,
+  "risk_samples": 754,
+  "fit_protocol": "task first known competition from the other nine scenes in each fold",
+  "surrogate": "one-slot serve versus wait using the frozen queue frequency and hardware peak deadline strata",
+  "candidate_peak_margin_window": [
+    0,
+    10
+  ],
+  "coverage": {
+    "physical": {
+      "cpu_queue_changed": 1237,
+      "changed_head_served": 1237,
+      "remote_to_local": 545,
+      "local_to_remote": 692
+    },
+    "wait_history": {
+      "cpu_queue_changed": 1229,
+      "changed_head_served": 1229,
+      "remote_to_local": 487,
+      "local_to_remote": 742
+    }
+  },
+  "original": {
+    "generated": 1852,
+    "completed": 1085,
+    "expired": 657,
+    "truncated": 110,
+    "completion_ratio": 0.5858531317494601,
+    "energy_per_completed_task_j": 0.46009950321131204,
+    "completed_task_weighted_e2e_delay_s": 0.38783410138248847,
+    "expiration_ratio": 0.3547516198704104,
+    "truncation_ratio": 0.05939524838012959,
+    "total_energy_j": 499.20796098427354
+  },
+  "physical": {
+    "generated": 1852,
+    "completed": 1111,
+    "expired": 630,
+    "truncated": 111,
+    "completion_ratio": 0.5998920086393088,
+    "energy_per_completed_task_j": 0.449059694080164,
+    "completed_task_weighted_e2e_delay_s": 0.42417641764176417,
+    "expiration_ratio": 0.34017278617710583,
+    "truncation_ratio": 0.05993520518358531,
+    "total_energy_j": 498.9053201230622
+  },
+  "wait_history": {
+    "generated": 1852,
+    "completed": 1119,
+    "expired": 622,
+    "truncated": 111,
+    "completion_ratio": 0.6042116630669546,
+    "energy_per_completed_task_j": 0.4478464083455809,
+    "completed_task_weighted_e2e_delay_s": 0.42586237712243075,
+    "expiration_ratio": 0.33585313174946,
+    "truncation_ratio": 0.05993520518358531,
+    "total_energy_j": 501.14013093870506
+  },
+  "prior_local_priority": {
+    "generated": 1852,
+    "completed": 1091,
+    "expired": 648,
+    "truncated": 113,
+    "completion_ratio": 0.5890928725701944,
+    "energy_per_completed_task_j": 0.4569743398192346,
+    "completed_task_weighted_e2e_delay_s": 0.3947571035747021,
+    "expiration_ratio": 0.34989200863930886,
+    "truncation_ratio": 0.06101511879049676,
+    "total_energy_j": 498.5590047427849
+  },
+  "prior_repeat_guard": {
+    "generated": 1852,
+    "completed": 1082,
+    "expired": 661,
+    "truncated": 109,
+    "completion_ratio": 0.5842332613390929,
+    "energy_per_completed_task_j": 0.46021363486595357,
+    "completed_task_weighted_e2e_delay_s": 0.3854713493530499,
+    "expiration_ratio": 0.3569114470842333,
+    "truncation_ratio": 0.058855291576673865,
+    "total_energy_j": 497.9511529249618
+  },
+  "physical_vs_original": {
+    "completed_delta": 26,
+    "completion_rate_delta_pp": 1.4038876889848813,
+    "paired_interval_95_pp": [
+      -0.6128781049980088,
+      3.450081319827639
+    ],
+    "scene_win_tie_loss": [
+      5,
+      2,
+      3
+    ],
+    "task_deadline_groups": {
+      "51_plus": {
+        "generated": 421,
+        "baseline_completed": 199,
+        "priority_completed": 196
+      },
+      "21_to_50": {
+        "generated": 992,
+        "baseline_completed": 586,
+        "priority_completed": 599
+      },
+      "1_to_20": {
+        "generated": 439,
+        "baseline_completed": 300,
+        "priority_completed": 316
+      }
+    },
+    "location_and_outcome_counts": {
+      "baseline_completed": 1085,
+      "baseline_local_completed": 701,
+      "baseline_remote_completed": 384,
+      "baseline_unbound_completed": 0,
+      "baseline_expired": 657,
+      "baseline_local_expired": 263,
+      "baseline_remote_expired": 380,
+      "baseline_unbound_expired": 14,
+      "baseline_truncated": 110,
+      "baseline_local_truncated": 50,
+      "baseline_remote_truncated": 48,
+      "baseline_unbound_truncated": 12,
+      "priority_completed": 1111,
+      "priority_local_completed": 705,
+      "priority_remote_completed": 406,
+      "priority_unbound_completed": 0,
+      "priority_expired": 630,
+      "priority_local_expired": 264,
+      "priority_remote_expired": 349,
+      "priority_unbound_expired": 17,
+      "priority_truncated": 111,
+      "priority_local_truncated": 52,
+      "priority_remote_truncated": 44,
+      "priority_unbound_truncated": 15
+    }
+  },
+  "history_vs_original": {
+    "completed_delta": 34,
+    "completion_rate_delta_pp": 1.8358531317494602,
+    "paired_interval_95_pp": [
+      0.46576662065792507,
+      3.43021016121471
+    ],
+    "scene_win_tie_loss": [
+      7,
+      1,
+      2
+    ],
+    "task_deadline_groups": {
+      "51_plus": {
+        "generated": 421,
+        "baseline_completed": 199,
+        "priority_completed": 194
+      },
+      "21_to_50": {
+        "generated": 992,
+        "baseline_completed": 586,
+        "priority_completed": 602
+      },
+      "1_to_20": {
+        "generated": 439,
+        "baseline_completed": 300,
+        "priority_completed": 323
+      }
+    },
+    "location_and_outcome_counts": {
+      "baseline_completed": 1085,
+      "baseline_local_completed": 701,
+      "baseline_remote_completed": 384,
+      "baseline_unbound_completed": 0,
+      "baseline_expired": 657,
+      "baseline_local_expired": 263,
+      "baseline_remote_expired": 380,
+      "baseline_unbound_expired": 14,
+      "baseline_truncated": 110,
+      "baseline_local_truncated": 50,
+      "baseline_remote_truncated": 48,
+      "baseline_unbound_truncated": 12,
+      "priority_completed": 1119,
+      "priority_local_completed": 709,
+      "priority_remote_completed": 410,
+      "priority_unbound_completed": 0,
+      "priority_expired": 622,
+      "priority_local_expired": 250,
+      "priority_remote_expired": 358,
+      "priority_unbound_expired": 14,
+      "priority_truncated": 111,
+      "priority_local_truncated": 49,
+      "priority_remote_truncated": 49,
+      "priority_unbound_truncated": 13
+    }
+  },
+  "history_vs_physical": {
+    "completed_delta": 8,
+    "completion_rate_delta_pp": 0.4319654427645789,
+    "paired_interval_95_pp": [
+      -0.8700617451142502,
+      1.6580685335789012
+    ],
+    "scene_win_tie_loss": [
+      6,
+      1,
+      3
+    ],
+    "task_deadline_groups": {
+      "51_plus": {
+        "generated": 421,
+        "baseline_completed": 196,
+        "priority_completed": 194
+      },
+      "21_to_50": {
+        "generated": 992,
+        "baseline_completed": 599,
+        "priority_completed": 602
+      },
+      "1_to_20": {
+        "generated": 439,
+        "baseline_completed": 316,
+        "priority_completed": 323
+      }
+    },
+    "location_and_outcome_counts": {
+      "baseline_completed": 1111,
+      "baseline_local_completed": 705,
+      "baseline_remote_completed": 406,
+      "baseline_unbound_completed": 0,
+      "baseline_expired": 630,
+      "baseline_local_expired": 264,
+      "baseline_remote_expired": 349,
+      "baseline_unbound_expired": 17,
+      "baseline_truncated": 111,
+      "baseline_local_truncated": 52,
+      "baseline_remote_truncated": 44,
+      "baseline_unbound_truncated": 15,
+      "priority_completed": 1119,
+      "priority_local_completed": 709,
+      "priority_remote_completed": 410,
+      "priority_unbound_completed": 0,
+      "priority_expired": 622,
+      "priority_local_expired": 250,
+      "priority_remote_expired": 358,
+      "priority_unbound_expired": 14,
+      "priority_truncated": 111,
+      "priority_local_truncated": 49,
+      "priority_remote_truncated": 49,
+      "priority_unbound_truncated": 13
+    }
+  },
+  "sha256": {
+    "lw_shared_cpu_wait_risk_20261127_physical_episodes.jsonl": "5449521c27c3d8894e44dbdb3357ab0d1f0397d5b4d705874e40b60cf59b89fb",
+    "lw_shared_cpu_wait_risk_20261127_wait_history_episodes.jsonl": "ff66477fe5d8cb083d631149eaf6aa78be7f95cd178a87b44a30ab27a569cb30",
+    "lw_shared_cpu_wait_risk_20261127_by_scene.csv": "a5c53e858a04705d5d9a1544e520b6fe73ee8eab8399d64cac8f7bad1013eb69",
+    "lw_shared_cpu_wait_risk_20261127_task_pairs.csv": "a922836ab7e0be124a83cf3243fd82df12bb63dfe1477f1595bafbe4865e1b33"
+  }
+}
+

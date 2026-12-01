@@ -1,0 +1,195 @@
+{
+  "schema": "d_lr_original_reference.v1",
+  "status": "PASS",
+  "training_seed": 42,
+  "evaluation_seeds": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046
+  ],
+  "episode_horizon": 4,
+  "production_protocol": false,
+  "points": {
+    "4": {
+      "D": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/4/qmix-eval__f379961ee3f31f61/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/4/qmix-eval__f379961ee3f31f61/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__f379961ee3f31f61",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.03576908293009798,
+          "cpu_energy_j": 0.02069146022200655,
+          "tx_energy_j": 0.015077622708091426,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.027580976166985183
+        }
+      },
+      "D-Shared": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/4/qmix-eval__1cdad1ef5aa0b84e/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/4/qmix-eval__1cdad1ef5aa0b84e/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__1cdad1ef5aa0b84e",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.03576908293009798,
+          "cpu_energy_j": 0.02069146022200655,
+          "tx_energy_j": 0.015077622708091426,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.027580976166985183
+        }
+      }
+    },
+    "8": {
+      "D": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/8/qmix-eval__be0b690cd678aa75/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/8/qmix-eval__be0b690cd678aa75/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__be0b690cd678aa75",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.03228683469754091,
+          "cpu_energy_j": 0.02069146022200655,
+          "tx_energy_j": 0.011595374475534357,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.02757931317579669
+        }
+      },
+      "D-Shared": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/8/qmix-eval__416412a83d28e00c/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/8/qmix-eval__416412a83d28e00c/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__416412a83d28e00c",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.03576908293009798,
+          "cpu_energy_j": 0.02069146022200655,
+          "tx_energy_j": 0.015077622708091426,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.027580976166985183
+        }
+      }
+    },
+    "12": {
+      "D": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/12/qmix-eval__f71575ca6dbe44ac/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/12/qmix-eval__f71575ca6dbe44ac/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__f71575ca6dbe44ac",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.03030354991281192,
+          "cpu_energy_j": 0.018708175437277562,
+          "tx_energy_j": 0.011595374475534357,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.027648807868347895
+        }
+      },
+      "D-Shared": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/12/qmix-eval__ea7b564f4ec74bec/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/12/qmix-eval__ea7b564f4ec74bec/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__ea7b564f4ec74bec",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.03576908293009798,
+          "cpu_energy_j": 0.02069146022200655,
+          "tx_energy_j": 0.015077622708091426,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.027580976166985183
+        }
+      }
+    },
+    "16": {
+      "D": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/16/qmix-eval__b93f38376e2921fc/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/16/qmix-eval__b93f38376e2921fc/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__b93f38376e2921fc",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.012453986850251035,
+          "cpu_energy_j": 0.0008586123747166773,
+          "tx_energy_j": 0.011595374475534357,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.02787896545929049
+        }
+      },
+      "D-Shared": {
+        "records_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/16/qmix-eval__f9aca69c5cb22e56/episode_metrics.jsonl",
+        "manifest_path": "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/16/qmix-eval__f9aca69c5cb22e56/evaluation_manifest.json",
+        "evaluation_run_id": "qmix-eval__f9aca69c5cb22e56",
+        "summary": {
+          "generated": 10,
+          "completed": 0,
+          "expired": 0,
+          "truncated": 10,
+          "completion_ratio": 0.0,
+          "total_energy_j": 0.02882112316772131,
+          "cpu_energy_j": 0.018708175437277562,
+          "tx_energy_j": 0.010112947730443748,
+          "energy_per_completed_task_j": null,
+          "completed_task_weighted_e2e_delay_s": null,
+          "total_reward": -0.027440326980798777
+        }
+      }
+    }
+  },
+  "source_files_sha256": {
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/4/qmix-eval__f379961ee3f31f61/episode_metrics.jsonl": "83d0c02d6bc972adaaf4a4f7f1326085bbf5cc5ff26717d0590411c4ac564a1e",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/4/qmix-eval__f379961ee3f31f61/evaluation_manifest.json": "38834588f549ada828a22b44be9f9f7114cf3329b99003f98248f6449a487500",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/4/qmix-eval__f379961ee3f31f61/aggregate_metrics.json": "1af36b08e3f2b27f2824c7b809e39ef3b8f39be224aa16de421b600c4f795e91",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/4/qmix-eval__1cdad1ef5aa0b84e/episode_metrics.jsonl": "8408264e89a183af3ab602e525116e021981dbf76b60652fb48050a6b6141f82",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/4/qmix-eval__1cdad1ef5aa0b84e/evaluation_manifest.json": "4d6b33576077addd91da1c0a7c81d55b9445310e66e6511c59b6c4592c55a168",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/4/qmix-eval__1cdad1ef5aa0b84e/aggregate_metrics.json": "1af36b08e3f2b27f2824c7b809e39ef3b8f39be224aa16de421b600c4f795e91",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/8/qmix-eval__be0b690cd678aa75/episode_metrics.jsonl": "5f73e50ed148b47e77f048490404f681cd8b3d9dcc9fc1d52d64397e0aa7caf9",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/8/qmix-eval__be0b690cd678aa75/evaluation_manifest.json": "023d5af3b5b7da7d1c2c2dd52e90b090fd24d9cc783df9330ff65b7909323f86",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/8/qmix-eval__be0b690cd678aa75/aggregate_metrics.json": "d0273593bcf59592d5037dd419eecf5f9dffc043bdc38dafc940f0820fa59a4e",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/8/qmix-eval__416412a83d28e00c/episode_metrics.jsonl": "af064e8c2c8e86a9a187fa2b72f1d1985be61ca9ff7489087415056b3de8b060",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/8/qmix-eval__416412a83d28e00c/evaluation_manifest.json": "6a2b8a524bfc71e836a9f4ae16c59e393501c4008d0453976c8ebf8bf62487eb",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/8/qmix-eval__416412a83d28e00c/aggregate_metrics.json": "1af36b08e3f2b27f2824c7b809e39ef3b8f39be224aa16de421b600c4f795e91",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/12/qmix-eval__f71575ca6dbe44ac/episode_metrics.jsonl": "2afa44e92274423b4f5958e81d9a3ea5251d4f5702b32c91baf971693f35dfac",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/12/qmix-eval__f71575ca6dbe44ac/evaluation_manifest.json": "9e3130b74fdd2e8c5ed5279190559ad6d87cae2bbd4313ba0520e001c4fa452b",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/12/qmix-eval__f71575ca6dbe44ac/aggregate_metrics.json": "ddd303a814085de02a7bd70c46a8fe7c2ae9f3eca155192ed67e422803fd1f4d",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/12/qmix-eval__ea7b564f4ec74bec/episode_metrics.jsonl": "b672acbf3ded911e272ab9444c7486fce018f03d8c5efb77ee6536af4d718926",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/12/qmix-eval__ea7b564f4ec74bec/evaluation_manifest.json": "d41c59a30497a3c46db2a26716f28f99488987fd9266019b6689e0013c094819",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/12/qmix-eval__ea7b564f4ec74bec/aggregate_metrics.json": "1af36b08e3f2b27f2824c7b809e39ef3b8f39be224aa16de421b600c4f795e91",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/16/qmix-eval__b93f38376e2921fc/episode_metrics.jsonl": "356a9e5d54ccc6ea668fd0b819062425153ace31166dee5e2263f6cded95f151",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/16/qmix-eval__b93f38376e2921fc/evaluation_manifest.json": "ea668d3405da2dd1d1570747a4ba5e9757bc50f4395cdeda0ca1b638a278faf7",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D/frozen/16/qmix-eval__b93f38376e2921fc/aggregate_metrics.json": "c7aff2b5c44865b814ae6745e277f77cd044a38745a559643db5975e9e5fc4c6",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/16/qmix-eval__f9aca69c5cb22e56/episode_metrics.jsonl": "eacdc73f24bddde8b39ee7b452d6bc20394ca2428a96ae0b4c91aba132704f59",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/16/qmix-eval__f9aca69c5cb22e56/evaluation_manifest.json": "dab44ee296ccad82275ca077daa054bcdf448d51a06effe543ed33869c69b6bb",
+    "logs/engineering/d_lr_progress_tests_20261024_final/actual_d_lr_progress0/D-Shared/frozen/16/qmix-eval__f9aca69c5cb22e56/aggregate_metrics.json": "caef5f2c1d2a5482e094958b4685951b138a3b152f4f04716392f4a8598d212b"
+  },
+  "source_boundary": "Existing D and D-Shared small artifacts only; no checkpoint loads or reruns"
+}

@@ -1,0 +1,10 @@
+seed42 original: verifying the registered 40k checkpoint
+Traceback (most recent call last):
+  File "D:\My_project_li\src\diagnostics\lw_cpu_matched_edf_validation.py", line 113, in <module>
+    frozen.worker(args.seed, args.arm)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\My_project_li\src\diagnostics\b_cpu_matched_edf_validation.py", line 119, in worker
+    runner = qmix_runner.QMIXEvaluationRunner(config, checkpoint, device="cpu", expected_training_steps=40_000)
+  File "D:\My_project_li\logs\.repro\metadata\reference\frozen_runtime\d_shared40k_20261024\src\evaluation\qmix_runner.py", line 82, in __init__
+    raise ValueError(f"evaluation differs from training contract: {name}")
+ValueError: evaluation differs from training contract: environment

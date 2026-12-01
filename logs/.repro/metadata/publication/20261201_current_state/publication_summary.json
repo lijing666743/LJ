@@ -1,0 +1,40 @@
+{
+  "schema": "current_state_source_compact_evidence_publication.v2",
+  "date_asia_shanghai": "2026-12-01",
+  "repository": "lijing666743/LJ",
+  "branch": "codex/project-state-20261201",
+  "previous_main": "aae8b7ac16a4786d962ebb9e446241ee8f4fa5a6",
+  "previous_snapshot": "e19f2311f49f871a4bcec664500b98807d509d4a",
+  "source_working_copy_head": "eb1140cefc4a0ff79b8bd0c05e73c7a23528d7ba",
+  "manifest_file_count": 4898,
+  "manifest_file_bytes": 187648398,
+  "historical_formal_40k_runs": 28,
+  "retained_formal_40k_runs_local": 23,
+  "file_count_by_root": {
+    ".gitattributes": 1,
+    ".gitignore": 1,
+    "AGENTS.md": 1,
+    "README.md": 1,
+    "logs": 4417,
+    "main.py": 1,
+    "plots": 6,
+    "requirements.txt": 1,
+    "sections": 8,
+    "src": 300,
+    "tests": 161
+  },
+  "previous_snapshot_files_absent_locally": 377,
+  "exact_bytes_except_publication_documentation": true,
+  "local_only_paths_linked_in_docs": {
+    "logs/b_shared_six_uav_b_seed42_40k_20261130_llf_part_01.jsonl": "完整原始冻结轨迹",
+    "logs/b_shared_six_uav_b_seed42_40k_20261129_evaluation_part_01.jsonl": "完整原始冻结轨迹",
+    "logs/lw_shared_six_uav_seed42_40k_20261130_evaluation_part_01.jsonl": "完整原始冻结轨迹",
+    "logs/b_shared_edf_seed42_40k_20261127_final.pt": "正式模型权重"
+  },
+  "local_only_scope": [
+    "formal checkpoints",
+    "full training streams",
+    "large telemetry",
+    "protected and account directories"
+  ]
+}

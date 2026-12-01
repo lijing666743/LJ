@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "training_seed": 42,
+  "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+  "protocol_sha256": "711321a38fb569087c5f504d934cd7497bac2b1f33e2df652b652c4bb0840c2b"
+}

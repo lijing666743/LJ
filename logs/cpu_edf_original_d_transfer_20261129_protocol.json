@@ -1,0 +1,157 @@
+{
+  "scope": "4-UAV cross-backbone frozen validation on the same B/LW scenes as D-Shared",
+  "model": "original dual-path D",
+  "training_steps": 40000,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "training_updates": 0,
+  "exploration": false,
+  "conditions": {
+    "B": [
+      2026113000,
+      2026113001,
+      2026113002,
+      2026113003,
+      2026113004,
+      2026113005,
+      2026113006,
+      2026113007,
+      2026113008,
+      2026113009,
+      2026113010,
+      2026113011,
+      2026113012,
+      2026113013,
+      2026113014,
+      2026113015,
+      2026113016,
+      2026113017,
+      2026113018,
+      2026113019,
+      2026113020,
+      2026113021,
+      2026113022,
+      2026113023,
+      2026113024,
+      2026113025,
+      2026113026,
+      2026113027,
+      2026113028,
+      2026113029
+    ],
+    "LW": [
+      2026113040,
+      2026113041,
+      2026113042,
+      2026113043,
+      2026113044,
+      2026113045,
+      2026113046,
+      2026113047,
+      2026113048,
+      2026113049,
+      2026113050,
+      2026113051,
+      2026113052,
+      2026113053,
+      2026113054,
+      2026113055,
+      2026113056,
+      2026113057,
+      2026113058,
+      2026113059,
+      2026113060,
+      2026113061,
+      2026113062,
+      2026113063,
+      2026113064,
+      2026113065,
+      2026113066,
+      2026113067,
+      2026113068,
+      2026113069
+    ]
+  },
+  "jobs": {
+    "42": {
+      "checkpoint_sha256": "f2f9a717974a9dc8dc4a171e79b72a30f4c354878423bec096023ff03ad054e7",
+      "actor_sha256": "a53e6c45d8e0fcbfb59bae78a84d181282a2836bc06f456c4cd34a8bba623c16",
+      "source_config_hash": "c3a332b8ec5f7ebb5ef644c9d3cd69f25cca461fcaae794c56e8ab70cb8a8ed3",
+      "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+      "runtime_name": "cd40k_20261023",
+      "environment_contract_sha256": {
+        "B": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+        "LW": "2e2e15b7d7b9f5b131cb2ee6697fbc1252ba11f803b47804e76616e0b8e19e82"
+      },
+      "checkpoint": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/checkpoints/final.pt",
+      "snapshot": "logs/strong_baselines/development/c_feature_credit_qmix/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a/config_snapshot.yaml",
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c3a332b8ec5f__git-eb1140cefc4a"
+    },
+    "43": {
+      "checkpoint_sha256": "2b7e797a91cc72cf9c3a0fa208b4d0fcfb6bb4bc1eb97f8e6ea400d26e6e82ff",
+      "actor_sha256": "c6e7dd63e00b21e9547209ca044733f444a418da0e26a4ea62c20465b31bb76d",
+      "source_config_hash": "57723678881306cd31af85c02f6e682b4c898a812afaf7fc52ba3c18520b6cf9",
+      "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+      "runtime_name": "cd40k_20261023",
+      "environment_contract_sha256": {
+        "B": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+        "LW": "2e2e15b7d7b9f5b131cb2ee6697fbc1252ba11f803b47804e76616e0b8e19e82"
+      },
+      "checkpoint": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/checkpoints/final.pt",
+      "snapshot": "logs/strong_baselines/development/c_feature_credit_qmix/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a/config_snapshot.yaml",
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a"
+    },
+    "44": {
+      "checkpoint_sha256": "7200a3210bff4b205f244a21b979c8c2dd13bed58e2f246c02053176942eaea7",
+      "actor_sha256": "93e341aa6cffc639bbbf77073bd69730839d72dff8843563a711b79901c35b7b",
+      "source_config_hash": "9355ac0590f8c1e027d038a1aee5673b78ad11196fdda79db7caf018468e44e3",
+      "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+      "runtime_name": "cd40k_20261023",
+      "environment_contract_sha256": {
+        "B": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+        "LW": "2e2e15b7d7b9f5b131cb2ee6697fbc1252ba11f803b47804e76616e0b8e19e82"
+      },
+      "checkpoint": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/checkpoints/final.pt",
+      "snapshot": "logs/strong_baselines/development/c_feature_credit_qmix/seed44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a/config_snapshot.yaml",
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-9355ac0590f8__git-eb1140cefc4a"
+    }
+  },
+  "arms": [
+    "original",
+    "direct_edf",
+    "margin_only"
+  ],
+  "episodes": 540,
+  "primary_metric": "on-time completions divided by generated tasks",
+  "contrasts": [
+    "margin_only minus original",
+    "margin_only minus direct_edf",
+    "direct_edf minus original",
+    "margin-only gain in D minus the matched gain in D-Shared"
+  ],
+  "primary_condition": "B",
+  "secondary_condition": "LW",
+  "interpretation": "report paired 95% intervals and each training seed, with cost metrics alongside gains",
+  "cpu_rule": "all legal alternative queue heads, 0\u201310 inclusive peak compute margin, no lookup; native idle and legal per-queue frequencies, rank by deadline/task/source",
+  "risk_samples_sha256": "e538fca9af76c547706c923e5dfbeafbf3247be41377439394b301e47ec9afd7",
+  "bootstrap_seed": 20261119,
+  "bootstrap_draws": 10000,
+  "source_sha256": {
+    "src/diagnostics/cpu_edf_original_d_transfer.py": "d8e05d8e9f91a1cd840608b8a86734a73c9c91181ef0d70c81a5ddce72aa5d6e",
+    "src/diagnostics/cpu_edf_independent.py": "5e414f6d1f6a3f34656e68a4ec3a6f67bddf6ff028349237407de8a417d07a56",
+    "src/diagnostics/cpu_edf_independent_summary.py": "9c7221ae45a0038e6a75870304782cd328081b0d41c180514c43c58ff942929e",
+    "src/diagnostics/cpu_edf_margin_independent.py": "263d51767be1cfcf54490e5a014ee54b566adccccf90dab6dc773570bfd0ed42",
+    "src/diagnostics/cpu_edf_factorial.py": "31ad8c7be3c6a3c3ff76ab2440f55d103202681927d4c293406685b7a0d59755",
+    "src/diagnostics/b_d_cpu_physical_matched.py": "031ee06cbff59cfc269d9b431df46faa857c07e5a3073e89dfc778248cb6267e",
+    "src/evaluation/cfc_qmix_complexity.py": "7aa37f97ef364b4888867f1e95620921c371a0335d3d106131bd5c5901679128",
+    "logs/experiment_batches.json": "f5d0f87cb50cc4b0c5c2335e18abd1f3ee3afec7515f983471c78d0d5640a21e",
+    "logs/cpu_edf_margin_independent_20261129_protocol.json": "3330326915b51b0ed578ea829e259c3c6e8fc9209b1ca25588bc253164fa0547",
+    "logs/cpu_edf_margin_independent_20261129_B_summary.json": "18d5fd7ab398e93b1db33e729608bd48cde7b525602791ddd8e6c6764be0315e",
+    "logs/cpu_edf_margin_independent_20261129_LW_summary.json": "d0ae7fab191ce4840e9dea946a4bce44722cf4bfdcff0499adeda193f0b6d3c9",
+    "logs/cpu_edf_margin_independent_20261129_B_by_scene.csv": "fba176f5d5936c003cdcc93c031d5867174c4fa616e01e12cb3ee76a6067dfb3",
+    "logs/cpu_edf_margin_independent_20261129_LW_by_scene.csv": "00f6133b269c6ea67e815396775e05f4ee6e44c3600bbf3fb2b3f8922e76829d"
+  }
+}

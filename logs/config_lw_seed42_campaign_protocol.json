@@ -1,0 +1,58 @@
+{
+  "schema": "cfc_qmix_lw_training.v1",
+  "seed": 42,
+  "uav_count": 4,
+  "scenario_id": "remote_stress_v2",
+  "episode_horizon": 500,
+  "arrival_probabilities": [
+    0.07005,
+    0.165,
+    0.03,
+    0.09495
+  ],
+  "shadowing_correlation_distance_m": 10,
+  "stage_steps": [
+    8000,
+    16000,
+    24000,
+    32000,
+    40000
+  ],
+  "evaluation_conditions": [
+    "LW",
+    "B",
+    "L"
+  ],
+  "evaluation_seeds": [
+    2026112000,
+    2026112001,
+    2026112002,
+    2026112003,
+    2026112004,
+    2026112005,
+    2026112006,
+    2026112007,
+    2026112008,
+    2026112009
+  ],
+  "models": [
+    {
+      "label": "D-Shared",
+      "key": "shared",
+      "backbone": "shared_single_v1",
+      "profile": "experiments/ablations/d-shared-backbone/configs/d-shared-seed42-40k.json"
+    },
+    {
+      "label": "D",
+      "key": "d",
+      "backbone": "dual_private_v1",
+      "profile": "experiments/strong-baselines/configs/c-feature-credit-qmix-seed42-40k.json"
+    },
+    {
+      "label": "D-Fixed",
+      "key": "fixed",
+      "backbone": "dual_main_to_route_fixed_v1",
+      "profile": "experiments/ablations/d-main-to-route/d-main-to-route-fixed-seed42-40k.json"
+    }
+  ]
+}

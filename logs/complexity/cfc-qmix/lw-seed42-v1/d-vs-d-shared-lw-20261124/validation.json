@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-11-24T06:34:40.695040+00:00",
+  "condition": "LW",
+  "evidence_scope": "one training seed; ten paired development scenarios; both checkpoints trained in LW",
+  "validation": {
+    "matched_external_and_arrival_traces": true,
+    "matched_task_counts": true,
+    "network_updates": 0
+  },
+  "episodes": 20,
+  "paired_scenes": 10,
+  "generated_per_model": 1852,
+  "model_summary": {
+    "D-Shared": {
+      "generated": 1852,
+      "completed": 1062,
+      "expired": 682,
+      "truncated": 108,
+      "completion_ratio": 0.5734341252699784,
+      "energy_per_completed_task_j": 0.4660053243924373,
+      "completed_task_weighted_e2e_delay_s": 0.3920527306967985,
+      "expiration_ratio": 0.36825053995680346,
+      "truncation_ratio": 0.058315334773218146,
+      "total_energy_j": 494.8976545047684
+    },
+    "D": {
+      "generated": 1852,
+      "completed": 1032,
+      "expired": 703,
+      "truncated": 117,
+      "completion_ratio": 0.5572354211663066,
+      "energy_per_completed_task_j": 0.47184771232651423,
+      "completed_task_weighted_e2e_delay_s": 0.3944573643410853,
+      "expiration_ratio": 0.37958963282937364,
+      "truncation_ratio": 0.06317494600431965,
+      "total_energy_j": 486.9468391209627
+    }
+  },
+  "paired_comparison": {
+    "comparison": "D minus D-Shared",
+    "difference_completed": -30,
+    "percentage_points": -1.6198704103671706,
+    "ci95_low_pp": -3.8462038481539262,
+    "ci95_high_pp": 1.695059379684075,
+    "d_wins": 2,
+    "ties": 0,
+    "shared_wins": 8,
+    "bootstrap": {
+      "unit": "paired_scene",
+      "replicates": 10000,
+      "seed": 20261119,
+      "quantiles": [
+        0.025,
+        0.975
+      ]
+    }
+  },
+  "evaluation_plan": {
+    "path": "logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation_plan.json",
+    "sha256": "e9e539abc02c0aeec9c73df6b28297237a1a75c0ca72a4a630a6b86919806e79"
+  },
+  "model_proofs": {
+    "D-Shared": {
+      "path": "logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation/shared_validation.json",
+      "raw_path": "logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation/shared.jsonl",
+      "status": "PASS",
+      "model": "D-Shared",
+      "episodes": 10,
+      "source_config_hash": "bdcbdc431c21f3499c03c16dd636ea3289a0d8570a1999c5eae60869ce53303c",
+      "checkpoint_sha256": "1081dc897af8f383939630c2448d31e19753da5eae031a6a31f7e8f01d69fbba",
+      "actor_sha256": "56426cd6e5fab9010d5844836b0473801ddafdb20644c67c4831c19469ac3c86",
+      "episodes_sha256": "9434083394e6435017786bf0556c28cc2ecf1f7eb7963c6019136873c97f34ec",
+      "training_steps": 0,
+      "network_updates": 0,
+      "exploration": false
+    },
+    "D": {
+      "path": "logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation/d_validation.json",
+      "raw_path": "logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/evaluation/d.jsonl",
+      "status": "PASS",
+      "model": "D",
+      "episodes": 10,
+      "source_config_hash": "6e2cf17e24807785394ff3b17fb9badd073258610c8e38efc894a4daf26b71e5",
+      "checkpoint_sha256": "d9cba9929cc4474f9b4e2b72489571aaa42e5daa75e385ab2d385c7e1ae8a6d6",
+      "actor_sha256": "73a76b21b790da3cc6ca766f827ad52b77094a1e5e4414939e4bad8fb9f55727",
+      "episodes_sha256": "98e26b23c566b902cbd29119ee5d422c88dd8bb6496540aac2713643abeb7e57",
+      "training_steps": 0,
+      "network_updates": 0,
+      "exploration": false
+    }
+  },
+  "dashboard": {
+    "paired_scenes": {
+      "path": "dashboard_logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/paired_scenes.csv",
+      "sha256": "60882ba5abc63a8dfbeffb794aba6577928dbf6fafc883e97fb7ba517dd99c1a"
+    },
+    "model_summary": {
+      "path": "dashboard_logs/complexity/cfc-qmix/lw-seed42-v1/d-vs-d-shared-lw-20261124/model_summary.csv",
+      "sha256": "52d445f198ac5ebcff0bb618667f3759865e8c9f632b4763b3ce9d759475b4a5"
+    }
+  }
+}

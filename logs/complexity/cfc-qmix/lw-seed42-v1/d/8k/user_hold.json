@@ -1,0 +1,11 @@
+{
+  "status": "hold_requested",
+  "requested_at": "2026-11-20T08:30:49.4179468+08:00",
+  "allowed_to_complete": "D-Shared",
+  "allowed_target_steps": 40000,
+  "blocked_before": "D",
+  "blocked_target_steps": 8000,
+  "training_steps_at_request": 35500,
+  "authorization": "wait_for_user_to_start_original_d",
+  "guard": "existing_output_directory"
+}

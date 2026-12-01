@@ -1,0 +1,72 @@
+{
+  "date_local": "2026-11-26",
+  "note_zh": "论文临时稿原字节归档。正文入口为 0–7 章，历史运行与原始评估数据沿用原身份。",
+  "source_head": "eb1140cefc4a0ff79b8bd0c05e73c7a23528d7ba",
+  "entries": [
+    {
+      "original_path": "sections/methods/20261104_COMMON_DEVELOPMENT_BRIDGE.md",
+      "archive_path": "logs/.repro/metadata/publication/20261126_sections_consolidation/originals/sections/methods/20261104_COMMON_DEVELOPMENT_BRIDGE.md",
+      "bytes": 1827,
+      "sha256": "e3f006c8403cfa7cfd1ef0db0b5eb9fe7545ebb4f5036abdd39df61dfa1341ad",
+      "chapter_targets": [
+        "sections/4_experimental_protocol.md#common-development-bridge"
+      ]
+    },
+    {
+      "original_path": "sections/methods/20261124_LW_MEMORY_PROBE.md",
+      "archive_path": "logs/.repro/metadata/publication/20261126_sections_consolidation/originals/sections/methods/20261124_LW_MEMORY_PROBE.md",
+      "bytes": 8667,
+      "sha256": "18754437ea8f8a406e56548219587c45c816ff3c59df7dbc6c90ee635463a083",
+      "chapter_targets": [
+        "sections/4_experimental_protocol.md#lw-replay-protocol",
+        "sections/5_results_template.md#lw-memory-results",
+        "sections/6_discussion_limitations_template.md#lw-structure-discussion"
+      ]
+    },
+    {
+      "original_path": "sections/methods/20261125_LW_ROUTE_SERVICE_MARGIN_GATE.md",
+      "archive_path": "logs/.repro/metadata/publication/20261126_sections_consolidation/originals/sections/methods/20261125_LW_ROUTE_SERVICE_MARGIN_GATE.md",
+      "bytes": 3817,
+      "sha256": "71e4dbf64cf3210868605fc1eb5bab603f1daf6557eaf79f5ee7e6bf9634edd2",
+      "chapter_targets": [
+        "sections/3_methods.md#route-service-margin-gate",
+        "sections/4_experimental_protocol.md#lw-development-protocol"
+      ]
+    },
+    {
+      "original_path": "sections/methods/20261125_LW_SHARED_GRAPH_DUAL_GRU_PROTOCOL.md",
+      "archive_path": "logs/.repro/metadata/publication/20261126_sections_consolidation/originals/sections/methods/20261125_LW_SHARED_GRAPH_DUAL_GRU_PROTOCOL.md",
+      "bytes": 4736,
+      "sha256": "67620ccc5c069788546e7b486eecae0015c913cf82a0ffa5782dfbe92a70cece",
+      "chapter_targets": [
+        "sections/3_methods.md#lw-cfc-architecture",
+        "sections/4_experimental_protocol.md#lw-development-protocol",
+        "sections/5_results_template.md#lw-dual-gru-round1"
+      ]
+    },
+    {
+      "original_path": "sections/results/20261125_LW_DUAL_GRU_ROUND1.md",
+      "archive_path": "logs/.repro/metadata/publication/20261126_sections_consolidation/originals/sections/results/20261125_LW_DUAL_GRU_ROUND1.md",
+      "bytes": 3130,
+      "sha256": "52fc1f96420957a5604f3460af64ac0eeadf537d37654f55d8bb2aa841129b4a",
+      "chapter_targets": [
+        "sections/5_results_template.md#lw-dual-gru-round1",
+        "sections/5_results_template.md#lw-four-model-results",
+        "sections/6_discussion_limitations_template.md#lw-structure-discussion"
+      ]
+    },
+    {
+      "original_path": "sections/results/20261126_LW_SERVICE_MARGIN_FINAL.md",
+      "archive_path": "logs/.repro/metadata/publication/20261126_sections_consolidation/originals/sections/results/20261126_LW_SERVICE_MARGIN_FINAL.md",
+      "bytes": 9101,
+      "sha256": "c1c212300fe3da88ac6aeb5895ac3af142cdbe7fe71c76e102cc386f1e80816f",
+      "chapter_targets": [
+        "sections/3_methods.md#lw-cfc-architecture",
+        "sections/4_experimental_protocol.md#lw-development-protocol",
+        "sections/5_results_template.md#lw-four-model-results",
+        "sections/6_discussion_limitations_template.md#lw-structure-discussion",
+        "sections/7_conclusion.md"
+      ]
+    }
+  ]
+}

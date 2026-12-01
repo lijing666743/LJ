@@ -1,0 +1,76 @@
+{
+  "status": "registered",
+  "scope": "fresh B development validation, separate from final holdout",
+  "scenario_seed_selection": "Fixed consecutive seeds before evaluation, historical seed fields checked",
+  "evaluation_seeds": [
+    2026112800,
+    2026112801,
+    2026112802,
+    2026112803,
+    2026112804,
+    2026112805,
+    2026112806,
+    2026112807,
+    2026112808,
+    2026112809,
+    2026112810,
+    2026112811,
+    2026112812,
+    2026112813,
+    2026112814,
+    2026112815,
+    2026112816,
+    2026112817,
+    2026112818,
+    2026112819
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "training_steps": 40000,
+  "training_updates": 0,
+  "exploration": false,
+  "arms": [
+    "original",
+    "matched_edf"
+  ],
+  "model": "d_shared",
+  "source_sha256": "373f1898951995604342102fa2af8a2be23fed2dfbf93110f8893b32cc1b80f1",
+  "old_protocol_sha256": "132101ec978b5bca069a326ce40813897e0c0d5d20bf35705feef52ab5706e14",
+  "rule_sha256": "03d4b4b134a9431710c5e6bcdde8b7f7061063453df46a8a0f5fc5395de8c3ef",
+  "risk_samples_sha256": "e538fca9af76c547706c923e5dfbeafbf3247be41377439394b301e47ec9afd7",
+  "environment_screen_sha256": "7aa37f97ef364b4888867f1e95620921c371a0335d3d106131bd5c5901679128",
+  "jobs": {
+    "42": {
+      "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+      "actor_sha256": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+      "source_config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+      "runtime_manifest_sha256": "09c8cb589ef74730e7bb5e53f1e28636df2f36986d4a3e7fe7466a6b986491a8",
+      "environment_contract_sha256": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d"
+    },
+    "43": {
+      "checkpoint_sha256": "57e25809f6eead7428f65d42c51feb9e2a5d8c8613632afa11b3e5334d55ab14",
+      "actor_sha256": "a44b61bdb5a5a73034c466aa6d3da17d2cff4d6aa6393915ac63f43f95669edb",
+      "source_config_hash": "5842a8b191b2e9e1f2f6bc3beadb740603dfa6fcf55365d3f97775df58f18f73",
+      "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+      "environment_contract_sha256": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d"
+    },
+    "44": {
+      "checkpoint_sha256": "d542eb9dc2a262fbf31f2686e09dc10c927700ec90c1d4a0f2a92580fe9a53c8",
+      "actor_sha256": "cc27725f14d7e7332caf825d44630dbcb4d43639e97aedf38689e5bb74dc879e",
+      "source_config_hash": "7558a006b5e9ceffc7b561ec42cce9a06733e1845e3801e831c2ab93e14c4aa9",
+      "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+      "environment_contract_sha256": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d"
+    }
+  },
+  "primary_contrast": "matched EDF minus original on-time completion rate, paired by scene and seed",
+  "cost_metrics": [
+    "completed-task weighted delay",
+    "common-task paired delay",
+    "energy per completed task",
+    "total energy",
+    "expiration and truncation"
+  ]
+}

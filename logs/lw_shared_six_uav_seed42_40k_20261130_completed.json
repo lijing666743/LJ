@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-c86d8d909e24__git-eb1140cefc4a",
+  "config_sha256": "d98888206b12801b6d4974d5ab525ff6eec7d8df8b2b131f1d8b22ff2c46a03b",
+  "protocol_sha256": "ffcaeec2f3fa2b0201e505a48bf3dc74a28960e2064e5f6e971d06c97d5c8c06",
+  "config_hash": "c86d8d909e24c3d598e67d51b5e2c3d03b64c23f2679a647b49326da5284b7a0",
+  "training_steps": 40000,
+  "episodes": 80,
+  "optimizer_updates": 1249,
+  "checkpoint_sha256": "d7c83ac90bb925be8ed4e070449c2a4e6bfd279e73c76c67d777c95e8c7ed838",
+  "output_paths": {
+    "config_snapshot": "D:\\My_project_li\\logs\\lw_shared_six_uav_seed42_40k_20261130_config_snapshot.yaml",
+    "raw_metrics": "D:\\My_project_li\\logs\\lw_shared_six_uav_seed42_40k_20261130_episodes.jsonl",
+    "aggregate_metrics": "D:\\My_project_li\\logs\\lw_shared_six_uav_seed42_40k_20261130_aggregate_metrics.json",
+    "dashboard_csv": "D:\\My_project_li\\logs\\lw_shared_six_uav_seed42_40k_20261130_metrics.csv",
+    "dashboard_png": "D:\\My_project_li\\plots\\lw_shared_six_uav_seed42_40k_20261130_dashboard.png",
+    "checkpoint_directory": "D:\\My_project_li\\logs",
+    "final_checkpoint": "D:\\My_project_li\\logs\\lw_shared_six_uav_seed42_40k_20261130_final.pt"
+  }
+}

@@ -1,0 +1,114 @@
+D:\Miniconda\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1481.)
+  result = _VF.gru(
+epoch=1/80 steps=500 lr=0.0003 eps=0.9852 loss=None reward=-135.9 done=23/171
+epoch=2/80 steps=1000 lr=0.0003 eps=0.9703 loss=6.840676312923431 reward=-110.07 done=31/159
+epoch=3/80 steps=1500 lr=0.0003 eps=0.9555 loss=3.3391379401480297 reward=-135.89 done=28/188
+epoch=4/80 steps=2000 lr=0.0003 eps=0.9406 loss=1.9245325667268407 reward=-125.44 done=25/170
+epoch=5/80 steps=2500 lr=0.0003 eps=0.9258 loss=1.8254872577779786 reward=-154.3 done=23/197
+epoch=6/80 steps=3000 lr=0.0003 eps=0.9109 loss=1.588328559827785 reward=-147.4 done=17/176
+epoch=7/80 steps=3500 lr=0.0003 eps=0.8961 loss=1.5318124229903374 reward=-124.42 done=24/162
+epoch=8/80 steps=4000 lr=0.0003 eps=0.8812 loss=1.632079322844934 reward=-116.78 done=33/173
+epoch=9/80 steps=4500 lr=0.0003 eps=0.8664 loss=1.6295921225337107 reward=-144 done=27/187
+epoch=10/80 steps=5000 lr=0.0003 eps=0.8516 loss=1.5890485459895103 reward=-77.989 done=37/153
+epoch=11/80 steps=5500 lr=0.0003 eps=0.8367 loss=1.5599982144267521 reward=-129.8 done=34/191
+epoch=12/80 steps=6000 lr=0.0003 eps=0.8219 loss=1.6144821630584165 reward=-126.06 done=32/185
+epoch=13/80 steps=6500 lr=0.0003 eps=0.8070 loss=1.7427973214912593 reward=-82.28 done=48/174
+epoch=14/80 steps=7000 lr=0.0003 eps=0.7922 loss=1.7507907908090146 reward=-68.146 done=53/167
+epoch=15/80 steps=7500 lr=0.0003 eps=0.7773 loss=2.740003615983196 reward=-103 done=47/189
+epoch=16/80 steps=8000 lr=0.0003 eps=0.7625 loss=2.5535442832518886 reward=-100.32 done=49/184
+epoch=17/80 steps=8500 lr=0.0003 eps=0.7477 loss=2.045805976724582 reward=-72.733 done=51/172
+epoch=18/80 steps=9000 lr=0.0003 eps=0.7328 loss=2.0207583907520186 reward=-121.49 done=44/198
+epoch=19/80 steps=9500 lr=0.0003 eps=0.7180 loss=2.290209089092244 reward=-98.206 done=53/194
+epoch=20/80 steps=10000 lr=0.0003 eps=0.7031 loss=1.799542652158368 reward=-91.188 done=46/169
+epoch=21/80 steps=10500 lr=0.0003 eps=0.6883 loss=1.9478764779323177 reward=-66.334 done=72/203
+epoch=22/80 steps=11000 lr=0.0003 eps=0.6734 loss=2.221368725610784 reward=-62.148 done=59/184
+epoch=23/80 steps=11500 lr=0.0003 eps=0.6586 loss=1.9711757555887923 reward=-41.362 done=67/173
+epoch=24/80 steps=12000 lr=0.0003 eps=0.6438 loss=1.7519046130635396 reward=-15.986 done=76/164
+epoch=25/80 steps=12500 lr=0.0003 eps=0.6289 loss=1.727602250039196 reward=-55.884 done=64/181
+epoch=26/80 steps=13000 lr=0.0003 eps=0.6141 loss=1.4809677115385014 reward=-75.397 done=65/200
+epoch=27/80 steps=13500 lr=0.0003 eps=0.5992 loss=1.8433102092715037 reward=-31.753 done=77/186
+epoch=28/80 steps=14000 lr=0.0003 eps=0.5844 loss=3.6357711075822348 reward=-22.356 done=86/187
+epoch=29/80 steps=14500 lr=0.0003 eps=0.5695 loss=2.8839676805060703 reward=-64.731 done=70/197
+epoch=30/80 steps=15000 lr=0.0003 eps=0.5547 loss=2.2933191748078054 reward=-42.426 done=74/184
+epoch=31/80 steps=15500 lr=0.0003 eps=0.5398 loss=2.438344876493807 reward=-86.052 done=65/208
+epoch=32/80 steps=16000 lr=0.0003 eps=0.5250 loss=2.0814050973743665 reward=-24.95 done=91/196
+epoch=33/80 steps=16500 lr=0.0003 eps=0.5102 loss=2.735097624378444 reward=-7.055 done=84/167
+epoch=34/80 steps=17000 lr=0.0003 eps=0.4953 loss=2.3630682663750893 reward=10.194 done=101/186
+epoch=35/80 steps=17500 lr=0.0003 eps=0.4805 loss=2.009044942323122 reward=20.457 done=82/143
+epoch=36/80 steps=18000 lr=0.0003 eps=0.4656 loss=2.28200360361556 reward=4.9408 done=88/169
+epoch=37/80 steps=18500 lr=0.0003 eps=0.4508 loss=2.2629004074276593 reward=21.802 done=95/164
+epoch=38/80 steps=19000 lr=0.0003 eps=0.4359 loss=2.0660619788642536 reward=27.093 done=98/165
+epoch=39/80 steps=19500 lr=0.0003 eps=0.4211 loss=2.0221711319194653 reward=-22.229 done=88/190
+epoch=40/80 steps=20000 lr=0.0003 eps=0.4062 loss=2.6662893105502725 reward=-0.88756 done=110/208
+epoch=41/80 steps=20500 lr=0.0003 eps=0.3914 loss=2.6934866470377963 reward=4.82 done=105/201
+epoch=42/80 steps=21000 lr=0.0003 eps=0.3766 loss=2.551937171509194 reward=47.014 done=102/163
+epoch=43/80 steps=21500 lr=0.0003 eps=0.3617 loss=2.484915299411445 reward=8.6346 done=91/164
+epoch=44/80 steps=22000 lr=0.0003 eps=0.3469 loss=2.5064693009427046 reward=37.313 done=105/172
+epoch=45/80 steps=22500 lr=0.0003 eps=0.3320 loss=2.6841876493902777 reward=16.053 done=112/215
+epoch=46/80 steps=23000 lr=0.0003 eps=0.3172 loss=2.424348060524569 reward=3.3003 done=102/209
+epoch=47/80 steps=23500 lr=0.0003 eps=0.3023 loss=2.3727093543998525 reward=38.773 done=110/177
+epoch=48/80 steps=24000 lr=0.0003 eps=0.2875 loss=2.2471793194685654 reward=-5.5332 done=100/195
+epoch=49/80 steps=24500 lr=0.0003 eps=0.2727 loss=2.4092999730902194 reward=30.286 done=96/160
+epoch=50/80 steps=25000 lr=0.0003 eps=0.2578 loss=2.3478791269633903 reward=52.713 done=112/170
+epoch=51/80 steps=25500 lr=0.0003 eps=0.2430 loss=2.3652631800766493 reward=55.024 done=112/164
+epoch=52/80 steps=26000 lr=0.0003 eps=0.2281 loss=2.2792892365966013 reward=54.88 done=114/171
+epoch=53/80 steps=26500 lr=0.0003 eps=0.2133 loss=2.8893894916113183 reward=47.798 done=127/201
+epoch=54/80 steps=27000 lr=0.0003 eps=0.1984 loss=2.617252770343968 reward=42.551 done=119/191
+epoch=55/80 steps=27500 lr=0.0003 eps=0.1836 loss=2.4508965646761074 reward=60.177 done=120/183
+epoch=56/80 steps=28000 lr=0.0003 eps=0.1688 loss=2.4190985900635553 reward=67.48 done=125/181
+epoch=57/80 steps=28500 lr=0.0003 eps=0.1539 loss=2.5536982112326294 reward=66.302 done=126/181
+epoch=58/80 steps=29000 lr=0.0003 eps=0.1391 loss=2.1918792544904337 reward=53.509 done=115/178
+epoch=59/80 steps=29500 lr=0.0003 eps=0.1242 loss=2.222529425368411 reward=54.3 done=112/162
+epoch=60/80 steps=30000 lr=0.0003 eps=0.1094 loss=2.469955410733109 reward=54.573 done=114/173
+epoch=61/80 steps=30500 lr=0.0003 eps=0.0945 loss=3.037703528903944 reward=77.562 done=132/180
+epoch=62/80 steps=31000 lr=0.0003 eps=0.0797 loss=2.308936130708674 reward=84.675 done=118/152
+epoch=63/80 steps=31500 lr=0.0003 eps=0.0648 loss=2.2423177008545476 reward=51.646 done=115/178
+epoch=64/80 steps=32000 lr=0.0003 eps=0.0500 loss=2.1616192421992713 reward=84.702 done=126/167
+epoch=65/80 steps=32500 lr=0.0003 eps=0.0500 loss=2.5863451083246587 reward=39.407 done=118/192
+epoch=66/80 steps=33000 lr=0.0003 eps=0.0500 loss=2.7548785571137393 reward=82.105 done=129/179
+epoch=67/80 steps=33500 lr=0.0003 eps=0.0500 loss=2.7026835595078476 reward=102.65 done=130/160
+epoch=68/80 steps=34000 lr=0.0003 eps=0.0500 loss=2.8015300231768037 reward=82.402 done=123/165
+epoch=69/80 steps=34500 lr=0.0003 eps=0.0500 loss=2.8546525587658724 reward=95.456 done=137/173
+epoch=70/80 steps=35000 lr=0.0003 eps=0.0500 loss=2.6078152398151806 reward=88.303 done=132/176
+epoch=71/80 steps=35500 lr=0.0003 eps=0.0500 loss=2.583477592514516 reward=99.459 done=129/159
+epoch=72/80 steps=36000 lr=0.0003 eps=0.0500 loss=2.430022727698701 reward=107.02 done=132/156
+epoch=73/80 steps=36500 lr=0.0003 eps=0.0500 loss=3.067619411873463 reward=96.615 done=142/197
+epoch=74/80 steps=37000 lr=0.0003 eps=0.0500 loss=2.604920068133184 reward=98.798 done=131/159
+epoch=75/80 steps=37500 lr=0.0003 eps=0.0500 loss=2.3536878460811606 reward=69.594 done=142/208
+epoch=76/80 steps=38000 lr=0.0003 eps=0.0500 loss=2.5652140957064318 reward=83.476 done=133/181
+epoch=77/80 steps=38500 lr=0.0003 eps=0.0500 loss=2.708313136727209 reward=91.43 done=139/194
+epoch=78/80 steps=39000 lr=0.0003 eps=0.0500 loss=2.860539595418636 reward=84.481 done=123/163
+epoch=79/80 steps=39500 lr=0.0003 eps=0.0500 loss=2.7243306127553404 reward=102.9 done=136/169
+epoch=80/80 steps=40000 lr=0.0003 eps=0.0500 loss=2.6135925965828704 reward=45.444 done=131/209
+Six-UAV B training completed; starting the registered frozen evaluation next
+Six-UAV B paired scene 1/30 verified
+Six-UAV B paired scene 2/30 verified
+Six-UAV B paired scene 3/30 verified
+Six-UAV B paired scene 4/30 verified
+Six-UAV B paired scene 5/30 verified
+Six-UAV B paired scene 6/30 verified
+Six-UAV B paired scene 7/30 verified
+Six-UAV B paired scene 8/30 verified
+Six-UAV B paired scene 9/30 verified
+Six-UAV B paired scene 10/30 verified
+Six-UAV B paired scene 11/30 verified
+Six-UAV B paired scene 12/30 verified
+Six-UAV B paired scene 13/30 verified
+Six-UAV B paired scene 14/30 verified
+Six-UAV B paired scene 15/30 verified
+Six-UAV B paired scene 16/30 verified
+Six-UAV B paired scene 17/30 verified
+Six-UAV B paired scene 18/30 verified
+Six-UAV B paired scene 19/30 verified
+Six-UAV B paired scene 20/30 verified
+Six-UAV B paired scene 21/30 verified
+Six-UAV B paired scene 22/30 verified
+Six-UAV B paired scene 23/30 verified
+Six-UAV B paired scene 24/30 verified
+Six-UAV B paired scene 25/30 verified
+Six-UAV B paired scene 26/30 verified
+Six-UAV B paired scene 27/30 verified
+Six-UAV B paired scene 28/30 verified
+Six-UAV B paired scene 29/30 verified
+Six-UAV B paired scene 30/30 verified
+Six-UAV B: 90 frozen episodes verified

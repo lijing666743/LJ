@@ -1,0 +1,11 @@
+evaluation_seed,generated,original_completed,priority_completed,guard_completed,guard_vs_original,guard_vs_priority,cpu_choices_displaced,repeat_displacements_blocked,blocked_head_received_service,original_remote_expired,priority_remote_expired,guard_remote_expired
+2026112000,185,104,106,108,4,2,8,7,7,47,53,45
+2026112001,190,106,106,106,0,0,0,0,0,49,49,49
+2026112002,187,104,104,104,0,0,0,0,0,41,41,41
+2026112003,181,96,96,96,0,0,0,0,0,0,0,0
+2026112004,176,111,111,113,2,2,5,5,5,51,50,49
+2026112005,170,113,111,113,0,2,2,1,1,28,33,28
+2026112006,207,124,128,124,0,-4,5,5,5,40,46,40
+2026112007,216,116,112,107,-9,-5,14,14,14,61,67,52
+2026112008,191,113,116,113,0,-3,12,11,11,32,33,29
+2026112009,149,98,101,98,0,-3,3,3,3,31,31,31

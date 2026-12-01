@@ -17,7 +17,7 @@ import torch
 from torch import Tensor, nn
 from torch.nn import functional as F
 
-from ..config import RunConfig
+from ..config import QMIX_CROSS_BACKBONE_MODES, RunConfig
 from ..env.actions import ActionProposal
 from ..env.observation import ActionMasks, BRANCH_ORDER
 from .ca_gat_mappo import ActorTensorBatch, CAGATv2Layer, MAPPOTensorSpec, _derived_torch_seed
@@ -322,9 +322,13 @@ class FactorizedQMIX(nn.Module):
 def build_qmix_agent(config):
     config.validate()
     if config.method_id == "c_feature_credit_qmix":
-        if config.training.qmix.c_feature_backbone_mode == "shared_single_v1":
+        mode = config.training.qmix.c_feature_backbone_mode
+        if mode == "shared_single_v1":
             from .c_feature_qmix_shared import SharedCFeatureQNetwork
             return SharedCFeatureQNetwork(config)
+        if mode in QMIX_CROSS_BACKBONE_MODES:
+            from .c_feature_qmix_cross_residual import CrossResidualCFeatureQNetwork
+            return CrossResidualCFeatureQNetwork(config)
         from .c_feature_qmix_agent import CFeatureQNetwork
         return CFeatureQNetwork(config)
     return FactorizedGATQNetwork(config)

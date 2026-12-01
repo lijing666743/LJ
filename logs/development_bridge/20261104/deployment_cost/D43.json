@@ -1,0 +1,67 @@
+{
+  "label": "D43",
+  "training_seed": 43,
+  "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-577236788813__git-eb1140cefc4a",
+  "config_hash": "57723678881306cd31af85c02f6e682b4c898a812afaf7fc52ba3c18520b6cf9",
+  "checkpoint_sha256": "2b7e797a91cc72cf9c3a0fa208b4d0fcfb6bb4bc1eb97f8e6ea400d26e6e82ff",
+  "runtime": "cd40k_20261023",
+  "runtime_manifest_sha256": "fb88406a143f4ffda8ea751b7ea4c470b7adf0bb5ff2107a0cce14cba715463a",
+  "observations_sha256": "5b4ecc45685714ca88cd7f53dc4f9ee4141b319ced76c7fba693ceaa89319053",
+  "agent_state_sha256_before_and_after": "c6e7dd63e00b21e9547209ca044733f444a418da0e26a4ea62c20465b31bb76d",
+  "network_updates": 0,
+  "training_calls": 0,
+  "new_environment_episodes": 0,
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpus": 8,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.11",
+    "torch": "2.7.1+cu118",
+    "intra_op_threads": 1,
+    "inter_op_threads": 1
+  },
+  "latency": {
+    "unit": "ms per joint action of all four UAVs",
+    "warmup_decisions": 48,
+    "unique_recorded_slots": 62,
+    "rounds": 8,
+    "samples": 496,
+    "p50_ms": 15.87955,
+    "p95_ms": 24.516049999999996,
+    "raw_samples_sha256": "c949e21dda6560b0fbdfd029e83a0761f429f2b7bcc97785f4edc3c79bce0b5c"
+  },
+  "timing_scope": "Frozen agent.actions with pre-tensorized inputs and reconstructed recurrent context. Includes model and legal action decoding. Excludes feature tensorization, environment, I/O, hidden reconstruction and checkpoint loading.",
+  "memory": {
+    "one_joint_recurrent_hidden_bytes": 4096,
+    "rss_after_releasing_full_checkpoint_bytes": 1668358144,
+    "rss_after_warmup_bytes": 700022784,
+    "rss_after_timing_bytes": 700026880,
+    "rss_scope": "Observed process working set. Includes runtime, cached allocations and observations. Not isolated deployment memory or peak memory."
+  },
+  "parameter_partitions_online_and_each_identical_geometry_target": {
+    "agent": {
+      "parameters": 504362,
+      "parameter_bytes": 2017448
+    },
+    "mixer": {
+      "parameters": 811073,
+      "parameter_bytes": 3244292
+    },
+    "route_task_value": {
+      "parameters": 318849,
+      "parameter_bytes": 1275396
+    }
+  },
+  "online_training_parameters": 1634284,
+  "online_plus_target_parameters": 3268568,
+  "historical_training_counters": {
+    "environment_steps": 40000,
+    "optimizer_updates": 1249,
+    "shadow_steps": 135738,
+    "paired_labels": 240,
+    "training_checkpoint_runtime": {
+      "torch": "2.7.1+cu118",
+      "device": "cuda"
+    }
+  }
+}

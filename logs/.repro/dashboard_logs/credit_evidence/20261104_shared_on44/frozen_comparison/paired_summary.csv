@@ -1,0 +1,4 @@
+training_seed,scenes,generated_each,delta_completed,delta_completion_pp,delta_energy_per_completion_j,delta_completed_delay_ms,shared_wins_completion,completion_ties,shared_losses_completion
+42,20,2373,75,3.1605562579013906,-0.0014261809553667848,1.6356889272566377,16,1,3
+43,20,2373,-12,-0.5056890012642299,-0.015761649122843058,8.047446795285566,7,1,12
+44,20,2373,-49,-2.064896755162252,-0.00940648393978638,12.10158637044782,6,2,12

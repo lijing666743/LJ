@@ -1,0 +1,165 @@
+{
+  "training_steps": 40000,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "training_updates": 0,
+  "exploration": false,
+  "jobs": {
+    "42": {
+      "checkpoint_sha256": "c0987e194a3a4ce7c797aa4ba77bb924a7ae5eec217883750add1f7793ad33ce",
+      "actor_sha256": "3d7dc063193a09bdc593c002e69a67b02031bb21dbec827407a775d0558a6f5e",
+      "source_config_hash": "0802d2bc56e60e2b18733b0d24b2fad0d01851832eb0629183b00f6b6b05be74",
+      "runtime_manifest_sha256": "09c8cb589ef74730e7bb5e53f1e28636df2f36986d4a3e7fe7466a6b986491a8",
+      "environment_contract_sha256": {
+        "B": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+        "LW": "2e2e15b7d7b9f5b131cb2ee6697fbc1252ba11f803b47804e76616e0b8e19e82"
+      },
+      "runtime_name": "d_shared40k_20261024",
+      "checkpoint": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/checkpoints/final.pt",
+      "snapshot": "logs/ablations/d_shared_backbone/seed42/40k/c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a/config_snapshot.yaml",
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-42__cfg-0802d2bc56e6__git-eb1140cefc4a"
+    },
+    "43": {
+      "checkpoint_sha256": "57e25809f6eead7428f65d42c51feb9e2a5d8c8613632afa11b3e5334d55ab14",
+      "actor_sha256": "a44b61bdb5a5a73034c466aa6d3da17d2cff4d6aa6393915ac63f43f95669edb",
+      "source_config_hash": "5842a8b191b2e9e1f2f6bc3beadb740603dfa6fcf55365d3f97775df58f18f73",
+      "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+      "environment_contract_sha256": {
+        "B": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+        "LW": "2e2e15b7d7b9f5b131cb2ee6697fbc1252ba11f803b47804e76616e0b8e19e82"
+      },
+      "runtime_name": "credit_evidence_20261031",
+      "checkpoint": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/checkpoints/final.pt",
+      "snapshot": "logs/credit_evidence/20261031/responsibility/seed43/40k/c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a/config_snapshot.yaml",
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-43__cfg-5842a8b191b2__git-eb1140cefc4a"
+    },
+    "44": {
+      "checkpoint_sha256": "d542eb9dc2a262fbf31f2686e09dc10c927700ec90c1d4a0f2a92580fe9a53c8",
+      "actor_sha256": "cc27725f14d7e7332caf825d44630dbcb4d43639e97aedf38689e5bb74dc879e",
+      "source_config_hash": "7558a006b5e9ceffc7b561ec42cce9a06733e1845e3801e831c2ab93e14c4aa9",
+      "runtime_manifest_sha256": "8ac157bea13ea4b2afe9e6124ed39385afd4f2c46b85925fb8b88003f5729b37",
+      "environment_contract_sha256": {
+        "B": "850860bd71aa1b88e39dc6fa377f67645bf32c54d9a0bf1e6430d19159840d9d",
+        "LW": "2e2e15b7d7b9f5b131cb2ee6697fbc1252ba11f803b47804e76616e0b8e19e82"
+      },
+      "runtime_name": "credit_evidence_20261031",
+      "checkpoint": "logs/credit_evidence/20261104_shared_on44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-7558a006b5e9__git-eb1140cefc4a/checkpoints/final.pt",
+      "snapshot": "logs/credit_evidence/20261104_shared_on44/40k/c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-7558a006b5e9__git-eb1140cefc4a/config_snapshot.yaml",
+      "run_id": "c_feature_credit_qmix__remote_stress_v2__seed-44__cfg-7558a006b5e9__git-eb1140cefc4a"
+    }
+  },
+  "risk_samples_sha256": "e538fca9af76c547706c923e5dfbeafbf3247be41377439394b301e47ec9afd7",
+  "bootstrap_seed": 20261119,
+  "bootstrap_draws": 10000,
+  "scope": "independent 4-UAV confirmation of the margin-only candidate after development ablation",
+  "scenario_selection": "fixed new seed blocks, checked against development and previous independent scenes",
+  "conditions": {
+    "B": [
+      2026113000,
+      2026113001,
+      2026113002,
+      2026113003,
+      2026113004,
+      2026113005,
+      2026113006,
+      2026113007,
+      2026113008,
+      2026113009,
+      2026113010,
+      2026113011,
+      2026113012,
+      2026113013,
+      2026113014,
+      2026113015,
+      2026113016,
+      2026113017,
+      2026113018,
+      2026113019,
+      2026113020,
+      2026113021,
+      2026113022,
+      2026113023,
+      2026113024,
+      2026113025,
+      2026113026,
+      2026113027,
+      2026113028,
+      2026113029
+    ],
+    "LW": [
+      2026113040,
+      2026113041,
+      2026113042,
+      2026113043,
+      2026113044,
+      2026113045,
+      2026113046,
+      2026113047,
+      2026113048,
+      2026113049,
+      2026113050,
+      2026113051,
+      2026113052,
+      2026113053,
+      2026113054,
+      2026113055,
+      2026113056,
+      2026113057,
+      2026113058,
+      2026113059,
+      2026113060,
+      2026113061,
+      2026113062,
+      2026113063,
+      2026113064,
+      2026113065,
+      2026113066,
+      2026113067,
+      2026113068,
+      2026113069
+    ]
+  },
+  "arms": [
+    "original",
+    "direct_edf",
+    "restricted_edf",
+    "margin_only"
+  ],
+  "episodes": 720,
+  "primary_condition": "B",
+  "secondary_condition": "LW",
+  "primary_contrast": "margin_only minus restricted_edf",
+  "additional_contrasts": [
+    "margin_only minus original",
+    "margin_only minus direct_edf"
+  ],
+  "primary_metric": "on-time completions / generated tasks",
+  "promotion_evidence": "a positive paired 95% lower bound versus both restrictions in B and LW, with supportive control contrasts; task latency and energy costs assessed alongside gains",
+  "cost_metrics": [
+    "same-task paired completion delay",
+    "completed-task weighted delay",
+    "TX energy",
+    "CPU energy",
+    "total energy",
+    "energy per completion",
+    "expiration",
+    "truncation"
+  ],
+  "margin_only_rule": "all legal alternative queue heads, 0\u201310 inclusive peak compute margin, no lookup; native idle and legal per-queue frequencies, rank by deadline/task/source",
+  "source_sha256": {
+    "src/diagnostics/cpu_edf_margin_independent.py": "263d51767be1cfcf54490e5a014ee54b566adccccf90dab6dc773570bfd0ed42",
+    "src/diagnostics/cpu_edf_independent.py": "5e414f6d1f6a3f34656e68a4ec3a6f67bddf6ff028349237407de8a417d07a56",
+    "src/diagnostics/cpu_edf_independent_summary.py": "9c7221ae45a0038e6a75870304782cd328081b0d41c180514c43c58ff942929e",
+    "src/diagnostics/cpu_edf_factorial.py": "31ad8c7be3c6a3c3ff76ab2440f55d103202681927d4c293406685b7a0d59755",
+    "logs/cpu_edf_independent_20261128_protocol.json": "9bf61cd7c55ed6e9f5aedeed030e82054370623788a531a2f34602d421d04097",
+    "logs/cpu_edf_factorial_20261129_B_protocol.json": "6ff23e95858e4ff49aaede5d2a888547f842659c065a6132db066e0f5fc01006",
+    "logs/cpu_edf_factorial_20261129_B_summary.json": "2e40e593c7531ccae2bac90fbe94554ecce8f13b1db4e74375d34ea6610a5707",
+    "logs/cpu_edf_factorial_20261129_B_by_scene.csv": "c2c31593dc18d1a1b51de4de3d159402c63c3d7d03361ec6e7903de59c542a3d",
+    "logs/cpu_edf_factorial_20261129_LW_protocol.json": "fca7df1455017efe49e58ab6fbd33bc6e45f6211d97052570a546654abbef18b",
+    "logs/cpu_edf_factorial_20261129_LW_summary.json": "ecb137ad220bf29a64d36562eeadda94609b315adfc012953b069dc675f96f07",
+    "logs/cpu_edf_factorial_20261129_LW_by_scene.csv": "7daec6685f94b2d969711b3c1bc3d1174e3818d67fe3a1340955307751feefa3"
+  }
+}

@@ -1,0 +1,17 @@
+deadline_group,stage,generated,shared_expired,dual_expired,dual_minus_shared_expired,shared_done_dual_expired,dual_done_shared_expired,shared_expired_on_local_path,dual_expired_on_local_path
+all,unbound,1852,14,3,-11,0,0,0,0
+all,remote_before_cpu,1852,5,4,-1,0,0,0,0
+all,cpu_no_service,1852,346,360,14,120,109,104,168
+all,cpu_received_service,1852,292,312,20,97,86,159,216
+deadline_1_to_20,unbound,439,4,2,-2,0,0,0,0
+deadline_1_to_20,remote_before_cpu,439,0,2,2,0,0,0,0
+deadline_1_to_20,cpu_no_service,439,80,83,3,35,31,30,61
+deadline_1_to_20,cpu_received_service,439,40,40,0,15,16,30,31
+deadline_21_to_50,unbound,992,7,1,-6,0,0,0,0
+deadline_21_to_50,remote_before_cpu,992,4,2,-2,0,0,0,0
+deadline_21_to_50,cpu_no_service,992,177,197,20,67,57,54,89
+deadline_21_to_50,cpu_received_service,992,165,182,17,61,42,97,136
+deadline_51_plus,unbound,421,3,0,-3,0,0,0,0
+deadline_51_plus,remote_before_cpu,421,1,0,-1,0,0,0,0
+deadline_51_plus,cpu_no_service,421,89,80,-9,18,21,20,18
+deadline_51_plus,cpu_received_service,421,87,90,3,21,28,32,49
